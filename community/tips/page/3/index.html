@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6763735472">
 <title>大人秘技（第 3 頁）｜初級大人手冊 社群</title>
-<meta name="description" content="大家分享的生活撇步與實用經驗。第 3 頁，共 198 則。">
+<meta name="description" content="大家分享的生活撇步與實用經驗。第 3 頁，共 199 則。">
 <link rel="canonical" href="https://adultingguide.tw/community/tips/page/3/">
 <link rel="icon" type="image/png" href="../../../../assets/app-icon.png">
 <link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="初級大人手冊">
 <meta property="og:title" content="大人秘技（第 3 頁）｜初級大人手冊 社群">
-<meta property="og:description" content="大家分享的生活撇步與實用經驗。第 3 頁，共 198 則。">
+<meta property="og:description" content="大家分享的生活撇步與實用經驗。第 3 頁，共 199 則。">
 <meta property="og:url" content="https://adultingguide.tw/community/tips/page/3/">
 <meta property="og:image" content="https://adultingguide.tw/assets/cat_benefits.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -723,6 +723,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
 .chips a { padding:0.45rem 0.95rem; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--ink); font-weight:700; font-size:0.9rem; }
 .chips a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
+/* 分段錨點（/c/benefits 分類鈕、縣市鈕跳段）：讓出頂端固定導覽列（build_site header.site，sticky）——
+   2026-12-01 無頭瀏覽器量到桌機（>700px）65px、手機（≤700px，導覽換第二行）97px，各加 16px 讓標題不貼邊。 */
+.sec-title[id] { scroll-margin-top:81px; }
+@media (max-width:700px) { .sec-title[id] { scroll-margin-top:113px; } }
+.bf-city-chips { margin-top:0.9rem; }
+.bf-city-chips a { font-size:0.85rem; padding:0.35rem 0.85rem; font-weight:600; }
+.sec-title.bf-city-title { margin-top:1.6rem; }
+.bf-city-title h3 { font-size:1.1rem; font-weight:800; color:var(--ink); }
 .count-chip { display:inline-block; margin-top:0.9rem; padding:0.3rem 0.85rem; border-radius:999px; background:#fff; border:1px solid var(--line);
               color:var(--ink); font-weight:800; font-size:0.9rem; }
 .cat-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:0.9rem; margin-top:1.4rem; }
@@ -835,6 +843,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .dcard::before { content:"\201C"; position:absolute; right:0.8rem; top:-0.6rem; font-size:4.6rem; font-weight:800; color:#FFE3D6; line-height:1; }
 .dcard:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .dcard strong { position:relative; font-size:1rem; font-weight:700; line-height:1.75; flex:1; }
+.bf-facts { margin-top:2rem; background:#FFF5EF; border-radius:16px; padding:1rem 1.2rem; display:grid; gap:0.75rem; }
+.bf-facts div { display:grid; gap:0.15rem; }
+.bf-facts dt { font-size:0.8rem; color:var(--sub); font-weight:700; }
+.bf-facts dd { margin:0; font-size:0.98rem; line-height:1.7; color:var(--ink); }
 .dcard small { margin-top:0.8rem; color:var(--orange); font-weight:800; font-size:0.8rem; line-height:1.5; }
 
 .comm-hero { padding:2.4rem 0 0.4rem; }
@@ -956,7 +968,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../picks" class="">島嶼地圖</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
 </div></header>
 <main>
-<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 大人秘技</nav><p class="sc-eyebrow">社群</p><h1>大人秘技</h1><p class="lead">大家分享的生活撇步與實用經驗。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">198　·　第 3/9 頁</span></h2>
+<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 大人秘技</nav><p class="sc-eyebrow">社群</p><h1>大人秘技</h1><p class="lead">大家分享的生活撇步與實用經驗。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">199　·　第 3/9 頁</span></h2>
 <div class="pgrid"><a class="pcard" href="../../../p/cae7d40f-7d0e-4480-a5b5-4da79fc78aa9" style="animation-delay:0.00s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">茉</span><span class="who">茉</span></div>
   <div class="p-title">男生相處模式</div>
@@ -977,16 +989,16 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="p-title">清潔妙招</div>
   <div class="p-excerpt">如果有想清潔內部但是不方便的可密封器皿，可以把衛生紙撕碎，跟清潔劑、些許清水一起倒進器皿裡，然後用力搖晃！不一會器皿內部就非常乾淨啦！</div>
   <div class="p-meta">0 則補充 · 97 讚</div>
-</a><a class="pcard" href="../../../p/8afd8936-1d58-4be9-8633-b3fe2bb0782a" style="animation-delay:0.12s">
+</a><a class="pcard" href="../../../p/fbd8bffe-19f6-4983-84e4-d306e572dcf2" style="animation-delay:0.12s">
+  <div class="byline"><span class="avatar" style="background:#E8A0A8">M</span><span class="who">Monalisastare</span></div>
+  <div class="p-title">小強🪳必死香香泡泡水</div>
+  <div class="p-excerpt">蟑螂🪳怕水 只要水進到肚子裡就會掛 牠肚子有個洞🕳️只要 讓水流進這個洞 牠必死無疑 但這個洞上面有一層油膜 所以只要任何 可以帶走油膜的清潔泡泡水 加上噴槍 你就可以化身殺蟑狙擊手 這招也不怕房間會充滿刺鼻的殺蟲劑味 可以拿用完的酒精噴瓶 裝洗到快沒了的洗髮精或沐浴乳 加水調配 這樣一定都是你自己…</div>
+  <div class="p-meta">0 則補充 · 95 讚</div>
+</a><a class="pcard" href="../../../p/8afd8936-1d58-4be9-8633-b3fe2bb0782a" style="animation-delay:0.15s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">M</span><span class="who">Muaa</span></div>
   <div class="p-title">關於【行動自然人憑證】 超級推去辦！</div>
   <div class="p-excerpt">年滿18歲，去任一戶政事務所辦理。 攜帶： 身分證/email信箱/250元 申請項目： 自然人憑證實體卡 後續： 下載行動自然人app，將實體卡綁定即可。 - 辦好以後你要上網查詢勞健保/監理所網站等等各種政府數位服務都超級方便，只要選擇「行動自然人憑證」登入，不用各種插卡或驗證。 只要注意記得到…</div>
   <div class="p-meta">0 則補充 · 95 讚</div>
-</a><a class="pcard" href="../../../p/fbd8bffe-19f6-4983-84e4-d306e572dcf2" style="animation-delay:0.15s">
-  <div class="byline"><span class="avatar" style="background:#E8A0A8">M</span><span class="who">Monalisastare</span></div>
-  <div class="p-title">小強🪳必死香香泡泡水</div>
-  <div class="p-excerpt">蟑螂🪳怕水 只要水進到肚子裡就會掛 牠肚子有個洞🕳️只要 讓水流進這個洞 牠必死無疑 但這個洞上面有一層油膜 所以只要任何 可以帶走油膜的清潔泡泡水 加上噴槍 你就可以化身殺蟑狙擊手 這招也不怕房間會充滿刺鼻的殺蟲劑味 可以拿用完的酒精噴瓶 裝洗到快沒了的洗髮精或沐浴乳 加水調配 這樣一定都是你自己…</div>
-  <div class="p-meta">0 則補充 · 94 讚</div>
 </a><a class="pcard" href="../../../p/e2cc52e5-d2c1-4777-a236-e704bbf2cab5" style="animation-delay:0.18s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">白</span><span class="who">白日夢</span></div>
   <div class="p-title">吃飯時間</div>
@@ -1046,7 +1058,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#F2B5A0">藍</span><span class="who">藍天</span></div>
   <div class="p-title">為自己而活</div>
   <div class="p-excerpt">先釐清自己真正想要的是什麼，不要輕易受到他人的想法影響自己的選擇。 因為只有了解自己的需求，才能知道設定什麼樣的目標，以及如何朝目標前進。 也可以每天檢視自己所做的選擇，是否有朝著想要的目標前進。 今天上課學到的內容 ，覺得很棒分享一下～</div>
-  <div class="p-meta">0 則補充 · 77 讚</div>
+  <div class="p-meta">0 則補充 · 80 讚</div>
 </a><a class="pcard" href="../../../p/cb2aac78-9faa-4f40-aa6a-0079528bfc80" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">M</span><span class="who">Mz.吳</span></div>
   <div class="p-title">自強3000座位可以充電</div>

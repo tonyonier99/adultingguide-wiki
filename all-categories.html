@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6763735472">
 <title>全部分類｜初級大人手冊</title>
-<meta name="description" content="初級大人手冊百科的全部分類、新手必看與新手福利包。">
+<meta name="description" content="初級大人手冊百科的全部分類。">
 <link rel="canonical" href="https://adultingguide.tw/all-categories">
 <link rel="icon" type="image/png" href="assets/app-icon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="初級大人手冊">
 <meta property="og:title" content="全部分類｜初級大人手冊">
-<meta property="og:description" content="初級大人手冊百科的全部分類、新手必看與新手福利包。">
+<meta property="og:description" content="初級大人手冊百科的全部分類。">
 <meta property="og:url" content="https://adultingguide.tw/all-categories">
 <meta property="og:image" content="https://adultingguide.tw/assets/cat_benefits.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -723,6 +723,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
 .chips a { padding:0.45rem 0.95rem; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--ink); font-weight:700; font-size:0.9rem; }
 .chips a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
+/* 分段錨點（/c/benefits 分類鈕、縣市鈕跳段）：讓出頂端固定導覽列（build_site header.site，sticky）——
+   2026-12-01 無頭瀏覽器量到桌機（>700px）65px、手機（≤700px，導覽換第二行）97px，各加 16px 讓標題不貼邊。 */
+.sec-title[id] { scroll-margin-top:81px; }
+@media (max-width:700px) { .sec-title[id] { scroll-margin-top:113px; } }
+.bf-city-chips { margin-top:0.9rem; }
+.bf-city-chips a { font-size:0.85rem; padding:0.35rem 0.85rem; font-weight:600; }
+.sec-title.bf-city-title { margin-top:1.6rem; }
+.bf-city-title h3 { font-size:1.1rem; font-weight:800; color:var(--ink); }
 .count-chip { display:inline-block; margin-top:0.9rem; padding:0.3rem 0.85rem; border-radius:999px; background:#fff; border:1px solid var(--line);
               color:var(--ink); font-weight:800; font-size:0.9rem; }
 .cat-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:0.9rem; margin-top:1.4rem; }
@@ -835,6 +843,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .dcard::before { content:"\201C"; position:absolute; right:0.8rem; top:-0.6rem; font-size:4.6rem; font-weight:800; color:#FFE3D6; line-height:1; }
 .dcard:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .dcard strong { position:relative; font-size:1rem; font-weight:700; line-height:1.75; flex:1; }
+.bf-facts { margin-top:2rem; background:#FFF5EF; border-radius:16px; padding:1rem 1.2rem; display:grid; gap:0.75rem; }
+.bf-facts div { display:grid; gap:0.15rem; }
+.bf-facts dt { font-size:0.8rem; color:var(--sub); font-weight:700; }
+.bf-facts dd { margin:0; font-size:0.98rem; line-height:1.7; color:var(--ink); }
 .dcard small { margin-top:0.8rem; color:var(--orange); font-weight:800; font-size:0.8rem; line-height:1.5; }
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CFXBV5V5S9"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("set", {"event_source":"website"}); gtag("config", "G-CFXBV5V5S9", {"event_source":"website"});</script><script data-goatcounter="https://adultingguide.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -865,7 +877,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .mz-hero:hover { text-decoration:none; border-color:var(--orange); }
 .mz-hero img { width:100%; flex:1; min-height:200px; object-fit:cover; display:block; }
 .mz-hero div { padding:1.4rem 1.6rem 1.6rem; }
-.mz-hero small, .mz-rank small, .v4-feat small, .v4-others small { display:block; font-size:.8rem; font-weight:800; color:var(--orange); letter-spacing:.06em; }
+.mz-hero small, .mz-rank small { display:block; font-size:.8rem; font-weight:800; color:var(--orange); letter-spacing:.06em; }
 .mz-hero h2 { font-size:1.75rem; line-height:1.35; font-weight:700; margin:.4rem 0 .5rem; text-wrap:balance; }
 .mz-hero p { color:var(--sub); line-height:1.7; margin:0 0 .8rem; }
 .mz-hero em, .v4-all { font-style:normal; font-weight:800; color:var(--orange); font-size:.92rem; text-decoration:none; }
@@ -877,12 +889,6 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .mz-rank i { font-style:normal; font-size:1.7rem; font-weight:700; color:var(--coral); width:1.4rem; line-height:1; font-variant-numeric:tabular-nums; }
 .mz-rank b { display:block; font-weight:400; color:var(--ink); font-size:1.02rem; line-height:1.45; }
 .mz-rank span { font-size:.8rem; color:var(--sub); }
-.mz-blocks { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1.4rem; }
-.mz-blk { border-radius:20px; padding:1.2rem 1.3rem; text-decoration:none; display:flex; flex-direction:column; gap:.3rem; min-height:6rem; }
-.mz-blk:hover { text-decoration:none; transform:translateY(-2px); }
-.mz-blk strong { font-size:1.15rem; font-weight:800; }
-.mz-blk span { font-size:.9rem; opacity:.85; }
-.mz-blk.b1 { background:#D46A4E; color:#fff; } .mz-blk.b2 { background:#FBE3D6; color:var(--ink); } .mz-blk.b3 { background:#E8EEDF; color:var(--ink); }
 .v4-cats { background:#fff; border:1px solid var(--line); border-radius:24px; padding:1.2rem 1.4rem 1.5rem; margin-top:1rem;
            box-shadow:0 10px 30px rgba(120,70,40,.05); }
 .v4-chips { display:flex; gap:.5rem; overflow-x:auto; scrollbar-width:none; padding-bottom:1.1rem; }
@@ -901,17 +907,6 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .v4-plead span { display:block; color:var(--sub); line-height:1.7; margin-top:.4rem; }
 .v4-ptext ul { list-style:none; margin:0 0 1rem; padding:0; }
 .v4-ptext li a { display:block; padding:.75rem 0; border-bottom:1px solid var(--line); color:var(--ink); font-weight:400; text-decoration:none; }
-.v4-topic { display:grid; grid-template-columns:1.5fr 1fr; gap:1.4rem; margin-top:1rem; }
-.v4-feat { background:var(--cream); border-radius:24px; padding:1.5rem 1.6rem; min-width:0; }
-.v4-feat h3 { font-size:1.5rem; font-weight:600; color:var(--ink); margin:.3rem 0 .3rem; }
-.v4-feat p { color:var(--sub); margin:0 0 .8rem; }
-.v4-feat ol { margin:0 0 1rem; padding-left:1.2rem; }
-.v4-feat li { padding:.45rem 0; } .v4-feat li::marker { color:var(--orange); font-weight:600; }
-.v4-feat li a { color:var(--ink); font-weight:400; text-decoration:none; }
-.v4-others { background:#fff; border:1px solid var(--line); border-radius:24px; padding:1.3rem 1.4rem; min-width:0; }
-.v4-others a { display:flex; justify-content:space-between; align-items:center; gap:.8rem; padding:.8rem 0; border-bottom:1px solid var(--line); text-decoration:none; }
-.v4-others a:last-child { border-bottom:0; }
-.v4-others b { color:var(--ink); font-size:1rem; font-weight:600; } .v4-others span { flex:none; color:var(--orange); font-size:.85rem; font-weight:700; }
 .v5-bottom { display:block; text-align:center; margin:2.2rem 0 .6rem; font-weight:800; color:var(--orange); text-decoration:none; }
 /* 2026-11-13 站長「字太大」：百科首頁照 App 選定的 A 縮一號（卡片標題與清單縮小、行距收緊）；
    官網看得比手機遠，數值比 App 大約 1px。只作用在百科首頁的元件，文章頁不受影響。 */
@@ -920,20 +915,11 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .mz-hero h2 { font-size:1.3rem; line-height:1.4; } .mz-hero p { font-size:.95rem; line-height:1.65; }
 .mz-hero em, .v4-all { font-size:.85rem; font-weight:700; }
 .mz-rank li a { padding:.65rem 0; } .mz-rank i { font-size:1.1rem; width:1.1rem; } .mz-rank b { font-size:.95rem; font-weight:500; line-height:1.5; }
-.mz-blk strong { font-size:1rem; } .mz-blk span { font-size:.85rem; }
 .v4-chips button { font-size:.85rem; padding:.4rem .9rem; } .v5-allc { font-size:.85rem; font-weight:600; }
 .v4-plead b { font-size:1.05rem; line-height:1.5; } .v4-plead span { font-size:.88rem; line-height:1.6; }
 .v4-ptext li a { font-size:.95rem; line-height:1.55; padding:.65rem 0; }
-.v4-feat h3 { font-size:1.05rem; } .v4-feat p { font-size:.88rem; } .v4-feat li { padding:.35rem 0; font-size:.95rem; line-height:1.55; }
-.v4-others b { font-size:.95rem; font-weight:500; } .v4-others span { font-size:.82rem; }
 /* 2026-11-13 站長：分類鈕太長被切在右邊 → 電腦版換行排兩列；手機寬度維持左右滑（不然會疊成三、四列） */
 @media (min-width:861px) { .v4-chips { flex-wrap:wrap; overflow:visible; row-gap:.5rem; } }
-.fb-pair { display:grid; gap:18px; }
-@media (min-width:900px) {
-  .fb-pair { grid-template-columns:1fr 1fr; }
-  .fb-pair .feature-banner { grid-template-columns:1fr; }
-  .fb-pair .feature-banner img { min-height:0; height:auto; aspect-ratio:780/320; }
-}
 .back-eyebrow a { color:inherit; text-decoration:none; }
 .newbie-list .card small::before { content:attr(data-cat); color:var(--orange); font-weight:800; }
 .s5-form { max-width:640px !important; }
@@ -959,8 +945,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .s5-wish { background:var(--cream); border:0; }
 .s5-wish a.btn { display:inline-block; margin-top:.8rem; background:var(--orange); color:#fff; font-weight:800; padding:.6rem 1.2rem; border-radius:12px; text-decoration:none; }
 @media (max-width:860px) {
-  .mz-lead, .v4-topic, .v4-pane { grid-template-columns:1fr; }
-  .mz-blocks { grid-template-columns:1fr; }
+  .mz-lead, .v4-pane { grid-template-columns:1fr; }
   .v4-pane { gap:1rem; }
   .v4-pimg img { max-height:120px; object-fit:cover; }
   .mz-headrow .sc-search { flex:1 1 100%; max-width:none; }
@@ -972,17 +957,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   .mz-hero h2 { font-size:1.12rem; }
   .mz-hero img { min-height:0; max-height:150px; }
   .v4-cats { padding:1rem 1rem 1.2rem; }
-  .mz-blocks { gap:.6rem; }
-  .mz-blk { min-height:0; padding:.9rem 1.1rem; flex-direction:row; align-items:baseline; justify-content:space-between; gap:.8rem; }
-  .mz-blk strong { font-size:1.02rem; white-space:nowrap; }
-  .mz-blk span { font-size:.82rem; text-align:right; }
 }
-</style><section class="pagehead"><div class="sc-in"><div data-reveal><p class="sc-eyebrow back-eyebrow"><a href="wiki">‹ 百科</a></p><h1>全部分類</h1></div></div></section><div class="sc-in"><div class="fb-pair"><a class="feature-banner" href="newbie" data-ga-block="all_categories_newbie"><img src="assets/banner_rent_market.png" alt=""><div><strong>新手必看</strong><span>第一次當大人，先看這幾篇</span><em>去看看 →</em></div></a><a class="feature-banner" href="c/benefits" data-ga-block="all_categories_benefits"><img src="assets/banner_disaster.png" alt=""><div><strong>新手福利包</strong><span>補助、免費資源與申請期限</span><em>去看看 →</em></div></a></div><div class="sec-title"><h2>生活分類</h2></div><div class="cat-tiles" data-stagger><a class="cat-tile" href="c/money" data-ga-block="all_categories_grid" data-ga-cat="money"><img src="assets/cat_money.png" alt="" loading="lazy"><div><strong>金錢與保險</strong><span>理財、報稅、保險、勞退</span><em>12 篇</em></div></a><a class="cat-tile" href="c/medical" data-ga-block="all_categories_grid" data-ga-cat="medical"><img src="assets/cat_medical.png" alt="" loading="lazy"><div><strong>醫療健康</strong><span>看病、健檢、牙科、急救</span><em>7 篇</em></div></a><a class="cat-tile" href="c/housing" data-ga-block="all_categories_grid" data-ga-cat="housing"><img src="assets/cat_housing.png" alt="" loading="lazy"><div><strong>居家生活</strong><span>租屋、家電、修繕、打掃</span><em>9 篇</em></div></a><a class="cat-tile" href="c/kitchen" data-ga-block="all_categories_grid" data-ga-cat="kitchen"><div><strong>廚房與食物</strong><span>煮飯、保存、挑食材、微波爐</span><em>7 篇</em></div></a><a class="cat-tile" href="c/workplace" data-ga-block="all_categories_grid" data-ga-cat="workplace"><img src="assets/cat_workplace.png" alt="" loading="lazy"><div><strong>工作與創業</strong><span>求職、加班費、離職、勞基法</span><em>10 篇</em></div></a><a class="cat-tile" href="c/traffic" data-ga-block="all_categories_grid" data-ga-cat="traffic"><img src="assets/cat_traffic.png" alt="" loading="lazy"><div><strong>交通與車</strong><span>騎車、開車、車禍、驗車</span><em>3 篇</em></div></a><a class="cat-tile" href="c/travel" data-ga-block="all_categories_grid" data-ga-cat="travel"><div><strong>出國旅遊</strong><span>搭飛機、換匯、上網、國外出狀況</span><em>4 篇</em></div></a><a class="cat-tile" href="c/etiquette" data-ga-block="all_categories_grid" data-ga-cat="etiquette"><img src="assets/cat_etiquette.png" alt="" loading="lazy"><div><strong>人際與禮俗</strong><span>紅包、節慶、拜拜、婚喪</span><em>8 篇</em></div></a><a class="cat-tile" href="c/gov" data-ga-block="all_categories_grid" data-ga-cat="gov"><img src="assets/cat_gov.png" alt="" loading="lazy"><div><strong>證件與政府</strong><span>身分證、護照、戶籍、監理</span><em>9 篇</em></div></a><a class="cat-tile" href="c/digital" data-ga-block="all_categories_grid" data-ga-cat="digital"><img src="assets/cat_digital.png" alt="" loading="lazy"><div><strong>數位與防詐</strong><span>3C、網路、個資、防詐</span><em>4 篇</em></div></a></div></div><section class="sc-final" data-reveal><div class="sc-sec-head"><h2>想隨身帶著查？下載 App</h2></div><div class="sc-actions"><a class="sc-btn" data-store="ios" href="https://apps.apple.com/app/apple-store/id6763735472?pt=128418142&ct=Website&mt=8" rel="noopener">iPhone 下載</a><a class="sc-btn outline" data-store="android" href="https://play.google.com/store/apps/details?id=com.paperclip.adultingguide" rel="noopener">Android 下載</a></div></section><script>
+</style><section class="pagehead"><div class="sc-in"><div data-reveal><p class="sc-eyebrow back-eyebrow"><a href="wiki">‹ 百科</a></p><h1>全部分類</h1></div></div></section><div class="sc-in"><div class="sec-title"><h2>生活分類</h2></div><div class="cat-tiles" data-stagger><a class="cat-tile" href="c/money" data-ga-block="all_categories_grid" data-ga-cat="money"><img src="assets/cat_money.png" alt="" loading="lazy"><div><strong>金錢與保險</strong><span>理財、報稅、保險、勞退</span><em>12 篇</em></div></a><a class="cat-tile" href="c/medical" data-ga-block="all_categories_grid" data-ga-cat="medical"><img src="assets/cat_medical.png" alt="" loading="lazy"><div><strong>醫療健康</strong><span>看病、健檢、牙科、急救</span><em>7 篇</em></div></a><a class="cat-tile" href="c/housing" data-ga-block="all_categories_grid" data-ga-cat="housing"><img src="assets/cat_housing.png" alt="" loading="lazy"><div><strong>居家生活</strong><span>租屋、家電、修繕、打掃</span><em>9 篇</em></div></a><a class="cat-tile" href="c/kitchen" data-ga-block="all_categories_grid" data-ga-cat="kitchen"><img src="assets/cat_kitchen.png" alt="" loading="lazy"><div><strong>廚房與食物</strong><span>煮飯、保存、挑食材、微波爐</span><em>7 篇</em></div></a><a class="cat-tile" href="c/workplace" data-ga-block="all_categories_grid" data-ga-cat="workplace"><img src="assets/cat_workplace.png" alt="" loading="lazy"><div><strong>工作與創業</strong><span>求職、加班費、離職、勞基法</span><em>10 篇</em></div></a><a class="cat-tile" href="c/traffic" data-ga-block="all_categories_grid" data-ga-cat="traffic"><img src="assets/cat_traffic.png" alt="" loading="lazy"><div><strong>交通與車</strong><span>騎車、開車、車禍、驗車</span><em>3 篇</em></div></a><a class="cat-tile" href="c/travel" data-ga-block="all_categories_grid" data-ga-cat="travel"><img src="assets/cat_travel.png" alt="" loading="lazy"><div><strong>出國旅遊</strong><span>搭飛機、換匯、上網、國外出狀況</span><em>4 篇</em></div></a><a class="cat-tile" href="c/etiquette" data-ga-block="all_categories_grid" data-ga-cat="etiquette"><img src="assets/cat_etiquette.png" alt="" loading="lazy"><div><strong>人際與禮俗</strong><span>紅包、節慶、拜拜、婚喪</span><em>8 篇</em></div></a><a class="cat-tile" href="c/gov" data-ga-block="all_categories_grid" data-ga-cat="gov"><img src="assets/cat_gov.png" alt="" loading="lazy"><div><strong>證件與政府</strong><span>身分證、護照、戶籍、監理</span><em>9 篇</em></div></a><a class="cat-tile" href="c/digital" data-ga-block="all_categories_grid" data-ga-cat="digital"><img src="assets/cat_digital.png" alt="" loading="lazy"><div><strong>數位與防詐</strong><span>3C、網路、個資、防詐</span><em>4 篇</em></div></a></div></div><section class="sc-final" data-reveal><div class="sc-sec-head"><h2>想隨身帶著查？下載 App</h2></div><div class="sc-actions"><a class="sc-btn" data-store="ios" href="https://apps.apple.com/app/apple-store/id6763735472?pt=128418142&ct=Website&mt=8" rel="noopener">iPhone 下載</a><a class="sc-btn outline" data-store="android" href="https://play.google.com/store/apps/details?id=com.paperclip.adultingguide" rel="noopener">Android 下載</a></div></section><script>
 (function () {
   document.addEventListener('click', function (e) {
     var open = e.target.closest && e.target.closest('[data-ga-open]');
     if (open && typeof gtag === 'function') {
-      gtag('event', 'article_open', { content_id: open.getAttribute('data-ga-open'), content_type: 'article',
+      gtag('event', 'article_open', { content_id: open.getAttribute('data-ga-open'),
+                                      content_type: open.getAttribute('data-ga-type') === 'benefit' ? 'benefit' : 'article',
                                       source: open.getAttribute('data-ga-source') });
     }
     var el = e.target.closest && e.target.closest('[data-ga-block]');

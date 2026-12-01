@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6763735472">
 <title>大人秘技｜初級大人手冊 社群</title>
-<meta name="description" content="大家分享的生活撇步與實用經驗。第 1 頁，共 198 則。">
+<meta name="description" content="大家分享的生活撇步與實用經驗。第 1 頁，共 199 則。">
 <link rel="canonical" href="https://adultingguide.tw/community/tips/">
 <link rel="icon" type="image/png" href="../../assets/app-icon.png">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="初級大人手冊">
 <meta property="og:title" content="大人秘技｜初級大人手冊 社群">
-<meta property="og:description" content="大家分享的生活撇步與實用經驗。第 1 頁，共 198 則。">
+<meta property="og:description" content="大家分享的生活撇步與實用經驗。第 1 頁，共 199 則。">
 <meta property="og:url" content="https://adultingguide.tw/community/tips/">
 <meta property="og:image" content="https://adultingguide.tw/assets/cat_benefits.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -723,6 +723,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
 .chips a { padding:0.45rem 0.95rem; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--ink); font-weight:700; font-size:0.9rem; }
 .chips a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
+/* 分段錨點（/c/benefits 分類鈕、縣市鈕跳段）：讓出頂端固定導覽列（build_site header.site，sticky）——
+   2026-12-01 無頭瀏覽器量到桌機（>700px）65px、手機（≤700px，導覽換第二行）97px，各加 16px 讓標題不貼邊。 */
+.sec-title[id] { scroll-margin-top:81px; }
+@media (max-width:700px) { .sec-title[id] { scroll-margin-top:113px; } }
+.bf-city-chips { margin-top:0.9rem; }
+.bf-city-chips a { font-size:0.85rem; padding:0.35rem 0.85rem; font-weight:600; }
+.sec-title.bf-city-title { margin-top:1.6rem; }
+.bf-city-title h3 { font-size:1.1rem; font-weight:800; color:var(--ink); }
 .count-chip { display:inline-block; margin-top:0.9rem; padding:0.3rem 0.85rem; border-radius:999px; background:#fff; border:1px solid var(--line);
               color:var(--ink); font-weight:800; font-size:0.9rem; }
 .cat-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:0.9rem; margin-top:1.4rem; }
@@ -835,6 +843,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .dcard::before { content:"\201C"; position:absolute; right:0.8rem; top:-0.6rem; font-size:4.6rem; font-weight:800; color:#FFE3D6; line-height:1; }
 .dcard:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .dcard strong { position:relative; font-size:1rem; font-weight:700; line-height:1.75; flex:1; }
+.bf-facts { margin-top:2rem; background:#FFF5EF; border-radius:16px; padding:1rem 1.2rem; display:grid; gap:0.75rem; }
+.bf-facts div { display:grid; gap:0.15rem; }
+.bf-facts dt { font-size:0.8rem; color:var(--sub); font-weight:700; }
+.bf-facts dd { margin:0; font-size:0.98rem; line-height:1.7; color:var(--ink); }
 .dcard small { margin-top:0.8rem; color:var(--orange); font-weight:800; font-size:0.8rem; line-height:1.5; }
 
 .comm-hero { padding:2.4rem 0 0.4rem; }
@@ -956,7 +968,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <nav class="site-nav"><a href="../../features" class="">功能</a><a href="../../wiki" class="">百科</a><a href="../../community/" class="on">社群</a><a href="../../group-buy/" class="">合作</a><a href="../../picks" class="">島嶼地圖</a><a href="../../updates" class="">更新日誌</a><a href="../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../download">下載 App</a>
 </div></header>
 <main>
-<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../">社群討論</a> › 大人秘技</nav><p class="sc-eyebrow">社群</p><h1>大人秘技</h1><p class="lead">大家分享的生活撇步與實用經驗。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">198　·　第 1/9 頁</span></h2>
+<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../">社群討論</a> › 大人秘技</nav><p class="sc-eyebrow">社群</p><h1>大人秘技</h1><p class="lead">大家分享的生活撇步與實用經驗。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">199　·　第 1/9 頁</span></h2>
 <div class="pgrid"><a class="pcard" href="../p/1ff8012a-38fa-48a5-9480-efc45a11d601" style="animation-delay:0.00s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">M</span><span class="who">Meow</span></div>
   <div class="p-title">機車內必備</div>
@@ -996,7 +1008,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#F2D9A0">E</span><span class="who">EC</span></div>
   <div class="p-title">婚禮紅包建議參考</div>
   <div class="p-excerpt">可以包的數字如下 一人前往： $2000 $2600 $2800 視交情和宴會場所而定，兩千是一般交情常見金額，也是最保險的不失禮保底金額，交情更好可以往上加。 攜伴參加（共兩人前往）： $3600 $3800 交情更好能往上加，但因為四、五都不行，再加上去必須六開頭了。 攜家帶眷參加（最多共四人）…</div>
-  <div class="p-meta">0 則補充 · 246 讚</div>
+  <div class="p-meta">0 則補充 · 254 讚</div>
 </a><a class="pcard" href="../p/f1a4ad98-c3fa-4a7c-9c76-6bff42597635" style="animation-delay:0.24s">
   <div class="byline"><span class="avatar" style="background:#A0C4D8">水</span><span class="who">水蜜頭罐桃舒芙蕾</span></div>
   <div class="p-title">當性私密影像被外流，你該怎麼辦？四個步驟保護自己</div>
@@ -1011,7 +1023,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#F2D9A0">E</span><span class="who">EC</span></div>
   <div class="p-title">關你屁事關我屁事</div>
   <div class="p-excerpt">要學會關你屁事和關我屁事，練習分離自己的事和別人的事，不要讓別人的屁事影響到你，也不要讓別人無聊的發言或是意見影響到你，在慢慢成為大人的路上會比較輕鬆。</div>
-  <div class="p-meta">0 則補充 · 221 讚</div>
+  <div class="p-meta">0 則補充 · 223 讚</div>
 </a><a class="pcard" href="../p/8df78363-a18b-465a-8c8e-07de47061e5a" style="animation-delay:0.33s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">滾</span><span class="who">滾筒洗衣機</span></div>
   <div class="p-title">外婆給我的筆記1——菜市場買菜</div>
@@ -1021,7 +1033,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#A8C6A1">已</span><span class="who">已惡意取得</span></div>
   <div class="p-title">何謂「人情」，如何辨識及償還？</div>
   <div class="p-excerpt">最容易欠下重人情的，通常不是花很多錢，而是別人替你承擔了原本屬於你的風險。例如替你向主管擔保、替你介紹重要人物、用自己的名聲保證你可靠。這類人情一定要特別珍惜，因為你若做砸了，受影響的人不只有你。 以下分點詳述： 1. 先分清楚對方付出的是「舉手之勞」還是「人情」。 幫你按電梯、順手拿東西，一般不用…</div>
-  <div class="p-meta">0 則補充 · 214 讚</div>
+  <div class="p-meta">0 則補充 · 216 讚</div>
 </a><a class="pcard" href="../p/d6470e88-fcda-4958-a4e2-8273f0e32598" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">菜</span><span class="who">菜逼八</span></div>
   <div class="p-title">你也覺得機車換機油太貴了嗎？</div>
@@ -1036,12 +1048,12 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#F2D9A0">ㄒ</span><span class="who">ㄒˉㄏˉ</span></div>
   <div class="p-title">租屋打掃小技巧</div>
   <div class="p-excerpt">到租屋處結果冰箱異味很重？ 除了用咖啡渣跟檸檬 最快的除臭方式是在冰箱平鋪放一張濕的洗臉巾 （（要通電））放幾個小時到一天即可喔！</div>
-  <div class="p-meta">0 則補充 · 181 讚</div>
+  <div class="p-meta">0 則補充 · 182 讚</div>
 </a><a class="pcard" href="../p/0d4b54cc-423c-4e1a-b7e0-45bfbe8fcbcf" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#A0C4D8">站</span><span class="who">站長老大</span></div>
   <div class="p-title">大人秘技 現在可以發圖片囉！</div>
   <div class="p-excerpt">但有更新的人才看得到～嘻嘻 看到的人下面報數！</div>
-  <div class="p-meta">0 則補充 · 174 讚</div>
+  <div class="p-meta">0 則補充 · 175 讚</div>
 </a><a class="pcard" href="../p/5ca3a622-24af-4a3b-8896-87f84ecb157d" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">J</span><span class="who">Joey</span></div>
   <div class="p-title">信用致富小秘訣Ep.1 為什麼信用卡很重要？為什麼不是簽帳卡？</div>
@@ -1051,7 +1063,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#F2D9A0">快</span><span class="who">快樂蘿蔔糕(･˓◞･)</span></div>
   <div class="p-title">輕便雨衣要回收！</div>
   <div class="p-excerpt">超商或夜市買的輕便雨衣屬於單一塑膠材質（廢塑膠類），可以直接交給清潔隊的資源回收車回收。 回收輕便雨衣的注意事項 1. 去除雜物：丟入回收車前，請先拔除帽子或衣領上的伸縮繩、束口繩等非塑膠材質。 2. 清理髒污：若沾有泥沙或明顯油污，請先簡單擦拭乾淨再回收。 不可回收對照：厚重雨衣、兩件式雨衣、雨傘…</div>
-  <div class="p-meta">0 則補充 · 166 讚</div>
+  <div class="p-meta">0 則補充 · 167 讚</div>
 </a><a class="pcard" href="../p/6c9c6284-724d-4dd1-bec3-adc0fd85a33f" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">冰</span><span class="who">冰玥</span></div>
   <div class="p-title">無限次免除跨行轉帳手續費</div>
@@ -1066,17 +1078,17 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#F2B5A0">喬</span><span class="who">喬婷 張</span></div>
   <div class="p-title">姨媽血漬也能還能這樣清～</div>
   <div class="p-excerpt">姨媽期間最討厭的就是漏到小褲褲上， 每當漏上時，居家中沒有大創去血漬那罐， 那就試試嬌生～沒錯！就是洗澡用ph 5.5的嬌生， 拿來洗內褲上的血漬真的超好用👍 平常還能用來洗澡～小資族的你一罐底兩用💕</div>
+  <div class="p-meta">0 則補充 · 152 讚</div>
+</a><a class="pcard" href="../p/0ba92930-1242-4b4c-b0ce-349b940d8541" style="animation-delay:0.36s">
+  <div class="byline"><span class="avatar" style="background:#A8C6A1">阿</span><span class="who">阿齊</span></div>
+  <div class="p-title">冬天洗澡浴室不發霉</div>
+  <div class="p-excerpt">洗完熱水澡用冷水把牆壁地板沖過一遍可以大幅降低發霉的狀況</div>
   <div class="p-meta">0 則補充 · 149 讚</div>
 </a><a class="pcard" href="../p/2433ad3c-b93c-4e4b-890b-2cd26e04c407" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#F2B5A0">里</span><span class="who">里</span></div>
   <div class="p-title">戶政事務所、區公所、國稅局、地政事務所</div>
   <div class="p-excerpt">▪️戶政事務所：跟你的身世、住哪裡有關 身分證、自然人憑證、改名、遷戶籍 戶籍謄本、戶口名簿 結婚登記、死亡登記等 門牌編釘、門牌更新等 ▪️區公所：跟你的居住環境、社會福利有關 當兵、抽籤、役男出境、延役等 健保投保、國民年金 育兒津貼、兒少補助、發展遲緩兒童早期治療補助（早療） 急難補助、急難紓…</div>
   <div class="p-meta">0 則補充 · 149 讚</div>
-</a><a class="pcard" href="../p/d51092ed-398b-407a-8271-5f429652a27d" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#F2D9A0">C</span><span class="who">Calvin.W</span></div>
-  <div class="p-title">再也不用麻煩什麼不能入境</div>
-  <div class="p-excerpt">網頁叫做-AI入境物品檢查 雖然不是政府的網站，但是你只要上傳一張照片就能判斷是否可以入境！ 如果還是不放心還是要檢查 財政部關務署 及 農業部動植物防疫檢疫署官網喔～</div>
-  <div class="p-meta">0 則補充 · 146 讚</div>
 </a>
 </div><nav class="collection-pages" aria-label="大人秘技頁碼"><a href="/community/tips/" aria-current="page">1</a><a href="/community/tips/page/2/">2</a><a href="/community/tips/page/3/">3</a><a href="/community/tips/page/4/">4</a><a href="/community/tips/page/5/">5</a><a href="/community/tips/page/6/">6</a><a href="/community/tips/page/7/">7</a><a href="/community/tips/page/8/">8</a><a href="/community/tips/page/9/">9</a></nav>
 <div class="join-cta">

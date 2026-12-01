@@ -14,7 +14,7 @@
 <meta property="og:title" content="廚房與食物｜初級大人手冊">
 <meta property="og:description" content="廚房與食物：煮飯、保存、挑食材、微波爐，7 篇查證內容。">
 <meta property="og:url" content="https://adultingguide.tw/c/kitchen">
-<meta property="og:image" content="https://adultingguide.tw/assets/cat_benefits.png">
+<meta property="og:image" content="https://adultingguide.tw/assets/cat_kitchen.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://adultingguide.tw/"}, {"@type": "ListItem", "position": 2, "name": "廚房與食物", "item": "https://adultingguide.tw/c/kitchen"}]}</script>
 <style>
@@ -723,6 +723,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
 .chips a { padding:0.45rem 0.95rem; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--ink); font-weight:700; font-size:0.9rem; }
 .chips a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
+/* 分段錨點（/c/benefits 分類鈕、縣市鈕跳段）：讓出頂端固定導覽列（build_site header.site，sticky）——
+   2026-12-01 無頭瀏覽器量到桌機（>700px）65px、手機（≤700px，導覽換第二行）97px，各加 16px 讓標題不貼邊。 */
+.sec-title[id] { scroll-margin-top:81px; }
+@media (max-width:700px) { .sec-title[id] { scroll-margin-top:113px; } }
+.bf-city-chips { margin-top:0.9rem; }
+.bf-city-chips a { font-size:0.85rem; padding:0.35rem 0.85rem; font-weight:600; }
+.sec-title.bf-city-title { margin-top:1.6rem; }
+.bf-city-title h3 { font-size:1.1rem; font-weight:800; color:var(--ink); }
 .count-chip { display:inline-block; margin-top:0.9rem; padding:0.3rem 0.85rem; border-radius:999px; background:#fff; border:1px solid var(--line);
               color:var(--ink); font-weight:800; font-size:0.9rem; }
 .cat-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:0.9rem; margin-top:1.4rem; }
@@ -835,6 +843,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .dcard::before { content:"\201C"; position:absolute; right:0.8rem; top:-0.6rem; font-size:4.6rem; font-weight:800; color:#FFE3D6; line-height:1; }
 .dcard:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .dcard strong { position:relative; font-size:1rem; font-weight:700; line-height:1.75; flex:1; }
+.bf-facts { margin-top:2rem; background:#FFF5EF; border-radius:16px; padding:1rem 1.2rem; display:grid; gap:0.75rem; }
+.bf-facts div { display:grid; gap:0.15rem; }
+.bf-facts dt { font-size:0.8rem; color:var(--sub); font-weight:700; }
+.bf-facts dd { margin:0; font-size:0.98rem; line-height:1.7; color:var(--ink); }
 .dcard small { margin-top:0.8rem; color:var(--orange); font-weight:800; font-size:0.8rem; line-height:1.5; }
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CFXBV5V5S9"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("set", {"event_source":"website"}); gtag("config", "G-CFXBV5V5S9", {"event_source":"website"});</script><script data-goatcounter="https://adultingguide.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -847,7 +859,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <nav class="site-nav"><a href="../features" class="">功能</a><a href="../wiki" class="on">百科</a><a href="../community/" class="">社群</a><a href="../group-buy/" class="">合作</a><a href="../picks" class="">島嶼地圖</a><a href="../updates" class="">更新日誌</a><a href="../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../download">下載 App</a>
 </div></header>
 <main>
-<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../wiki">百科</a> › 廚房與食物</nav><p class="sc-eyebrow">百科分類</p><h1>廚房與食物</h1><p class="lead">煮飯、保存、挑食材、微波爐</p><span class="count-chip">7 篇</span></div></div></section><div class="sc-in"><div class="cards" data-stagger><a class="card" href="../a/life-2"><strong>第一次煮飯：電鍋萬用 5 道菜</strong><span>剛搬出來不會煮？一台電鍋、外鍋一杯水，新手也能煮出五道菜。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/life-6"><strong>下廚省力小撇步</strong><span>下廚總有些卡手的小地方，學會幾招就順多了。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/life-7"><strong>食材延長保鮮</strong><span>東西買回來沒幾天就壞？幾個正確放法讓它們更耐放。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/food-1"><strong>蔬菜水果怎麼挑</strong><span>在市場或超市怎麼一眼挑到好的，看得到摸得到的判斷。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/food-2"><strong>肉品海鮮怎麼挑</strong><span>生鮮新不新鮮，看顏色、氣味、彈性三個重點。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/cook-1"><strong>煮飯基礎：電鍋水量、食材處理</strong><span>電鍋外鍋加多少水、菜要不要洗、肉怎麼退冰，煮飯前的基本功。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/microwave-1"><strong>微波爐怎麼用、什麼不能放</strong><span>金屬不能放、保鮮膜要戳洞，微波爐安全用法和加熱訣竅。</span><small>最後查證 2026-10-25</small></a></div></div><section class="sc-final" data-reveal><div class="sc-sec-head"><h2>這類的事，App 裡也查得到</h2></div><div class="sc-actions"><a class="sc-btn" data-store="ios" href="https://apps.apple.com/app/apple-store/id6763735472?pt=128418142&ct=Website&mt=8" rel="noopener">iPhone 下載</a><a class="sc-btn outline" data-store="android" href="https://play.google.com/store/apps/details?id=com.paperclip.adultingguide" rel="noopener">Android 下載</a></div></section>
+<section class="pagehead"><div class="sc-in"><div class="pagehead-img"><div data-reveal><nav class="crumb"><a href="../wiki">百科</a> › 廚房與食物</nav><p class="sc-eyebrow">百科分類</p><h1>廚房與食物</h1><p class="lead">煮飯、保存、挑食材、微波爐</p><span class="count-chip">7 篇</span></div><img src="../assets/cat_kitchen.png" alt="" data-reveal></div></div></section><div class="sc-in"><div class="cards" data-stagger><a class="card" href="../a/life-2"><strong>第一次煮飯：電鍋萬用 5 道菜</strong><span>剛搬出來不會煮？一台電鍋、外鍋一杯水，新手也能煮出五道菜。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/life-6"><strong>下廚省力小撇步</strong><span>下廚總有些卡手的小地方，學會幾招就順多了。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/life-7"><strong>食材延長保鮮</strong><span>東西買回來沒幾天就壞？幾個正確放法讓它們更耐放。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/food-1"><strong>蔬菜水果怎麼挑</strong><span>在市場或超市怎麼一眼挑到好的，看得到摸得到的判斷。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/food-2"><strong>肉品海鮮怎麼挑</strong><span>生鮮新不新鮮，看顏色、氣味、彈性三個重點。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/cook-1"><strong>煮飯基礎：電鍋水量、食材處理</strong><span>電鍋外鍋加多少水、菜要不要洗、肉怎麼退冰，煮飯前的基本功。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/microwave-1"><strong>微波爐怎麼用、什麼不能放</strong><span>金屬不能放、保鮮膜要戳洞，微波爐安全用法和加熱訣竅。</span><small>最後查證 2026-10-25</small></a></div></div><section class="sc-final" data-reveal><div class="sc-sec-head"><h2>這類的事，App 裡也查得到</h2></div><div class="sc-actions"><a class="sc-btn" data-store="ios" href="https://apps.apple.com/app/apple-store/id6763735472?pt=128418142&ct=Website&mt=8" rel="noopener">iPhone 下載</a><a class="sc-btn outline" data-store="android" href="https://play.google.com/store/apps/details?id=com.paperclip.adultingguide" rel="noopener">Android 下載</a></div></section>
 </main>
 <footer class="site"><div class="wrap">
   <nav class="foot-nav">

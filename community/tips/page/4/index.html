@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6763735472">
 <title>大人秘技（第 4 頁）｜初級大人手冊 社群</title>
-<meta name="description" content="大家分享的生活撇步與實用經驗。第 4 頁，共 198 則。">
+<meta name="description" content="大家分享的生活撇步與實用經驗。第 4 頁，共 199 則。">
 <link rel="canonical" href="https://adultingguide.tw/community/tips/page/4/">
 <link rel="icon" type="image/png" href="../../../../assets/app-icon.png">
 <link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="初級大人手冊">
 <meta property="og:title" content="大人秘技（第 4 頁）｜初級大人手冊 社群">
-<meta property="og:description" content="大家分享的生活撇步與實用經驗。第 4 頁，共 198 則。">
+<meta property="og:description" content="大家分享的生活撇步與實用經驗。第 4 頁，共 199 則。">
 <meta property="og:url" content="https://adultingguide.tw/community/tips/page/4/">
 <meta property="og:image" content="https://adultingguide.tw/assets/cat_benefits.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -723,6 +723,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
 .chips a { padding:0.45rem 0.95rem; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--ink); font-weight:700; font-size:0.9rem; }
 .chips a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
+/* 分段錨點（/c/benefits 分類鈕、縣市鈕跳段）：讓出頂端固定導覽列（build_site header.site，sticky）——
+   2026-12-01 無頭瀏覽器量到桌機（>700px）65px、手機（≤700px，導覽換第二行）97px，各加 16px 讓標題不貼邊。 */
+.sec-title[id] { scroll-margin-top:81px; }
+@media (max-width:700px) { .sec-title[id] { scroll-margin-top:113px; } }
+.bf-city-chips { margin-top:0.9rem; }
+.bf-city-chips a { font-size:0.85rem; padding:0.35rem 0.85rem; font-weight:600; }
+.sec-title.bf-city-title { margin-top:1.6rem; }
+.bf-city-title h3 { font-size:1.1rem; font-weight:800; color:var(--ink); }
 .count-chip { display:inline-block; margin-top:0.9rem; padding:0.3rem 0.85rem; border-radius:999px; background:#fff; border:1px solid var(--line);
               color:var(--ink); font-weight:800; font-size:0.9rem; }
 .cat-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:0.9rem; margin-top:1.4rem; }
@@ -835,6 +843,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .dcard::before { content:"\201C"; position:absolute; right:0.8rem; top:-0.6rem; font-size:4.6rem; font-weight:800; color:#FFE3D6; line-height:1; }
 .dcard:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .dcard strong { position:relative; font-size:1rem; font-weight:700; line-height:1.75; flex:1; }
+.bf-facts { margin-top:2rem; background:#FFF5EF; border-radius:16px; padding:1rem 1.2rem; display:grid; gap:0.75rem; }
+.bf-facts div { display:grid; gap:0.15rem; }
+.bf-facts dt { font-size:0.8rem; color:var(--sub); font-weight:700; }
+.bf-facts dd { margin:0; font-size:0.98rem; line-height:1.7; color:var(--ink); }
 .dcard small { margin-top:0.8rem; color:var(--orange); font-weight:800; font-size:0.8rem; line-height:1.5; }
 
 .comm-hero { padding:2.4rem 0 0.4rem; }
@@ -956,7 +968,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../picks" class="">島嶼地圖</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
 </div></header>
 <main>
-<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 大人秘技</nav><p class="sc-eyebrow">社群</p><h1>大人秘技</h1><p class="lead">大家分享的生活撇步與實用經驗。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">198　·　第 4/9 頁</span></h2>
+<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 大人秘技</nav><p class="sc-eyebrow">社群</p><h1>大人秘技</h1><p class="lead">大家分享的生活撇步與實用經驗。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">199　·　第 4/9 頁</span></h2>
 <div class="pgrid"><a class="pcard" href="../../../p/ecf5a568-2a11-404c-bd2f-ef0e1812e979" style="animation-delay:0.00s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">C</span><span class="who">Calvin.W</span></div>
   <div class="p-title">31歲前，通往世界的神卡：IYTC </div>
@@ -976,7 +988,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#B8D0A0">魚</span><span class="who">魚魚</span></div>
   <div class="p-title">補充所有免費癌症篩檢</div>
   <div class="p-excerpt">1. 胃癌（2026年最新納入） 對象： 45～74歲民眾。頻率： 終身補助 1 次。 項目： 幽門螺旋桿菌「糞便抗原檢測」（非侵入性）。 2. 肺癌對象：具肺癌家族史：45～74歲男性或40～74歲女性（父母、子女或兄弟姊妹曾確診肺癌）。 重度吸菸史：50～74歲吸菸史達 20 包-年以上，有意願…</div>
-  <div class="p-meta">0 則補充 · 69 讚</div>
+  <div class="p-meta">0 則補充 · 70 讚</div>
 </a><a class="pcard" href="../../../p/0827cabb-992d-4b16-9425-bdcabb60f232" style="animation-delay:0.12s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">電</span><span class="who">電鰻會被電鰻的電給電死嗎</span></div>
   <div class="p-title">車禍時該做的事</div>
@@ -1072,10 +1084,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="p-title">機車直接左轉的方法</div>
   <div class="p-excerpt">#如何直接左轉 一、在路口前 50 至 60 公尺準備靠左，打左轉方向燈，並靠向車道左側準備變換車道 二、找到適當時機匯入內側車道右側 三、行駛到路口中心停等，觀察對向車流，確認沒有直行車，同時評估視覺死角內是否有來車。尤其當對向也有車輛要左轉時更要注意(EP08曾提到這類死角)，死角會出現在該左轉…</div>
   <div class="p-meta">0 則補充 · 58 讚</div>
-</a><a class="pcard" href="../../../p/9f8dd4d0-25eb-4f75-895e-d91e59dc8fa1" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#A0C4D8">錢</span><span class="who">錢包丟了的課程</span></div>
-  <div class="p-title">漂白水要濃縮著用（注意事項）</div>
-  <div class="p-excerpt">1. 不要直接倒進除濕機，以為可以除臭，對肺很不好的！ 2.不要直接倒進水管，容易侵蝕水管造成漏水… 3.打掃時使用注意稀釋比例！還有要戴口罩😷避免肺部受傷。 4.可以用來洗洗衣機唷，一個月洗一次吧， 按照自家洗衣機的容量調配1:100至1:500的漂白水：水比例，可以直接設定洗衣，浸泡不超過3小時…</div>
+</a><a class="pcard" href="../../../p/c488928e-6df0-474c-8de5-fb94012042e3" style="animation-delay:0.36s">
+  <div class="byline"><span class="avatar" style="background:#F2B5A0">抹</span><span class="who">抹茶星冰樂</span></div>
+  <div class="p-title">大創血漬清潔劑</div>
+  <div class="p-excerpt">在大創有一種可以清潔月經來的時候內褲、褲子或是裙子上血漬的淨潔劑，50還60塊而已超便宜，啊小小罐的80ml，粉色的瓶子上面有一個白色女生的剪影，啊用的時候就先用冷水大致清一下褲子的血跡，然後再倒一點點那個血漬清潔劑上去，很有用的。</div>
   <div class="p-meta">0 則補充 · 57 讚</div>
 </a>
 </div><nav class="collection-pages" aria-label="大人秘技頁碼"><a href="/community/tips/">1</a><a href="/community/tips/page/2/">2</a><a href="/community/tips/page/3/">3</a><a href="/community/tips/page/4/" aria-current="page">4</a><a href="/community/tips/page/5/">5</a><a href="/community/tips/page/6/">6</a><a href="/community/tips/page/7/">7</a><a href="/community/tips/page/8/">8</a><a href="/community/tips/page/9/">9</a></nav>

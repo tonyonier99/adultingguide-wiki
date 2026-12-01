@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6763735472">
 <title>我要發問（第 17 頁）｜初級大人手冊 社群</title>
-<meta name="description" content="第一次遇到的生活難題，看看大家怎麼問、怎麼回答。第 17 頁，共 694 則。">
+<meta name="description" content="第一次遇到的生活難題，看看大家怎麼問、怎麼回答。第 17 頁，共 698 則。">
 <link rel="canonical" href="https://adultingguide.tw/community/questions/page/17/">
 <link rel="icon" type="image/png" href="../../../../assets/app-icon.png">
 <link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="初級大人手冊">
 <meta property="og:title" content="我要發問（第 17 頁）｜初級大人手冊 社群">
-<meta property="og:description" content="第一次遇到的生活難題，看看大家怎麼問、怎麼回答。第 17 頁，共 694 則。">
+<meta property="og:description" content="第一次遇到的生活難題，看看大家怎麼問、怎麼回答。第 17 頁，共 698 則。">
 <meta property="og:url" content="https://adultingguide.tw/community/questions/page/17/">
 <meta property="og:image" content="https://adultingguide.tw/assets/cat_benefits.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -723,6 +723,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
 .chips a { padding:0.45rem 0.95rem; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--ink); font-weight:700; font-size:0.9rem; }
 .chips a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
+/* 分段錨點（/c/benefits 分類鈕、縣市鈕跳段）：讓出頂端固定導覽列（build_site header.site，sticky）——
+   2026-12-01 無頭瀏覽器量到桌機（>700px）65px、手機（≤700px，導覽換第二行）97px，各加 16px 讓標題不貼邊。 */
+.sec-title[id] { scroll-margin-top:81px; }
+@media (max-width:700px) { .sec-title[id] { scroll-margin-top:113px; } }
+.bf-city-chips { margin-top:0.9rem; }
+.bf-city-chips a { font-size:0.85rem; padding:0.35rem 0.85rem; font-weight:600; }
+.sec-title.bf-city-title { margin-top:1.6rem; }
+.bf-city-title h3 { font-size:1.1rem; font-weight:800; color:var(--ink); }
 .count-chip { display:inline-block; margin-top:0.9rem; padding:0.3rem 0.85rem; border-radius:999px; background:#fff; border:1px solid var(--line);
               color:var(--ink); font-weight:800; font-size:0.9rem; }
 .cat-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:0.9rem; margin-top:1.4rem; }
@@ -835,6 +843,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .dcard::before { content:"\201C"; position:absolute; right:0.8rem; top:-0.6rem; font-size:4.6rem; font-weight:800; color:#FFE3D6; line-height:1; }
 .dcard:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .dcard strong { position:relative; font-size:1rem; font-weight:700; line-height:1.75; flex:1; }
+.bf-facts { margin-top:2rem; background:#FFF5EF; border-radius:16px; padding:1rem 1.2rem; display:grid; gap:0.75rem; }
+.bf-facts div { display:grid; gap:0.15rem; }
+.bf-facts dt { font-size:0.8rem; color:var(--sub); font-weight:700; }
+.bf-facts dd { margin:0; font-size:0.98rem; line-height:1.7; color:var(--ink); }
 .dcard small { margin-top:0.8rem; color:var(--orange); font-weight:800; font-size:0.8rem; line-height:1.5; }
 
 .comm-hero { padding:2.4rem 0 0.4rem; }
@@ -956,63 +968,88 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../picks" class="">島嶼地圖</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
 </div></header>
 <main>
-<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 我要發問</nav><p class="sc-eyebrow">社群</p><h1>我要發問</h1><p class="lead">第一次遇到的生活難題，看看大家怎麼問、怎麼回答。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">694　·　第 17/29 頁</span></h2>
-<div class="pgrid"><a class="pcard" href="../../../p/fd6ae895-8073-4e9e-aae0-fb7fb62b6721" style="animation-delay:0.00s">
+<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 我要發問</nav><p class="sc-eyebrow">社群</p><h1>我要發問</h1><p class="lead">第一次遇到的生活難題，看看大家怎麼問、怎麼回答。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">698　·　第 17/30 頁</span></h2>
+<div class="pgrid"><a class="pcard" href="../../../p/f2bef8d1-d2d4-4617-a79f-884436d15c28" style="animation-delay:0.00s">
+  <div class="byline"><span class="avatar" style="background:#E8A0A8">👾</span><span class="who">👾</span></div>
+  <div class="p-title">工讀存不到錢</div>
+  <div class="p-excerpt">我是一名高二生，我早上上課下課打工 家裡住 我覺得這種生活挺好，但我三餐基本上除了放假 都是自己出錢。 我在意的是我這樣其實存不到多少錢⋯⋯ 曾遇到過過來人告訴我 租房這些費用、大學零零散散 初期就要快十萬 （跟家人吵架過所以我打算一大學我就自己搬走，已經認真覺得生活方式跟家人真的很不合，從國中吵到…</div>
+  <div class="p-meta">2 則回答 · 0 讚</div>
+</a><a class="pcard" href="../../../p/d94d00d2-0663-425c-ac3d-f03348c37b21" style="animation-delay:0.03s">
+  <div class="byline"><span class="avatar" style="background:#F2B5A0">楷</span><span class="who">楷楷</span></div>
+  <div class="p-title">我想知道買中古車桃園有推薦的店嗎最近新聞鬧很大我有點擔心</div>
+  <div class="p-excerpt">我想知道買中古車的訣竅</div>
+  <div class="p-meta">2 則回答 · 0 讚</div>
+</a><a class="pcard" href="../../../p/e9df712c-afc7-440e-a57b-e17381b713f4" style="animation-delay:0.06s">
+  <div class="byline"><span class="avatar" style="background:#B8D0A0">剛</span><span class="who">剛</span></div>
+  <div class="p-title">娃娃發霉怎麼洗？😭</div>
+  <div class="p-excerpt">買了好多年的娃娃，可能沒有存放好，拿出來都發霉了黃黃的，要怎麼洗才好呢？擔心用洗衣機洗，很可能會壞掉？ 還有晾曬好像也不能直接夾起來？</div>
+  <div class="p-meta">1 則回答 · 0 讚</div>
+</a><a class="pcard" href="../../../p/39312c0f-58ff-4489-a8d2-0737b9d07098" style="animation-delay:0.09s">
+  <div class="byline"><span class="avatar" style="background:#E8A0A8">S</span><span class="who">S7</span></div>
+  <div class="p-title">國際牌冰箱一直修不好😭😭😭求助</div>
+  <div class="p-excerpt">求助🙏🙏🙏「國際牌冰箱一直修不好，現在連原本沒問題的冷凍門都無法密合了 2024 年在全國電子買的國際牌冰箱，使用約一年後冷藏室開始持續漏水、凝結水珠，保固期過了，今年使用第二年 但全國電子有五年保。先與全國電子練習他們派合作的國際牌維修師傅來 前前後後已維修多次，甚至來看的時候建議我們換新的門，後…</div>
+  <div class="p-meta">2 則回答 · 0 讚</div>
+</a><a class="pcard" href="../../../p/0b3be119-2151-44a0-b994-6bd0859ab795" style="animation-delay:0.12s">
+  <div class="byline"><span class="avatar" style="background:#A8C6A1">大</span><span class="who">大胖</span></div>
+  <div class="p-title">前同事欠錢不還</div>
+  <div class="p-excerpt">前公司離職一年多了，同事欠錢不還，一開始就是有理由說下個月再還，到現在只還不到三分之一，上次還錢是五個月之前，上月月底突然上班嗎？沒其他下文，想詢問大家都是如何處理，剩下未歸還的錢大概快三萬，上次想要回，只有被已讀而已</div>
+  <div class="p-meta">2 則回答 · 0 讚</div>
+</a><a class="pcard" href="../../../p/fd6ae895-8073-4e9e-aae0-fb7fb62b6721" style="animation-delay:0.15s">
   <div class="byline"><span class="avatar" style="background:#A0C4D8">哈</span><span class="who">哈密瓜</span></div>
   <div class="p-title">雨天如何騎機車</div>
   <div class="p-excerpt">如題，下大雨的時候該怎麼騎機車？護目鏡永遠都是模糊的，有時候還會有水氣擋住視線( ･᷄ὢ･᷅ )有看過有人說夾抹布，但我是3/4的安全帽，而且毛巾不是也會濕嗎？問了好多人都無解🥲</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/932f234c-f6ed-4906-8810-151f6a4a469b" style="animation-delay:0.03s">
+</a><a class="pcard" href="../../../p/932f234c-f6ed-4906-8810-151f6a4a469b" style="animation-delay:0.18s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">S</span><span class="who">Sheng Wu</span></div>
   <div class="p-title">如何處理壞掉的按摩椅？</div>
   <div class="p-excerpt">家中的按摩椅已經買十年了。這期間按摩的力道已經越來越弱。並且自從3年前，收編一隻貓咪後。咪咪更是用它來練爪功。按摩椅的氣囊也洩氣了。現在成為咪咪的小窩。 想請教各位，都怎麼處理家中的按摩椅？</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/7182871b-812c-47f3-8ff7-869450d2ea67" style="animation-delay:0.06s">
+</a><a class="pcard" href="../../../p/7182871b-812c-47f3-8ff7-869450d2ea67" style="animation-delay:0.21s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">姝</span><span class="who">姝婷</span></div>
   <div class="p-title">海上網路怎麼選</div>
   <div class="p-excerpt">跟朋友第一次搭郵輪出去玩只能買船上的網路嗎有沒有其他方案可以選因為船上的好貴...</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/f5fcf8cb-0a20-43ec-a058-3af0a7f45220" style="animation-delay:0.09s">
+</a><a class="pcard" href="../../../p/f5fcf8cb-0a20-43ec-a058-3af0a7f45220" style="animation-delay:0.24s">
   <div class="byline"><span class="avatar" style="background:#A0C4D8">Y</span><span class="who">Yi H</span></div>
   <div class="p-title">請問慈濟護理系好上嗎？</div>
   <div class="p-excerpt">因為目前不是就讀相關類科，本身是高職生，但對護理方面有感興趣，可能要考學測，想問護理科好上嗎？</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/a2a68938-14d1-4fef-b75d-20e37e51c0f9" style="animation-delay:0.12s">
+</a><a class="pcard" href="../../../p/a2a68938-14d1-4fef-b75d-20e37e51c0f9" style="animation-delay:0.27s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">新</span><span class="who">新手小白轉大人</span></div>
   <div class="p-title">機車貸款</div>
   <div class="p-excerpt">如果有多賺錢的好機車貸款可以一次繳2、3期嗎？</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/0d067a3e-9b4b-420b-b423-d26499a17901" style="animation-delay:0.15s">
+</a><a class="pcard" href="../../../p/0d067a3e-9b4b-420b-b423-d26499a17901" style="animation-delay:0.30s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">s</span><span class="who">sy</span></div>
   <div class="p-title">香港人打算搬台灣 有哪些要注意</div>
   <div class="p-excerpt">香港人剛拿到台灣的工作簽證 ，正準備辦理居留證，有什麼是需要知道的嗎？ 例如 租屋補助可以申請嗎？ 入籍是什麼？ 社會住宅是類似香港的公屋嗎？香港人可以租嗎？</div>
   <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/f5f19753-8f6b-49ab-ad06-8a3923c6d136" style="animation-delay:0.18s">
+</a><a class="pcard" href="../../../p/f5f19753-8f6b-49ab-ad06-8a3923c6d136" style="animation-delay:0.33s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">三</span><span class="who">三歲大人🍼</span></div>
   <div class="p-title">左撇子</div>
   <div class="p-excerpt">本人是左撇子，平常買原子筆怎麼買怎麼寫斷水 ，還會寫到最後手整個髒掉，有沒有人能推薦一下好用的原子筆🖊️（平常都習慣用0.38的）</div>
   <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/07109f2c-2cd9-4a7d-9a25-35c561e402ea" style="animation-delay:0.21s">
+</a><a class="pcard" href="../../../p/07109f2c-2cd9-4a7d-9a25-35c561e402ea" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">亞</span><span class="who">亞伯拉罕的老婆</span></div>
   <div class="p-title">失眠看精神科</div>
   <div class="p-excerpt">請問如何判斷家中長輩睡眠困擾何時需要求醫？</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/30947a99-7dc1-4a43-98b6-8b359ebb6f1d" style="animation-delay:0.24s">
+</a><a class="pcard" href="../../../p/30947a99-7dc1-4a43-98b6-8b359ebb6f1d" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">X</span><span class="who">Xinnn</span></div>
   <div class="p-title">機車考試</div>
   <div class="p-excerpt">請問我現在還沒18，10月就18歲了，可以在9月預約10月的機車考試嗎？</div>
   <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/1eae76a6-2baf-4984-8f7c-ee9d31efc18f" style="animation-delay:0.27s">
+</a><a class="pcard" href="../../../p/1eae76a6-2baf-4984-8f7c-ee9d31efc18f" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">噴</span><span class="who">噴火龍山寺</span></div>
   <div class="p-title">台灣大哥大企業客戶專案好嗎？</div>
   <div class="p-excerpt">本人3年前是NP攜碼到台哥大，現在發現公司有企業客戶優惠，4G吃到飽不降速499/月，網內免費、網外每月150分鐘、市話50分鐘，想問大家這種方案好嗎？還是我要繼續NP攜碼，只是看地標網通現在好像都沒什麼退佣了，懇請解惑，謝謝！</div>
   <div class="p-meta">3 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/2863152b-3b59-4324-b297-c72d30412114" style="animation-delay:0.30s">
+</a><a class="pcard" href="../../../p/2863152b-3b59-4324-b297-c72d30412114" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">可</span><span class="who">可頌 ㄧ顆</span></div>
   <div class="p-title">第三責任險</div>
   <div class="p-excerpt">車子是媽媽的名字，發現只有強制險，想要保第三責任險，但發現五花八門，騎的是三年以上的長頸鹿Gogoro，想問大家要怎麼選比較適合。</div>
   <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/79c6b63a-c1d6-49db-bb4d-74f4753dd1d5" style="animation-delay:0.33s">
+</a><a class="pcard" href="../../../p/79c6b63a-c1d6-49db-bb4d-74f4753dd1d5" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">林</span><span class="who">林</span></div>
   <div class="p-title">提前離職要付賠償金</div>
   <div class="p-excerpt">簽了一份合約工作到11月底 但目前因為工作跟招募內容寫的部分有出入有出入預計做到9月底 查了相關法規提前離職要付賠償金是違法的 不知道有人有遇過相關的類似經驗嗎？ （目前在海外工作可能情況較特殊 但有查了兩個國家這類的情況皆為違法）</div>
@@ -1052,33 +1089,8 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="p-title">同事變朋友</div>
   <div class="p-excerpt">想問一下同事真的能當朋友嗎 真的會有人同事變成朋友嗎 應該說工作環境好的話也有機會同事變朋友嗎</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/44cad6bc-45c9-4655-8354-8c44c8961003" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#B8D0A0">J</span><span class="who">Jr</span></div>
-  <div class="p-title">普渡要拜地基主嗎？</div>
-  <div class="p-excerpt">普渡要拜地基主嗎？</div>
-  <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/791fb4a0-9a81-40fd-b1fc-c906dcdf9e45" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#F2D9A0">見</span><span class="who">見宇</span></div>
-  <div class="p-title">薪轉戶如果只做半年可以不開嗎</div>
-  <div class="p-excerpt">公司一開始是說其他帳號沒問題但要扣手續費 入職的時候才知道他們還是希望可以去開跟他們一樣的帳戶 我如果要開戶一定是要請假兩個小時以上 請假扣薪跟半年手續費（含一個月報銷兩次）感覺差不多 如果自己想好可以不用一定要去開薪轉戶嗎？</div>
-  <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/783c3f9e-86c4-4a2f-98de-77b4b810b396" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#A0C4D8">人</span><span class="who">人生好難🤯</span></div>
-  <div class="p-title">馬鈴薯的保存方式？</div>
-  <div class="p-excerpt">請問馬鈴薯如何保存才比較不容易發芽🌱？ 上網查可以跟蘋果放在一起，不可以冰冰箱，放常溫即可。是正確的嗎？ 請問這樣可以放多久？ 那個芽眼要怎麼看是不是發芽有一點小豆子就算嗎？ 另外同問 蘋果不冰會不會壞掉？ 這樣蘋果還可以吃嗎？還是他的一生就這樣貢獻給馬鈴薯了？</div>
-  <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/b2ba4627-cc04-49dc-9507-1809b4ec1abe" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#F2B5A0">波</span><span class="who">波波</span></div>
-  <div class="p-title">怎麼洗菜才乾淨？</div>
-  <div class="p-excerpt">葉菜類要一片一片用手搓過嗎？怎樣才能清洗掉農藥？有沒有什麼省事的方式？ 根莖類跟葉菜類的處理方式不一樣嗎？</div>
-  <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/6e4dad1a-58b1-4dfa-aded-e0e110f4b0c5" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#F2B5A0">🍚</span><span class="who">🍚</span></div>
-  <div class="p-title">台鐵 高鐵</div>
-  <div class="p-excerpt">台鐵要怎麼分票呢？ 要先本手機取票嗎？ 高鐵也是不太知道用app的怎麼處理</div>
-  <div class="p-meta">4 則回答 · 0 讚</div>
 </a>
-</div><nav class="collection-pages" aria-label="我要發問頁碼"><a href="/community/questions/">1</a><a href="/community/questions/page/2/">2</a><a href="/community/questions/page/3/">3</a><a href="/community/questions/page/4/">4</a><a href="/community/questions/page/5/">5</a><a href="/community/questions/page/6/">6</a><a href="/community/questions/page/7/">7</a><a href="/community/questions/page/8/">8</a><a href="/community/questions/page/9/">9</a><a href="/community/questions/page/10/">10</a><a href="/community/questions/page/11/">11</a><a href="/community/questions/page/12/">12</a><a href="/community/questions/page/13/">13</a><a href="/community/questions/page/14/">14</a><a href="/community/questions/page/15/">15</a><a href="/community/questions/page/16/">16</a><a href="/community/questions/page/17/" aria-current="page">17</a><a href="/community/questions/page/18/">18</a><a href="/community/questions/page/19/">19</a><a href="/community/questions/page/20/">20</a><a href="/community/questions/page/21/">21</a><a href="/community/questions/page/22/">22</a><a href="/community/questions/page/23/">23</a><a href="/community/questions/page/24/">24</a><a href="/community/questions/page/25/">25</a><a href="/community/questions/page/26/">26</a><a href="/community/questions/page/27/">27</a><a href="/community/questions/page/28/">28</a><a href="/community/questions/page/29/">29</a></nav>
+</div><nav class="collection-pages" aria-label="我要發問頁碼"><a href="/community/questions/">1</a><a href="/community/questions/page/2/">2</a><a href="/community/questions/page/3/">3</a><a href="/community/questions/page/4/">4</a><a href="/community/questions/page/5/">5</a><a href="/community/questions/page/6/">6</a><a href="/community/questions/page/7/">7</a><a href="/community/questions/page/8/">8</a><a href="/community/questions/page/9/">9</a><a href="/community/questions/page/10/">10</a><a href="/community/questions/page/11/">11</a><a href="/community/questions/page/12/">12</a><a href="/community/questions/page/13/">13</a><a href="/community/questions/page/14/">14</a><a href="/community/questions/page/15/">15</a><a href="/community/questions/page/16/">16</a><a href="/community/questions/page/17/" aria-current="page">17</a><a href="/community/questions/page/18/">18</a><a href="/community/questions/page/19/">19</a><a href="/community/questions/page/20/">20</a><a href="/community/questions/page/21/">21</a><a href="/community/questions/page/22/">22</a><a href="/community/questions/page/23/">23</a><a href="/community/questions/page/24/">24</a><a href="/community/questions/page/25/">25</a><a href="/community/questions/page/26/">26</a><a href="/community/questions/page/27/">27</a><a href="/community/questions/page/28/">28</a><a href="/community/questions/page/29/">29</a><a href="/community/questions/page/30/">30</a></nav>
 <div class="join-cta">
   <strong>想分享自己的經驗，或有問題想問？</strong>
   <p>在 App 裡，你也可以發問、回答，把自己的經驗分享給下一個新手。</p>

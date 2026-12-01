@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://adultingguide.tw/community/p/6233a501-6793-4148-8c33-dc93411b0915">
 <meta property="og:image" content="https://adultingguide.tw/assets/cat_benefits.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://adultingguide.tw/"}, {"@type": "ListItem", "position": 2, "name": "社群", "item": "https://adultingguide.tw/community/"}, {"@type": "ListItem", "position": 3, "name": "數學到底要怎麼學", "item": "https://adultingguide.tw/community/p/6233a501-6793-4148-8c33-dc93411b0915"}]}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "QAPage", "mainEntity": {"@type": "Question", "name": "數學到底要怎麼學", "text": "我是個從國小到高中數學都很爛的人，但因為文科好所以偶然進了所在縣市的第一志願，常常在問別人數學題目的時候被說你到底是怎麼上第一志願的，說實在蠻受挫的，因為高中的課業實在很多，所以沒辦法排出多少時間去寫數學。", "answerCount": 1, "author": {"@type": "Person", "name": "廢物高中生"}, "datePublished": "2026-11-11T00:00:00+08:00", "acceptedAnswer": {"@type": "Answer", "text": "突然想到 前陣子關心政治發現沈伯洋教數學⋯給你參考看看 https://youtu.be/kAVoJCfL8Qg?si=50gc92nVcbp2zpFi", "url": "https://adultingguide.tw/community/p/6233a501-6793-4148-8c33-dc93411b0915#answer-73032b30-b8ce-47b0-aa59-ab2a6738cdf5", "author": {"@type": "Person", "name": "站長老大", "url": "https://adultingguide.tw/community/p/6233a501-6793-4148-8c33-dc93411b0915#answer-73032b30-b8ce-47b0-aa59-ab2a6738cdf5"}, "datePublished": "2026-11-29T00:00:00+08:00", "upvoteCount": 0}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://adultingguide.tw/"}, {"@type": "ListItem", "position": 2, "name": "社群", "item": "https://adultingguide.tw/community/"}, {"@type": "ListItem", "position": 3, "name": "數學到底要怎麼學", "item": "https://adultingguide.tw/community/p/6233a501-6793-4148-8c33-dc93411b0915"}]}]</script>
 <style>
 /* 規格來源：GOV.UK / NHS / 法律百科 / 報導者 / 北歐店 / Headspace / Notion 實測值 */
 :root { --orange:#E65100; --cream:#FBF1E7; --ink:#453F3A; --sub:#8A817A; --line:#EDE4D9;
@@ -723,6 +723,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
 .chips a { padding:0.45rem 0.95rem; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--ink); font-weight:700; font-size:0.9rem; }
 .chips a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
+/* 分段錨點（/c/benefits 分類鈕、縣市鈕跳段）：讓出頂端固定導覽列（build_site header.site，sticky）——
+   2026-12-01 無頭瀏覽器量到桌機（>700px）65px、手機（≤700px，導覽換第二行）97px，各加 16px 讓標題不貼邊。 */
+.sec-title[id] { scroll-margin-top:81px; }
+@media (max-width:700px) { .sec-title[id] { scroll-margin-top:113px; } }
+.bf-city-chips { margin-top:0.9rem; }
+.bf-city-chips a { font-size:0.85rem; padding:0.35rem 0.85rem; font-weight:600; }
+.sec-title.bf-city-title { margin-top:1.6rem; }
+.bf-city-title h3 { font-size:1.1rem; font-weight:800; color:var(--ink); }
 .count-chip { display:inline-block; margin-top:0.9rem; padding:0.3rem 0.85rem; border-radius:999px; background:#fff; border:1px solid var(--line);
               color:var(--ink); font-weight:800; font-size:0.9rem; }
 .cat-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:0.9rem; margin-top:1.4rem; }
@@ -835,6 +843,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .dcard::before { content:"\201C"; position:absolute; right:0.8rem; top:-0.6rem; font-size:4.6rem; font-weight:800; color:#FFE3D6; line-height:1; }
 .dcard:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .dcard strong { position:relative; font-size:1rem; font-weight:700; line-height:1.75; flex:1; }
+.bf-facts { margin-top:2rem; background:#FFF5EF; border-radius:16px; padding:1rem 1.2rem; display:grid; gap:0.75rem; }
+.bf-facts div { display:grid; gap:0.15rem; }
+.bf-facts dt { font-size:0.8rem; color:var(--sub); font-weight:700; }
+.bf-facts dd { margin:0; font-size:0.98rem; line-height:1.7; color:var(--ink); }
 .dcard small { margin-top:0.8rem; color:var(--orange); font-weight:800; font-size:0.8rem; line-height:1.5; }
 
 .comm-hero { padding:2.4rem 0 0.4rem; }
@@ -964,7 +976,11 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="body"><p>我是個從國小到高中數學都很爛的人，但因為文科好所以偶然進了所在縣市的第一志願，常常在問別人數學題目的時候被說你到底是怎麼上第一志願的，說實在蠻受挫的，因為高中的課業實在很多，所以沒辦法排出多少時間去寫數學。</p></div>
   <div class="p-meta" style="margin-top:0.8rem;color:var(--sub);font-size:0.85rem;">0 讚</div>
 </div>
-<div class="ans-label">還沒有人回答，下載 App 當第一個</div>
+<div class="ans-label">1 則回答</div><div id="answer-73032b30-b8ce-47b0-aa59-ab2a6738cdf5" class="answer official">
+  <div class="byline"><span class="avatar" style="background:#A0C4D8">站</span><span class="who">站長老大</span><span class="official-badge">站長</span></div>
+  <div class="body"><p>突然想到 前陣子關心政治發現沈伯洋教數學⋯給你參考看看</p>
+<p><a href="https://youtu.be/kAVoJCfL8Qg?si=50gc92nVcbp2zpFi" rel="noopener">https://youtu.be/kAVoJCfL8Qg?si=50gc92nVcbp2zpFi</a></p></div>
+</div>
 <div class="join-cta">
   <strong>想回答這一題，或有自己的問題想問？</strong>
   <p>在 App 裡，你也可以發問、回答，把自己的經驗分享給下一個新手。</p>

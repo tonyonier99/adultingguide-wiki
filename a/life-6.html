@@ -14,9 +14,9 @@
 <meta property="og:title" content="下廚省力小撇步｜初級大人手冊">
 <meta property="og:description" content="下廚總有些卡手的小地方，學會幾招就順多了。">
 <meta property="og:url" content="https://adultingguide.tw/a/life-6">
-<meta property="og:image" content="https://adultingguide.tw/assets/cat_benefits.png">
+<meta property="og:image" content="https://adultingguide.tw/assets/cat_kitchen.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "下廚省力小撇步", "description": "下廚總有些卡手的小地方，學會幾招就順多了。", "image": "https://adultingguide.tw/assets/cat_benefits.png", "datePublished": "2026-10-25", "dateModified": "2026-10-25", "inLanguage": "zh-Hant-TW", "mainEntityOfPage": "https://adultingguide.tw/a/life-6", "author": {"@type": "Organization", "name": "初級大人手冊"}, "publisher": {"@type": "Organization", "name": "初級大人手冊"}, "citation": ["https://www.mygopen.com/2023/04/eggs-water.html", "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=13598"]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://adultingguide.tw/"}, {"@type": "ListItem", "position": 2, "name": "廚房與食物", "item": "https://adultingguide.tw/c/kitchen"}, {"@type": "ListItem", "position": 3, "name": "下廚省力小撇步", "item": "https://adultingguide.tw/a/life-6"}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "下廚省力小撇步", "description": "下廚總有些卡手的小地方，學會幾招就順多了。", "image": "https://adultingguide.tw/assets/cat_kitchen.png", "datePublished": "2026-10-25", "dateModified": "2026-10-25", "inLanguage": "zh-Hant-TW", "mainEntityOfPage": "https://adultingguide.tw/a/life-6", "author": {"@type": "Organization", "name": "初級大人手冊"}, "publisher": {"@type": "Organization", "name": "初級大人手冊"}, "citation": ["https://www.mygopen.com/2023/04/eggs-water.html", "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=13598"]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://adultingguide.tw/"}, {"@type": "ListItem", "position": 2, "name": "廚房與食物", "item": "https://adultingguide.tw/c/kitchen"}, {"@type": "ListItem", "position": 3, "name": "下廚省力小撇步", "item": "https://adultingguide.tw/a/life-6"}]}]</script>
 <style>
 /* 規格來源：GOV.UK / NHS / 法律百科 / 報導者 / 北歐店 / Headspace / Notion 實測值 */
 :root { --orange:#E65100; --cream:#FBF1E7; --ink:#453F3A; --sub:#8A817A; --line:#EDE4D9;
@@ -723,6 +723,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
 .chips a { padding:0.45rem 0.95rem; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--ink); font-weight:700; font-size:0.9rem; }
 .chips a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
+/* 分段錨點（/c/benefits 分類鈕、縣市鈕跳段）：讓出頂端固定導覽列（build_site header.site，sticky）——
+   2026-12-01 無頭瀏覽器量到桌機（>700px）65px、手機（≤700px，導覽換第二行）97px，各加 16px 讓標題不貼邊。 */
+.sec-title[id] { scroll-margin-top:81px; }
+@media (max-width:700px) { .sec-title[id] { scroll-margin-top:113px; } }
+.bf-city-chips { margin-top:0.9rem; }
+.bf-city-chips a { font-size:0.85rem; padding:0.35rem 0.85rem; font-weight:600; }
+.sec-title.bf-city-title { margin-top:1.6rem; }
+.bf-city-title h3 { font-size:1.1rem; font-weight:800; color:var(--ink); }
 .count-chip { display:inline-block; margin-top:0.9rem; padding:0.3rem 0.85rem; border-radius:999px; background:#fff; border:1px solid var(--line);
               color:var(--ink); font-weight:800; font-size:0.9rem; }
 .cat-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:0.9rem; margin-top:1.4rem; }
@@ -835,6 +843,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .dcard::before { content:"\201C"; position:absolute; right:0.8rem; top:-0.6rem; font-size:4.6rem; font-weight:800; color:#FFE3D6; line-height:1; }
 .dcard:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .dcard strong { position:relative; font-size:1rem; font-weight:700; line-height:1.75; flex:1; }
+.bf-facts { margin-top:2rem; background:#FFF5EF; border-radius:16px; padding:1rem 1.2rem; display:grid; gap:0.75rem; }
+.bf-facts div { display:grid; gap:0.15rem; }
+.bf-facts dt { font-size:0.8rem; color:var(--sub); font-weight:700; }
+.bf-facts dd { margin:0; font-size:0.98rem; line-height:1.7; color:var(--ink); }
 .dcard small { margin-top:0.8rem; color:var(--orange); font-weight:800; font-size:0.8rem; line-height:1.5; }
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CFXBV5V5S9"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("set", {"event_source":"website"}); gtag("config", "G-CFXBV5V5S9", {"event_source":"website"});</script><script data-goatcounter="https://adultingguide.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -847,7 +859,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <nav class="site-nav"><a href="../features" class="">功能</a><a href="../wiki" class="on">百科</a><a href="../community/" class="">社群</a><a href="../group-buy/" class="">合作</a><a href="../picks" class="">島嶼地圖</a><a href="../updates" class="">更新日誌</a><a href="../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../download">下載 App</a>
 </div></header>
 <main>
-<div class="read-progress" aria-hidden="true"><i></i></div><section class="pagehead art-head"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../wiki">百科</a> › <a href="../c/kitchen">廚房與食物</a></nav><h1>下廚省力小撇步</h1><p class="lead">下廚總有些卡手的小地方，學會幾招就順多了。</p><div class="meta"><span class="badge">官方來源查證</span><span class="badge gray">最後查證 2026-10-25</span></div></div></div></section><div class="sc-in art-grid"><div class="art-main"><details class="toc-mobile"><summary>這篇在講（3 段）</summary><nav class="toc"><a href="#s1">備料與選材</a><a href="#s2">煮的技巧</a><a href="#s3">三種蛋的煮法</a></nav></details><article><h2 id="s1">備料與選材</h2>
+<div class="read-progress" aria-hidden="true"><i></i></div><section class="pagehead art-head"><div class="sc-in"><div class="pagehead-img"><div data-reveal><nav class="crumb"><a href="../wiki">百科</a> › <a href="../c/kitchen">廚房與食物</a></nav><h1>下廚省力小撇步</h1><p class="lead">下廚總有些卡手的小地方，學會幾招就順多了。</p><div class="meta"><span class="badge">官方來源查證</span><span class="badge gray">最後查證 2026-10-25</span></div></div><img src="../assets/cat_kitchen.png" alt="" data-reveal></div></div></section><div class="sc-in art-grid"><div class="art-main"><details class="toc-mobile"><summary>這篇在講（3 段）</summary><nav class="toc"><a href="#s1">備料與選材</a><a href="#s2">煮的技巧</a><a href="#s3">三種蛋的煮法</a></nav></details><article><h2 id="s1">備料與選材</h2>
 <ul>
 <li>抓一人份麵線：大拇指和食指比 OK，乾麵線塞滿那個圈就是一人份。</li>
 <li>測雞蛋新鮮：用鹽水比清水準（1,000cc 水加 60 克鹽）——橫躺沉底比較新鮮；浮在水中是放比較久，但還能吃；蛋殼露出水面就別吃。這招只能大概判斷，看不出放了幾天。</li>

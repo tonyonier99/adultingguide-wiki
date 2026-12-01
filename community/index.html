@@ -723,6 +723,14 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
 .chips a { padding:0.45rem 0.95rem; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--ink); font-weight:700; font-size:0.9rem; }
 .chips a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
+/* 分段錨點（/c/benefits 分類鈕、縣市鈕跳段）：讓出頂端固定導覽列（build_site header.site，sticky）——
+   2026-12-01 無頭瀏覽器量到桌機（>700px）65px、手機（≤700px，導覽換第二行）97px，各加 16px 讓標題不貼邊。 */
+.sec-title[id] { scroll-margin-top:81px; }
+@media (max-width:700px) { .sec-title[id] { scroll-margin-top:113px; } }
+.bf-city-chips { margin-top:0.9rem; }
+.bf-city-chips a { font-size:0.85rem; padding:0.35rem 0.85rem; font-weight:600; }
+.sec-title.bf-city-title { margin-top:1.6rem; }
+.bf-city-title h3 { font-size:1.1rem; font-weight:800; color:var(--ink); }
 .count-chip { display:inline-block; margin-top:0.9rem; padding:0.3rem 0.85rem; border-radius:999px; background:#fff; border:1px solid var(--line);
               color:var(--ink); font-weight:800; font-size:0.9rem; }
 .cat-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:0.9rem; margin-top:1.4rem; }
@@ -835,6 +843,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .dcard::before { content:"\201C"; position:absolute; right:0.8rem; top:-0.6rem; font-size:4.6rem; font-weight:800; color:#FFE3D6; line-height:1; }
 .dcard:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .dcard strong { position:relative; font-size:1rem; font-weight:700; line-height:1.75; flex:1; }
+.bf-facts { margin-top:2rem; background:#FFF5EF; border-radius:16px; padding:1rem 1.2rem; display:grid; gap:0.75rem; }
+.bf-facts div { display:grid; gap:0.15rem; }
+.bf-facts dt { font-size:0.8rem; color:var(--sub); font-weight:700; }
+.bf-facts dd { margin:0; font-size:0.98rem; line-height:1.7; color:var(--ink); }
 .dcard small { margin-top:0.8rem; color:var(--orange); font-weight:800; font-size:0.8rem; line-height:1.5; }
 
 .comm-hero { padding:2.4rem 0 0.4rem; }
@@ -956,7 +968,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <nav class="site-nav"><a href="../features" class="">功能</a><a href="../wiki" class="">百科</a><a href="../community/" class="on">社群</a><a href="../group-buy/" class="">合作</a><a href="../picks" class="">島嶼地圖</a><a href="../updates" class="">更新日誌</a><a href="../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../download">下載 App</a>
 </div></header>
 <main>
-<section class="pagehead"><div class="sc-in"><div data-reveal><h1>社群</h1><p class="lead">長大的煩惱，我們跟你一起想。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../wiki">百科</a> 和主管機關公告為準。</p><div class="stats stats-3" data-stagger><div class="stat"><b data-count="892">892</b><span>則討論</span></div><div class="stat"><b data-count="198">198</b><span>大人秘技</span></div><div class="stat"><b data-count="694">694</b><span>我要發問</span></div></div></div></div></section><div class="sc-in comm-main"><div class="comm-door-grid"><details class="comm-door"><summary><strong>大人秘技　198</strong><span>別人怎麼把生活過順，拿來試試看。</span><em>展開看看 →</em></summary><div class="fold-body"><div class="pgrid"><a class="pcard" href="p/1ff8012a-38fa-48a5-9480-efc45a11d601" style="animation-delay:0.00s">
+<section class="pagehead"><div class="sc-in"><div data-reveal><h1>社群</h1><p class="lead">長大的煩惱，我們跟你一起想。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../wiki">百科</a> 和主管機關公告為準。</p><div class="stats stats-3" data-stagger><div class="stat"><b data-count="897">897</b><span>則討論</span></div><div class="stat"><b data-count="199">199</b><span>大人秘技</span></div><div class="stat"><b data-count="698">698</b><span>我要發問</span></div></div></div></div></section><div class="sc-in comm-main"><div class="comm-door-grid"><details class="comm-door"><summary><strong>大人秘技　199</strong><span>別人怎麼把生活過順，拿來試試看。</span><em>展開看看 →</em></summary><div class="fold-body"><div class="pgrid"><a class="pcard" href="p/1ff8012a-38fa-48a5-9480-efc45a11d601" style="animation-delay:0.00s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">M</span><span class="who">Meow</span></div>
   <div class="p-title">機車內必備</div>
   <div class="p-excerpt">1. 粉筆(掰一半用夾鏈袋裝起來)如果遇到車禍需要馬上移車可以用來在地上畫線後趕快移開 2. 隨身衛生紙+濕紙巾 3. 自己的雨衣、備用塑膠雨衣(可以給後座備用著) 4. 防曬手套、冬天手套(我是一年四季都放裡面懶得拿出來) 5. 買機車椅墊收納袋增加收納空間也比較整齊 6. 塞個一百兩百塊放著以防…</div>
@@ -986,7 +998,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="p-title">緩解經痛</div>
   <div class="p-excerpt">1.含薑成分🫚→抑制前列線素抗發炎 2.黑糖→補充微量元素 3.鐵質（補血） →牛肉、菠菜 4.溫熱水、多休息、睡眠充足 5.其他→ 洋甘菊茶、黑巧克力🍫、深海魚、橄欖油 （忌 咖啡因、刺激物、油炸、冰🧊） **成藥** o 改源IB o UHA味覺糖 （鐵、葉酸+鐵）</div>
   <div class="p-meta">0 則補充 · 275 讚</div>
-</a></div><a class="comm-door-more" href="tips/">查看全部 198 則 →</a></div></details><details class="comm-door"><summary><strong>我要發問　694</strong><span>第一次遇到的事，先看看大家怎麼問。</span><em>展開看看 →</em></summary><div class="fold-body"><div class="pgrid"><a class="pcard" href="p/f08056ac-605c-4f82-b3f2-70127c9b2d68" style="animation-delay:0.00s">
+</a></div><a class="comm-door-more" href="tips/">查看全部 199 則 →</a></div></details><details class="comm-door"><summary><strong>我要發問　698</strong><span>第一次遇到的事，先看看大家怎麼問。</span><em>展開看看 →</em></summary><div class="fold-body"><div class="pgrid"><a class="pcard" href="p/f08056ac-605c-4f82-b3f2-70127c9b2d68" style="animation-delay:0.00s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">A</span><span class="who">Amy</span></div>
   <div class="p-title">股票怎麼看？</div>
   <div class="p-excerpt">升大學後就很多身旁的朋友在買股票看股票 但我完全不懂🥹 有人可以跟我解釋股票怎麼使用怎麼看嗎🥹🥹</div>
@@ -1000,7 +1012,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#A0C4D8">扶</span><span class="who">扶老奶奶闖紅燈</span></div>
   <div class="p-title">可以扶老奶奶闖紅燈嗎</div>
   <div class="p-excerpt">有時候在馬路上斑馬線已經紅燈了 但長輩還在斑馬線上 如果這時候扶他穿越斑馬線 我會不會也被開罰</div>
-  <div class="p-meta">2 則回答 · 23 讚</div>
+  <div class="p-meta">2 則回答 · 24 讚</div>
 </a><a class="pcard" href="p/06475c21-debb-4744-ae81-b92cf813c3e5" style="animation-delay:0.09s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">喵</span><span class="who">喵嗚</span></div>
   <div class="p-title">面試時怎麼跟HR或主管談到理想的薪資</div>
@@ -1016,7 +1028,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="p-title">心理素質該怎麼提升</div>
   <div class="p-excerpt">雖然已經成年，但是對於任何事情都有一種不怎麼熟悉的不確定感，遇到挫折還是有想逃避的念頭，這該如何是好？</div>
   <div class="p-meta">5 則回答 · 21 讚</div>
-</a></div><a class="comm-door-more" href="questions/">查看全部 694 則 →</a></div></details></div>
+</a></div><a class="comm-door-more" href="questions/">查看全部 698 則 →</a></div></details></div>
 <h2 class="sec-label">熱門討論　<span style="color:var(--sub);font-weight:400">6</span></h2><div class="pgrid"><a class="pcard" href="p/1ff8012a-38fa-48a5-9480-efc45a11d601" style="animation-delay:0.00s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">M</span><span class="who">Meow</span><span class="tag tip">秘技</span></div>
   <div class="p-title">機車內必備</div>
