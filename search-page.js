@@ -1,6 +1,6 @@
 // 官網搜尋頁的畫面與事件（1.5）。產生網站時複製成 /search-page.js（module script）。
 // 結果分「符合」「內文有提到」「社群」「合作」；零結果三塊（PLAN 3.3）；送 search_complete（PLAN 6.2），不送搜尋字。
-// 常見搜尋只在輸入框（去掉前後空白）是空的時候顯示，打了字就收起、清空再出現（照 App WikiSearchResultsPage；站長第五次裁決第 10 項）。
+// 常見搜尋只在輸入框（去掉前後空白）是空的時候顯示，打了字就收起、清空再出現（依 CNT-034）。
 // 一次搜尋只送一筆（AE1 definitions.search_session）：點結果、零結果頁點大家都在看或許願、清空輸入、離開頁面（pagehide／切到背景）
 // 時送這次最後一個不在組字中的狀態；改字、點常見搜尋（＝開始新的一次）、按搜尋鍵都不算結束；同一串字從結果返回後不重送。
 // 刪字（AE1 v11 search_session.deleting）：放棄送刪之前已結算那串字（state），其他結束動作送畫面上那串字與它的結果（onScreen）；
@@ -63,7 +63,8 @@ function send(outcome, rank) {
 
 function card(x, kind, words, rank) {
   const label = kind === 'post' ? `社群・${esc(x.s || '討論')}` : kind === 'promo' ? '合作' : `百科・${esc(x.c)}`
-  return `<a class="s5-card" href="${esc(x.u)}" data-rank="${rank}"><small>${label}</small><b>${mark(x.t, words)}</b><p>${mark(x.d, words)}</p></a>`
+  const expired = x.x ? '<i class="x-tag">已截止</i> ' : ''
+  return `<a class="s5-card" href="${esc(x.u)}" data-rank="${rank}"><small>${expired}${label}</small><b>${mark(x.t, words)}</b><p>${mark(x.d, words)}</p></a>`
 }
 
 const fill = (template, count) => template.replace('{count}', String(count))

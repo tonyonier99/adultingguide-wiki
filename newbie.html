@@ -713,6 +713,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
         transition:transform .25s, border-color .25s, box-shadow .25s; }
 .card:hover { text-decoration:none; border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 30px rgba(120,70,40,0.09); }
 .card strong { font-size:1.05rem; line-height:1.5; }
+.x-tag { align-self:flex-start; font-style:normal; font-size:.72rem; font-weight:600; color:var(--sub); background:#F1EBE3; border-radius:4px; padding:.05rem .4rem; }
 .card span { color:var(--sub); font-size:0.9rem; line-height:1.65; margin-top:0.3rem; flex:1; }
 .card small { display:flex; justify-content:space-between; align-items:center; margin-top:0.8rem; color:#A39A94; font-size:0.78rem; }
 .card small::after { content:"閱讀 →"; color:var(--orange); font-weight:800; font-size:0.85rem; }
@@ -744,18 +745,6 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .cat-tile strong { display:block; font-size:1.05rem; }
 .cat-tile span { display:block; font-size:0.84rem; color:var(--sub); margin-top:0.2rem; line-height:1.5; }
 .cat-tile em { display:inline-block; font-style:normal; margin-top:0.55rem; font-size:0.78rem; font-weight:800; color:var(--orange); }
-.feature-banner { display:grid; grid-template-columns:1fr; gap:0; background:#fff; border:1px solid var(--line); border-radius:26px; overflow:hidden;
-                  color:var(--ink); margin-top:1.6rem; transition:transform .3s, box-shadow .3s; }
-.feature-banner:hover { text-decoration:none; transform:translateY(-4px); box-shadow:0 18px 40px rgba(120,70,40,0.11); }
-@media (min-width:900px) { .feature-banner { grid-template-columns:1.1fr 1fr; } }
-.feature-banner img { width:100%; height:100%; min-height:220px; object-fit:cover; display:block; }
-.feature-banner div { padding:1.8rem 2rem; display:flex; flex-direction:column; justify-content:center; }
-.feature-banner small { color:var(--orange); font-weight:800; font-size:0.85rem; }
-.feature-banner strong { font-size:1.6rem; margin-top:0.3rem; }
-.feature-banner span { color:var(--sub); margin-top:0.4rem; line-height:1.7; }
-.feature-banner em { font-style:normal; margin-top:1rem; color:var(--orange); font-weight:800; }
-.duo { display:grid; grid-template-columns:1fr; gap:1rem; margin-top:1.6rem; }
-@media (min-width:900px) { .duo { grid-template-columns:1fr 1fr; } }
 .tool-cards { display:grid; grid-template-columns:repeat(2,1fr); gap:0.7rem; margin-top:1rem; }
 .store-big { display:grid; grid-template-columns:1fr; gap:0.8rem; margin-top:1.8rem; max-width:32rem; }
 @media (min-width:560px) { .store-big { grid-template-columns:1fr 1fr; } }
@@ -931,6 +920,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .s5-card { display:block; background:#fff; border:1px solid var(--line); border-radius:18px; padding:1rem 1.2rem; text-decoration:none; min-width:0; }
 .s5-card:hover { text-decoration:none; border-color:var(--orange); }
 .s5-card small { font-size:.75rem; font-weight:800; color:var(--orange); }
+.s5-card .x-tag { font-style:normal; font-size:.72rem; font-weight:600; color:var(--sub); background:#F1EBE3; border-radius:4px; padding:.05rem .4rem; }
 .s5-card b { display:block; font-size:1.05rem; color:var(--ink); line-height:1.45; margin:.2rem 0 .3rem; overflow-wrap:anywhere; }
 .s5-card p { margin:0; color:var(--sub); font-size:.9rem; line-height:1.6; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
              overflow:hidden; overflow-wrap:anywhere; }

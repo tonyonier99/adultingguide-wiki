@@ -348,9 +348,9 @@ export function searchCommunity(query, index, { allowFallback = true } = {}) {
   const pick = (need) => scored.filter((s) => s.hits >= need && s.score > 0)
   let matched = pick(tokens.length)
   let fallback = false
-  // 社群要 rules.community.fallback_min_tokens 個詞以上才退門檻（站長 2026-11-12：2 個詞兩個都要中，3 個詞以上才退到一半）。
+  // 社群要 rules.community.fallback_min_tokens 個詞以上才退門檻（依 SR1 rules.community）。
   if (!matched.length && tokens.length >= Math.max(2, community.fallback_min_tokens ?? 2) && allowFallback) {
-    // 社群只退到「一半的詞」（SR1 v3 rules.community.fallback_to_single_token＝false，站長 2026-11-11 第五次裁決第 15 項）；百科仍退到 1 個詞。
+    // 社群只退到「一半的詞」（SR1 v3 rules.community.fallback_to_single_token＝false）；百科仍退到 1 個詞。
     const needs = dedupe([Math.ceil(tokens.length * rules.fallback_min_ratio), ...(community.fallback_to_single_token ? [1] : [])])
     for (const need of needs) {
       matched = pick(need)

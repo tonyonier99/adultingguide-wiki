@@ -94,7 +94,7 @@ export function createWebSearch(engine, rules, entries, bodies) {
     const postHits = community.results.map((x) => postEntries[x.id])
     const promoHits = rankPromos(promos, altsByToken, rules, wikiFullMatch)
     const total = r.results.length + postHits.length + promoHits.length
-    // 命中方式照 SR1 第 9 條（只看百科）；百科沒有、只有社群或合作時記 direct（web_mixed_page W4，站長第五次裁決第 31 項）。
+    // 命中方式照 SR1 第 9 條（只看百科）；百科沒有、只有社群或合作時記 direct（web_mixed_page W4）。
     const mode = r.results.length ? r.matchMode : total ? 'direct' : 'none'
     const communityAlts = community.tokens.map((t) => engine.alternatives(t.text, compiled))
     const marks = [...new Set([...altsByToken, ...communityAlts].flat().map((a) => a.text))]
@@ -109,7 +109,7 @@ export const bucketLen = (n) => (n <= 1 ? '1' : n === 2 ? '2' : n === 3 ? '3' : 
 export const bucketRank = (n) => (n <= 3 ? String(n) : n <= 10 ? '4_10' : '11_plus')
 
 /**
- * 刪字（AE1 v10 definitions.search_session.deleting，站長 2026-11-13 照建議）：新字串是已結算那串的前綴、比較短＝保留刪之前那串字的狀態，
+ * 刪字（AE1 v10 definitions.search_session.deleting）：新字串是已結算那串的前綴、比較短＝保留刪之前那串字的狀態，
  * 不換成剩下的字；字被刪光仍送 abandon（送的是刪之前那串字）、打新字（不是前綴縮短）才換。同 App SearchSessionTracker。
  */
 export const isDeletingFrom = (settledQuery, q) => Boolean(q && settledQuery) && q.length < settledQuery.length && settledQuery.startsWith(q)
