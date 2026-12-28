@@ -24,7 +24,7 @@
         --measure:43.75rem; /* 700px 正文欄 */
         /* 字級級距（2026-08-07 定）。同性質的文字用同一個變數，不要再各頁各寫。
            先前沒有級距、各區塊各自寫死，同樣是「卡片內文」就出現 0.9／0.95／1rem 三種，
-           團購卡片還比島嶼地圖卡片大一整級，並排看比例就跑掉。 */
+           團購卡片會比旁邊的卡片大一整級，並排看比例就跑掉。 */
         --fs-page-title:1.9rem;    /* 各分頁的大標題（h1） */
         --fs-section-label:0.8rem; /* 小節標籤（卡片群上方那種小字標） */
         --fs-block-title:1.2rem;   /* 區塊小標（h2） */
@@ -157,31 +157,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .about h2 { font-size:var(--fs-block-title); margin:2rem 0 0.6rem; padding-left:0.7rem;
             border-left:4px solid var(--cat); line-height:1.5; }
 .about p { margin:0.7rem 0; }
-/* 在地嚴選徵集頁 */
-.picks-flag { display:inline-block; font-size:0.72rem; font-weight:800; color:#fff;
-              background:var(--sub); padding:0.22rem 0.7rem; border-radius:99px; margin-bottom:0.6rem; }
-.pick-form { margin-top:1.6rem; display:flex; flex-direction:column; gap:1rem;
-             background:#fff; border-radius:16px; padding:1.4rem 1.3rem;
-             box-shadow:0 1px 3px rgba(69,63,58,0.05); }
-.pick-form label { display:flex; flex-direction:column; gap:0.35rem;
-                   font-size:0.9rem; font-weight:700; color:var(--ink); }
-.pick-form .req { color:var(--cat); }
-.pick-form input, .pick-form select, .pick-form textarea {
-  font:inherit; font-size:1rem; font-weight:400; color:var(--ink);
-  border:1px solid var(--line); border-radius:10px; padding:0.65rem 0.8rem;
-  background:var(--paper); width:100%; }
-.pick-form textarea { resize:vertical; line-height:1.6; }
-.pick-form input:focus, .pick-form select:focus, .pick-form textarea:focus {
-  outline:none; border-color:var(--cat); }
-.pick-form .btn { display:inline-block; background:var(--orange); color:#fff; font-weight:700;
-  font-size:0.98rem; padding:0.7rem 1.4rem; border-radius:99px; border:none; cursor:pointer;
-  align-self:flex-start; }
-.pick-form .btn:hover { opacity:0.92; }
-.pick-note { font-size:var(--fs-note); color:var(--sub); font-weight:400; line-height:1.6; margin:0; }
-.pick-ok { margin-top:1.6rem; background:var(--cat-bg); border-radius:16px; padding:1.6rem 1.4rem;
-           text-align:center; }
-.pick-ok strong { display:block; font-size:1.15rem; color:var(--cat); margin-bottom:0.4rem; }
-.pick-ok p { font-size:var(--fs-card-body); color:var(--ink); line-height:1.7; margin:0; }
 /* index */
 .home-hero { padding:2.6rem 0 0.6rem; }
 .home-hero h1 { font-size:var(--fs-page-title); line-height:1.4; }
@@ -226,23 +201,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .cat-card.featured.promo-featured .cover { aspect-ratio:1200/630; }
 .home-sec { font-size:var(--fs-section-label); font-weight:700; letter-spacing:0.06em; color:var(--sub);
             margin:2.2rem 0 0.2rem; }
-/* 首頁島嶼地圖介紹區 */
-.isl-sec { margin-top:2.8rem; background:linear-gradient(135deg, var(--cat-bg), var(--paper) 160%);
-           border-radius:18px; padding:1.5rem 1.4rem; }
-.isl-head { display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; }
-.isl-head h2 { font-size:1.35rem; font-weight:800; }
-.isl-flag { font-size:0.7rem; font-weight:800; color:#fff; background:var(--sub);
-            padding:0.18rem 0.6rem; border-radius:99px; }
-.isl-lead { color:var(--ink); margin:0.5rem 0 0; line-height:1.7; }  /* 字級繼承正文，與其他頁的開頭說明一致 */
-.isl-grid { display:grid; grid-template-columns:1fr; gap:0.7rem; margin-top:1.1rem; }
-@media (min-width:640px) { .isl-grid { grid-template-columns:repeat(3, 1fr); } }
-.isl-card { display:block; background:#fff; border-radius:14px; padding:1.05rem 1.1rem; color:var(--ink);
-            box-shadow:0 1px 2px rgba(69,63,58,0.04);
-            transition:transform 0.2s cubic-bezier(.645,.045,.355,1), box-shadow 0.2s cubic-bezier(.645,.045,.355,1); }
-.isl-card:hover { text-decoration:none; transform:translateY(-2px); box-shadow:0 5px 16px rgba(69,63,58,0.07); }
-.isl-card h4 { font-size:var(--fs-card-title); font-weight:800; color:var(--cat); margin-bottom:0.35rem; }
-.isl-card p { font-size:var(--fs-card-body); color:var(--sub); line-height:1.75; margin:0; }
-.isl-more { display:inline-block; margin-top:1.1rem; font-weight:700; color:var(--cat); }
 /* 首頁主要入口 */
 .pillars { display:grid; grid-template-columns:1fr; gap:0.8rem; margin-top:1.6rem; }
 @media (min-width:640px) { .pillars { grid-template-columns:repeat(3, 1fr); } }
@@ -254,8 +212,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .pillar h3 { font-size:1.2rem; font-weight:800; }
 .pl-count { font-size:0.72rem; font-weight:700; color:var(--orange); background:#FBF1E7;
             padding:0.12rem 0.55rem; border-radius:99px; }
-.pl-flag { font-size:0.68rem; font-weight:800; color:#fff; background:var(--sub);
-           padding:0.14rem 0.55rem; border-radius:99px; }
 .pillar p { font-size:0.9rem; color:var(--sub); line-height:1.7; flex:1; margin:0; }
 .pl-go { margin-top:0.85rem; font-weight:700; color:var(--orange); font-size:0.9rem; }
 /* 團購列表：跟首頁分類卡一樣的「電商格狀」排版——圖在上、資訊在下、兩欄起跳 */
@@ -446,17 +402,16 @@ main { padding-bottom:0; }
 footer.site { margin-top:3rem; }
 .article-head h1, .home-hero h1 { font-size:clamp(1.8rem,4vw,2.4rem); line-height:1.35; }
 .cta { background:#fff; border:1px solid var(--line); border-radius:22px; }
-.cta a.btn, .promo-card .btn, .promo-title-row .btn, .pick-form .btn, .feedback-form .btn, .home-search button {
+.cta a.btn, .promo-card .btn, .promo-title-row .btn, .feedback-form .btn, .home-search button {
   display:inline-flex; align-items:center; justify-content:center; min-height:46px; border-radius:12px; font-weight:800;
   background:var(--orange); color:#fff; box-shadow:0 4px 0 rgba(150,60,35,0.16); transition:transform .2s, box-shadow .2s; }
 .cta a.btn:hover, .promo-card .btn:hover, .promo-title-row .btn:hover { transform:translateY(-2px); }
-.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .isl-card, .promo-card, .cat-card,
+.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .promo-card, .cat-card,
 .download-option, .daily-entry { border:1px solid var(--line); box-shadow:none; border-radius:18px;
   transition:transform .25s, border-color .25s, box-shadow .25s; }
 .acard:hover, .rel-card:hover, .daily-item:hover, .search-results a:hover, .src-btn:hover, .pillar:hover, .promo-card:hover,
 .cat-card:hover, .download-option:hover, .daily-entry:hover { border-color:var(--orange); box-shadow:0 12px 28px rgba(120,70,40,0.09); transform:translateY(-3px); }
-.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea,
-.pick-form input, .pick-form select, .pick-form textarea { border-radius:12px; min-height:46px; }
+.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea { border-radius:12px; min-height:46px; }
 .errata, .page-note, .ranking-chart { border-radius:18px; }
 .cat-card.featured { box-shadow:0 3px 16px rgba(201,85,58,0.12); }
 .about ul { margin:0.65rem 0 1rem 1.4rem; }
@@ -783,15 +738,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 }
 .reading.wide .promo-list { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:1.1rem; }
 .reading.wide .promo-card { max-width:none; }
-.reading .isl-grid { gap:0.9rem; }
-@media (min-width:700px) { .reading .isl-grid { grid-template-columns:repeat(3,1fr); } }
-.reading .isl-card { border:1px solid var(--line); border-radius:18px; }
 .head-narrow { max-width:760px; margin:0 auto; }
-.reading .pick-form label { display:block; }
-.reading .pick-form input, .reading .pick-form select, .reading .pick-form textarea { display:block; width:100%; margin-top:0.4rem; }
 .thread-band { background:linear-gradient(180deg,#FFF1E9 0%,var(--paper) 340px); }
 .thread-band .hero-wrap { margin-top:0; padding-top:1.6rem; }
-.reading .pick-form, .reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
+.reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
 .chips.lite a { font-size:0.85rem; padding:0.35rem 0.85rem; }
 .nf-actions { justify-content:flex-start; }
 .read-progress { position:fixed; top:0; left:0; right:0; height:3px; z-index:30; pointer-events:none; }
@@ -954,66 +904,71 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 <header class="site"><div class="wrap">
   <a class="brand" href="../../../../"><img class="logo-icon" src="../../../../assets/app-icon.png" alt="">
     <span class="brand-txt"><span class="logo">初級大人<span>手冊</span></span></span></a>
-  <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../picks" class="">島嶼地圖</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
+  <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
 </div></header>
 <main>
 <section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 大人秘技</nav><p class="sc-eyebrow">社群</p><h1>大人秘技</h1><p class="lead">大家分享的生活撇步與實用經驗。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">202　·　第 6/9 頁</span></h2>
-<div class="pgrid"><a class="pcard" href="../../../p/80c57367-1d01-4f10-96f6-9d0f68bc0730" style="animation-delay:0.00s">
+<div class="pgrid"><a class="pcard" href="../../../p/f321b35e-3a86-4722-a33f-fdcceeb449ff" style="animation-delay:0.00s">
+  <div class="byline"><span class="avatar" style="background:#E8A0A8">小</span><span class="who">小波</span></div>
+  <div class="p-title">即食馬鈴薯微波可能炸開</div>
+  <div class="p-excerpt">前幾天在全*買了即食馬鈴薯，拆開放在碗裡。依照袋上微波建議微波 但沒有戳洞所以馬鈴薯在微波爐裡爆開⋯</div>
+  <div class="p-meta">0 則補充 · 44 讚</div>
+</a><a class="pcard" href="../../../p/80c57367-1d01-4f10-96f6-9d0f68bc0730" style="animation-delay:0.03s">
   <div class="byline"><span class="avatar" style="background:#A0C4D8">站</span><span class="who">站長老大</span></div>
   <div class="p-title">開學季要到了，有什麼當學生的撇步嗎？</div>
   <div class="p-excerpt">讀書、學測、住宿、大學生活、夜遊、社團活動的小秘訣跟心得，都歡迎已經出社會的你來跟幼幼班大人分享👏</div>
   <div class="p-meta">0 則補充 · 44 讚</div>
-</a><a class="pcard" href="../../../p/5d3d930e-c94d-4485-aa56-7ccac84f8acc" style="animation-delay:0.03s">
+</a><a class="pcard" href="../../../p/5d3d930e-c94d-4485-aa56-7ccac84f8acc" style="animation-delay:0.06s">
   <div class="byline"><span class="avatar" style="background:#A0C4D8">吉</span><span class="who">吉吉</span></div>
   <div class="p-title">保存密碼的方法</div>
   <div class="p-excerpt">不知道大家有沒有用過這樣的情況： 1. 時不時忘記使用者名稱/帳號密碼 2. 為了避免忘記密碼所以都用一樣的 3. 各網域密碼條件不同（大小寫、數字、特殊符號），所以還是會搞混 4. 相同密碼使用頻率過高結果被盜帳號 5. 密碼保存的地方太多（Apple, Google），資料超亂 推薦大家使用密碼…</div>
   <div class="p-meta">0 則補充 · 44 讚</div>
-</a><a class="pcard" href="../../../p/588da653-753e-4647-8a1a-2f6811c6dd3d" style="animation-delay:0.06s">
+</a><a class="pcard" href="../../../p/588da653-753e-4647-8a1a-2f6811c6dd3d" style="animation-delay:0.09s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">2</span><span class="who">22Y畢業即失業</span></div>
   <div class="p-title">7月燃料費🛵</div>
   <div class="p-excerpt">謝謝初級大人手冊讓我記得繳人生中第一次的燃料費🛵還沒繳的也要記得哦！</div>
   <div class="p-meta">0 則補充 · 43 讚</div>
-</a><a class="pcard" href="../../../p/6087859b-60e5-4cc0-b18a-4626e3f4d4f4" style="animation-delay:0.09s">
+</a><a class="pcard" href="../../../p/6087859b-60e5-4cc0-b18a-4626e3f4d4f4" style="animation-delay:0.12s">
   <div class="byline"><span class="avatar" style="background:#F2B5A0">呆</span><span class="who">呆呆龍</span></div>
   <div class="p-title">棉花糖小秘訣</div>
   <div class="p-excerpt">可以拿玉米筍的外殼當架子 殼放兩側棉花糖串起來放中間就不用一直舉著</div>
   <div class="p-meta">0 則補充 · 42 讚</div>
-</a><a class="pcard" href="../../../p/37527724-6acc-44fa-b44c-dca217207bfb" style="animation-delay:0.12s">
+</a><a class="pcard" href="../../../p/37527724-6acc-44fa-b44c-dca217207bfb" style="animation-delay:0.15s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">阿</span><span class="who">阿齊</span></div>
   <div class="p-title">男生到女生家裡該怎麼上廁所</div>
   <div class="p-excerpt">能坐著上就坐著上，或是把座墊抬起來，上完要拿衛生紙把噴濺到的地方擦乾淨之後再把座墊放下來 不然會容易滋生尿騷味導致你被扣分🫵🫵🫵</div>
   <div class="p-meta">0 則補充 · 42 讚</div>
-</a><a class="pcard" href="../../../p/d1171a52-4985-4c89-9012-5acef92c6b03" style="animation-delay:0.15s">
+</a><a class="pcard" href="../../../p/d1171a52-4985-4c89-9012-5acef92c6b03" style="animation-delay:0.18s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">K</span><span class="who">Kevin</span></div>
   <div class="p-title">第一次自己開車保養</div>
   <div class="p-excerpt">整理幾個第一次保養前可以先知道的事情。 1. 保固期間，原則上還是照原廠規定保養 主要不是因為原廠一定比較厲害，而是保固期間最好把保養紀錄留完整。真的遇到保固問題時，也比較不容易因為保養紀錄產生爭議。 2. 進廠前可以簡單拍一下車況 不用很誇張地整台車拍一輪，繞一圈錄個影，把原本就有的刮痕、輪圈狀況…</div>
   <div class="p-meta">0 則補充 · 41 讚</div>
-</a><a class="pcard" href="../../../p/3379c878-317d-4157-a9d9-6ea2d53e019b" style="animation-delay:0.18s">
+</a><a class="pcard" href="../../../p/3379c878-317d-4157-a9d9-6ea2d53e019b" style="animation-delay:0.21s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">S</span><span class="who">S</span></div>
   <div class="p-title">流鼻血止血</div>
   <div class="p-excerpt">小孩12歲前頻繁流鼻血很正常， 可能每個月都會來一次， 拿橡皮筋或髮圈綁中指第二指節， 當指頭稍微變色時拆掉等待恢復正常指頭顏色， 如果還沒止血再綁回去， 這樣來來回回直到止血， 從右邊鼻孔流就綁左手， 從左邊鼻孔流就綁右手， 通常止血速度都很快， 如果很久很久很久沒有止血請自行就醫！</div>
   <div class="p-meta">0 則補充 · 41 讚</div>
-</a><a class="pcard" href="../../../p/d9165a3b-cb0d-4da5-8207-97daa63091b5" style="animation-delay:0.21s">
+</a><a class="pcard" href="../../../p/d9165a3b-cb0d-4da5-8207-97daa63091b5" style="animation-delay:0.24s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">吖</span><span class="who">吖ㄎㄧㄤ</span></div>
   <div class="p-title">《精神，病了嗎？1》病了怎麼辦？</div>
   <div class="p-excerpt">你是不是也有這樣的困擾， 眼淚止不住的流抑或能興奮地說著讓你痛苦的事？憂鬱。 有睡眠困擾，閉上眼躺著不動一整晚，想睡卻無法眠？抑或睡眠時間很短總是不得安眠？失眠。 早上感到生無可戀，晚上坐立難安，亢奮到無法入眠，抑或反常輕易結清超過你經濟能負荷的購物車？躁鬱。 面對人群總是莫名慌張，或者面對某個情節…</div>
   <div class="p-meta">0 則補充 · 40 讚</div>
-</a><a class="pcard" href="../../../p/bac8ebd0-a8a8-4a21-9243-1bdadfb8c05b" style="animation-delay:0.24s">
+</a><a class="pcard" href="../../../p/bac8ebd0-a8a8-4a21-9243-1bdadfb8c05b" style="animation-delay:0.27s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">您</span><span class="who">您今夜的呼喚，就是我服務的開端</span></div>
   <div class="p-title">其實台鐵也有會員點數</div>
   <div class="p-excerpt">如果各位用台鐵app訂票，每次訂票都會有點數，可以用這個點數折抵下一次的訂票折扣(2點換1元)，也可以拿來換台鐵便當</div>
   <div class="p-meta">0 則補充 · 40 讚</div>
-</a><a class="pcard" href="../../../p/58dfa867-61d3-4de4-923b-7625296bbac7" style="animation-delay:0.27s">
+</a><a class="pcard" href="../../../p/58dfa867-61d3-4de4-923b-7625296bbac7" style="animation-delay:0.30s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">打</span><span class="who">打狗</span></div>
   <div class="p-title">辦台胞證+護照小提醒</div>
   <div class="p-excerpt">護照大約需要兩個禮拜左右的工作時間才能領到，所以如果要護照+台胞證，至少留一個半月-兩個月的時間會比較穩妥。 如果有要去中國玩的小大人不知道怎麼辦護照跟台胞證的話，我是用Klook上門取件，他會先跟你收護照+兩寸照片 辦台胞證如果不是穿黑色（還是深色）的衣服就不給過，所以去拍大頭貼的時候除了化妝讓自…</div>
   <div class="p-meta">0 則補充 · 40 讚</div>
-</a><a class="pcard" href="../../../p/dc1c61bc-0791-4ae8-91d4-d8ef64e378c9" style="animation-delay:0.30s">
+</a><a class="pcard" href="../../../p/dc1c61bc-0791-4ae8-91d4-d8ef64e378c9" style="animation-delay:0.33s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">宣</span><span class="who">宣妤 陳</span></div>
   <div class="p-title">別緊張，這是詐騙！！！</div>
   <div class="p-excerpt">如若有在五南圖書買過書的請注意！ 看到這種郵件，請直接定義為詐騙，並去警局備案！！！！ 不管他說了多少正確的東西，包括你的名字，電話，上次訂購了什麼，什麼時候買的，付款方式是什麼，都不要理他！！！！</div>
   <div class="p-meta">0 則補充 · 39 讚</div>
-</a><a class="pcard" href="../../../p/269bc94d-d2c6-4da6-ad73-6ea13bd84d42" style="animation-delay:0.33s">
+</a><a class="pcard" href="../../../p/269bc94d-d2c6-4da6-ad73-6ea13bd84d42" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#F2B5A0">蛋</span><span class="who">蛋媽</span></div>
   <div class="p-title">萌寵小知識</div>
   <div class="p-excerpt">幼貓結紮時間要選好，公貓至少要滿7個月再結紮，母貓則是5-6個月以上，公貓太早結紮容易引發泌尿道問題，輕則尿另外堵塞，重者需做尿道造口！</div>
@@ -1022,27 +977,22 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#B8D0A0">太</span><span class="who">太上老君的粉絲的粉絲</span></div>
   <div class="p-title">香蕉熟的更快</div>
   <div class="p-excerpt">蘋果和香蕉放在一起，香蕉會熟的比平常快。 如果是還有綠色的香蕉，就可以和蘋果放在一起，如果已經熟了，就要小心不要放在一起‼️</div>
-  <div class="p-meta">0 則補充 · 37 讚</div>
+  <div class="p-meta">0 則補充 · 38 讚</div>
 </a><a class="pcard" href="../../../p/a2ea72d5-6f0b-4ac2-a7b1-df5363e883f6" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">P</span><span class="who">Potato</span></div>
   <div class="p-title">養貓人的基本技能</div>
   <div class="p-excerpt">前獸醫助理分享常見養貓人困境 Q1. 需要在家在家餵膠囊的時候貓怎麼樣都不開口，跟在醫院裡判若兩貓。 A1. 給還有健康貓貓的初級大人們，平常可以練習檢查貓咪眼耳屎的量+精神食慾，日常互動的時候可以嘗試讓貓開嘴（檢查口腔跟餵藥練習） 小撇步：固定貓貓後，手從貓頭上往下，用手指把貓咪鬍鬚附近的嘴邊肉往…</div>
+  <div class="p-meta">0 則補充 · 38 讚</div>
+</a><a class="pcard" href="../../../p/af6a1f35-8f9b-484c-ac98-b6d6592ccd02" style="animation-delay:0.36s">
+  <div class="byline"><span class="avatar" style="background:#E8A0A8">A</span><span class="who">Aiden</span></div>
+  <div class="p-title">保鮮膜拉出時經常掉出來、常找不到頭而撕破嗎？</div>
+  <div class="p-excerpt">簡單教大家一些方式， 以免各位在家弄保鮮膜時被搞到躁起來😌 Q： 拉保鮮膜時經常整隻掉出來怎麼辦？ A： 看向盒子兩旁各有著虛線的半圓形，將其戳進去後， 就能讓保鮮膜兩側的洞被半圓形卡住， 拉出時就不會掉出來囉👏 Q： 使用保鮮膜時找不到頭、摳出後反而撕破怎麼辦？ A： 拿出家中常有的透明小膠帶，邊…</div>
   <div class="p-meta">0 則補充 · 37 讚</div>
 </a><a class="pcard" href="../../../p/2d914990-149a-4220-9da5-6f937237a75d" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">C</span><span class="who">Calvin.W</span></div>
   <div class="p-title">如何看高鐵等有沒有行駛？Rail Island 鐵道地圖</div>
   <div class="p-excerpt">一樣先告知此網站非官方網站，使用前還是要自己斟酌 可以直接在Google搜尋：Rail Island 鐵道地圖 我自己常出差都會看高鐵動線，不過 1.高鐵 2.台鐵 3.捷運 4.輕軌 都可以直接查看路線、停靠站與列車資訊，介面簡潔、操作直覺，比對路線時非常方便。</div>
   <div class="p-meta">0 則補充 · 37 讚</div>
-</a><a class="pcard" href="../../../p/0aa5e67c-6efe-4620-8b23-64fa6d172a54" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#C8B8D8">小</span><span class="who">小貞</span></div>
-  <div class="p-title">機車考照</div>
-  <div class="p-excerpt">一定要線上預約並完成「危險感知教育平台」測驗，因為考照的人太多，有時候半夜12點比較好搶，或是刷到取消的名額 考機車駕照當天要帶身分證、合格體檢表、1吋大頭照2張、報名費與駕照費，路考時還要準備安全帽和考照用車 體檢 板橋監理站是去對面配合的小診所 士林監理站我記得是裡面有 考照前去YouTube…</div>
-  <div class="p-meta">0 則補充 · 36 讚</div>
-</a><a class="pcard" href="../../../p/af6a1f35-8f9b-484c-ac98-b6d6592ccd02" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#E8A0A8">A</span><span class="who">Aiden</span></div>
-  <div class="p-title">保鮮膜拉出時經常掉出來、常找不到頭而撕破嗎？</div>
-  <div class="p-excerpt">簡單教大家一些方式， 以免各位在家弄保鮮膜時被搞到躁起來😌 Q： 拉保鮮膜時經常整隻掉出來怎麼辦？ A： 看向盒子兩旁各有著虛線的半圓形，將其戳進去後， 就能讓保鮮膜兩側的洞被半圓形卡住， 拉出時就不會掉出來囉👏 Q： 使用保鮮膜時找不到頭、摳出後反而撕破怎麼辦？ A： 拿出家中常有的透明小膠帶，邊…</div>
-  <div class="p-meta">0 則補充 · 36 讚</div>
 </a><a class="pcard" href="../../../p/ac625d0e-4138-4133-84ee-e0a7dec41ddb" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">鼠</span><span class="who">鼠爺</span></div>
   <div class="p-title">機車建議要保第三責任險，替自己的風險把關。</div>
@@ -1058,15 +1008,15 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="p-title">滷東西加蒜</div>
   <div class="p-excerpt">我媽教我的 滷東西的時候如果要加蒜頭 蒜皮不要剝掉 這樣蒜頭才不會散開讓湯髒髒的</div>
   <div class="p-meta">0 則補充 · 35 讚</div>
-</a><a class="pcard" href="../../../p/939452fa-5fb3-44ef-a9f8-cd7559c55458" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#A8C6A1">F</span><span class="who">Flamingo</span></div>
-  <div class="p-title">怎麼申請戶籍謄本、戶籍謄本分幾種</div>
-  <div class="p-excerpt">戶籍謄本有分成紙本跟電子 1.電子戶籍謄本 需要有自然人憑證才能線上申請。 步驟：先進入內政部電子戶籍謄本申請的網站，輸入身分證字號及驗證自然人憑證，就可以申請本人或同戶者的戶籍謄本。 手機或電腦會下載一個pdf檔（即電子謄本）跟一個打不開的檔，外部機構可以透過刷電子謄本最下面的條碼來驗證或是點選那…</div>
-  <div class="p-meta">0 則補充 · 33 讚</div>
 </a><a class="pcard" href="../../../p/be7029ea-214f-4cb7-af98-03440930852e" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#F2B5A0">萊</span><span class="who">萊姆</span></div>
   <div class="p-title">各種家電使用心得</div>
   <div class="p-excerpt">1.廚餘機 身為會煮飯但常常沒時間倒垃圾的人來說超級實用。 可以讓你的廚餘變咖啡色的土還沒味道（有水氣一樣會發霉ㄛ 機台密封蠻好的，東西丟進去3天沒攪掉外面沒味道。 關於丟進去的東西： 雞骨頭✅ 蛤蜊殼/蝦殼/螃蟹殼✅ 果核✅ （我上次丟了李子 攪起來聲音聽起來超可怕但他活下來了 豬大骨沒試過 ⚠️…</div>
+  <div class="p-meta">0 則補充 · 34 讚</div>
+</a><a class="pcard" href="../../../p/939452fa-5fb3-44ef-a9f8-cd7559c55458" style="animation-delay:0.36s">
+  <div class="byline"><span class="avatar" style="background:#A8C6A1">F</span><span class="who">Flamingo</span></div>
+  <div class="p-title">怎麼申請戶籍謄本、戶籍謄本分幾種</div>
+  <div class="p-excerpt">戶籍謄本有分成紙本跟電子 1.電子戶籍謄本 需要有自然人憑證才能線上申請。 步驟：先進入內政部電子戶籍謄本申請的網站，輸入身分證字號及驗證自然人憑證，就可以申請本人或同戶者的戶籍謄本。 手機或電腦會下載一個pdf檔（即電子謄本）跟一個打不開的檔，外部機構可以透過刷電子謄本最下面的條碼來驗證或是點選那…</div>
   <div class="p-meta">0 則補充 · 33 讚</div>
 </a><a class="pcard" href="../../../p/f3d15507-8759-4781-98a7-0688128c4e2f" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">芒</span><span class="who">芒果</span></div>

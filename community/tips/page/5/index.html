@@ -24,7 +24,7 @@
         --measure:43.75rem; /* 700px 正文欄 */
         /* 字級級距（2026-08-07 定）。同性質的文字用同一個變數，不要再各頁各寫。
            先前沒有級距、各區塊各自寫死，同樣是「卡片內文」就出現 0.9／0.95／1rem 三種，
-           團購卡片還比島嶼地圖卡片大一整級，並排看比例就跑掉。 */
+           團購卡片會比旁邊的卡片大一整級，並排看比例就跑掉。 */
         --fs-page-title:1.9rem;    /* 各分頁的大標題（h1） */
         --fs-section-label:0.8rem; /* 小節標籤（卡片群上方那種小字標） */
         --fs-block-title:1.2rem;   /* 區塊小標（h2） */
@@ -157,31 +157,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .about h2 { font-size:var(--fs-block-title); margin:2rem 0 0.6rem; padding-left:0.7rem;
             border-left:4px solid var(--cat); line-height:1.5; }
 .about p { margin:0.7rem 0; }
-/* 在地嚴選徵集頁 */
-.picks-flag { display:inline-block; font-size:0.72rem; font-weight:800; color:#fff;
-              background:var(--sub); padding:0.22rem 0.7rem; border-radius:99px; margin-bottom:0.6rem; }
-.pick-form { margin-top:1.6rem; display:flex; flex-direction:column; gap:1rem;
-             background:#fff; border-radius:16px; padding:1.4rem 1.3rem;
-             box-shadow:0 1px 3px rgba(69,63,58,0.05); }
-.pick-form label { display:flex; flex-direction:column; gap:0.35rem;
-                   font-size:0.9rem; font-weight:700; color:var(--ink); }
-.pick-form .req { color:var(--cat); }
-.pick-form input, .pick-form select, .pick-form textarea {
-  font:inherit; font-size:1rem; font-weight:400; color:var(--ink);
-  border:1px solid var(--line); border-radius:10px; padding:0.65rem 0.8rem;
-  background:var(--paper); width:100%; }
-.pick-form textarea { resize:vertical; line-height:1.6; }
-.pick-form input:focus, .pick-form select:focus, .pick-form textarea:focus {
-  outline:none; border-color:var(--cat); }
-.pick-form .btn { display:inline-block; background:var(--orange); color:#fff; font-weight:700;
-  font-size:0.98rem; padding:0.7rem 1.4rem; border-radius:99px; border:none; cursor:pointer;
-  align-self:flex-start; }
-.pick-form .btn:hover { opacity:0.92; }
-.pick-note { font-size:var(--fs-note); color:var(--sub); font-weight:400; line-height:1.6; margin:0; }
-.pick-ok { margin-top:1.6rem; background:var(--cat-bg); border-radius:16px; padding:1.6rem 1.4rem;
-           text-align:center; }
-.pick-ok strong { display:block; font-size:1.15rem; color:var(--cat); margin-bottom:0.4rem; }
-.pick-ok p { font-size:var(--fs-card-body); color:var(--ink); line-height:1.7; margin:0; }
 /* index */
 .home-hero { padding:2.6rem 0 0.6rem; }
 .home-hero h1 { font-size:var(--fs-page-title); line-height:1.4; }
@@ -226,23 +201,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .cat-card.featured.promo-featured .cover { aspect-ratio:1200/630; }
 .home-sec { font-size:var(--fs-section-label); font-weight:700; letter-spacing:0.06em; color:var(--sub);
             margin:2.2rem 0 0.2rem; }
-/* 首頁島嶼地圖介紹區 */
-.isl-sec { margin-top:2.8rem; background:linear-gradient(135deg, var(--cat-bg), var(--paper) 160%);
-           border-radius:18px; padding:1.5rem 1.4rem; }
-.isl-head { display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; }
-.isl-head h2 { font-size:1.35rem; font-weight:800; }
-.isl-flag { font-size:0.7rem; font-weight:800; color:#fff; background:var(--sub);
-            padding:0.18rem 0.6rem; border-radius:99px; }
-.isl-lead { color:var(--ink); margin:0.5rem 0 0; line-height:1.7; }  /* 字級繼承正文，與其他頁的開頭說明一致 */
-.isl-grid { display:grid; grid-template-columns:1fr; gap:0.7rem; margin-top:1.1rem; }
-@media (min-width:640px) { .isl-grid { grid-template-columns:repeat(3, 1fr); } }
-.isl-card { display:block; background:#fff; border-radius:14px; padding:1.05rem 1.1rem; color:var(--ink);
-            box-shadow:0 1px 2px rgba(69,63,58,0.04);
-            transition:transform 0.2s cubic-bezier(.645,.045,.355,1), box-shadow 0.2s cubic-bezier(.645,.045,.355,1); }
-.isl-card:hover { text-decoration:none; transform:translateY(-2px); box-shadow:0 5px 16px rgba(69,63,58,0.07); }
-.isl-card h4 { font-size:var(--fs-card-title); font-weight:800; color:var(--cat); margin-bottom:0.35rem; }
-.isl-card p { font-size:var(--fs-card-body); color:var(--sub); line-height:1.75; margin:0; }
-.isl-more { display:inline-block; margin-top:1.1rem; font-weight:700; color:var(--cat); }
 /* 首頁主要入口 */
 .pillars { display:grid; grid-template-columns:1fr; gap:0.8rem; margin-top:1.6rem; }
 @media (min-width:640px) { .pillars { grid-template-columns:repeat(3, 1fr); } }
@@ -254,8 +212,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .pillar h3 { font-size:1.2rem; font-weight:800; }
 .pl-count { font-size:0.72rem; font-weight:700; color:var(--orange); background:#FBF1E7;
             padding:0.12rem 0.55rem; border-radius:99px; }
-.pl-flag { font-size:0.68rem; font-weight:800; color:#fff; background:var(--sub);
-           padding:0.14rem 0.55rem; border-radius:99px; }
 .pillar p { font-size:0.9rem; color:var(--sub); line-height:1.7; flex:1; margin:0; }
 .pl-go { margin-top:0.85rem; font-weight:700; color:var(--orange); font-size:0.9rem; }
 /* 團購列表：跟首頁分類卡一樣的「電商格狀」排版——圖在上、資訊在下、兩欄起跳 */
@@ -446,17 +402,16 @@ main { padding-bottom:0; }
 footer.site { margin-top:3rem; }
 .article-head h1, .home-hero h1 { font-size:clamp(1.8rem,4vw,2.4rem); line-height:1.35; }
 .cta { background:#fff; border:1px solid var(--line); border-radius:22px; }
-.cta a.btn, .promo-card .btn, .promo-title-row .btn, .pick-form .btn, .feedback-form .btn, .home-search button {
+.cta a.btn, .promo-card .btn, .promo-title-row .btn, .feedback-form .btn, .home-search button {
   display:inline-flex; align-items:center; justify-content:center; min-height:46px; border-radius:12px; font-weight:800;
   background:var(--orange); color:#fff; box-shadow:0 4px 0 rgba(150,60,35,0.16); transition:transform .2s, box-shadow .2s; }
 .cta a.btn:hover, .promo-card .btn:hover, .promo-title-row .btn:hover { transform:translateY(-2px); }
-.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .isl-card, .promo-card, .cat-card,
+.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .promo-card, .cat-card,
 .download-option, .daily-entry { border:1px solid var(--line); box-shadow:none; border-radius:18px;
   transition:transform .25s, border-color .25s, box-shadow .25s; }
 .acard:hover, .rel-card:hover, .daily-item:hover, .search-results a:hover, .src-btn:hover, .pillar:hover, .promo-card:hover,
 .cat-card:hover, .download-option:hover, .daily-entry:hover { border-color:var(--orange); box-shadow:0 12px 28px rgba(120,70,40,0.09); transform:translateY(-3px); }
-.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea,
-.pick-form input, .pick-form select, .pick-form textarea { border-radius:12px; min-height:46px; }
+.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea { border-radius:12px; min-height:46px; }
 .errata, .page-note, .ranking-chart { border-radius:18px; }
 .cat-card.featured { box-shadow:0 3px 16px rgba(201,85,58,0.12); }
 .about ul { margin:0.65rem 0 1rem 1.4rem; }
@@ -783,15 +738,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 }
 .reading.wide .promo-list { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:1.1rem; }
 .reading.wide .promo-card { max-width:none; }
-.reading .isl-grid { gap:0.9rem; }
-@media (min-width:700px) { .reading .isl-grid { grid-template-columns:repeat(3,1fr); } }
-.reading .isl-card { border:1px solid var(--line); border-radius:18px; }
 .head-narrow { max-width:760px; margin:0 auto; }
-.reading .pick-form label { display:block; }
-.reading .pick-form input, .reading .pick-form select, .reading .pick-form textarea { display:block; width:100%; margin-top:0.4rem; }
 .thread-band { background:linear-gradient(180deg,#FFF1E9 0%,var(--paper) 340px); }
 .thread-band .hero-wrap { margin-top:0; padding-top:1.6rem; }
-.reading .pick-form, .reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
+.reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
 .chips.lite a { font-size:0.85rem; padding:0.35rem 0.85rem; }
 .nf-actions { justify-content:flex-start; }
 .read-progress { position:fixed; top:0; left:0; right:0; height:3px; z-index:30; pointer-events:none; }
@@ -954,50 +904,50 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 <header class="site"><div class="wrap">
   <a class="brand" href="../../../../"><img class="logo-icon" src="../../../../assets/app-icon.png" alt="">
     <span class="brand-txt"><span class="logo">初級大人<span>手冊</span></span></span></a>
-  <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../picks" class="">島嶼地圖</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
+  <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
 </div></header>
 <main>
 <section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 大人秘技</nav><p class="sc-eyebrow">社群</p><h1>大人秘技</h1><p class="lead">大家分享的生活撇步與實用經驗。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">202　·　第 5/9 頁</span></h2>
-<div class="pgrid"><a class="pcard" href="../../../p/8a42bf09-4256-4f50-a013-00cc41344de1" style="animation-delay:0.00s">
+<div class="pgrid"><a class="pcard" href="../../../p/cc4a66cf-f1f1-4cb6-a014-c71a7ed77836" style="animation-delay:0.00s">
+  <div class="byline"><span class="avatar" style="background:#B8D0A0">吖</span><span class="who">吖ㄎㄧㄤ</span></div>
+  <div class="p-title">《精神，病了嗎？2》精神病患可用的資源</div>
+  <div class="p-excerpt">1.學生的話可以先求助學校輔導處 2.目前有青壯世代心理健康支持方案 每個15-45歲的青壯年可以有3次諮詢方案， 目前到今年為止是「每年」重新計算， 一個醫療機構可運用的名額用完就沒了， 所以可以抓緊有需要就求助不要拖。 以下是可查詢網址，點合作機構查詢即可， （不太清楚2種合作機構的差別，但我查…</div>
+  <div class="p-meta">0 則補充 · 58 讚</div>
+</a><a class="pcard" href="../../../p/0390477c-7cc2-490d-ac34-a5a127e5c54a" style="animation-delay:0.03s">
+  <div class="byline"><span class="avatar" style="background:#E8A0A8">熙</span><span class="who">熙然</span></div>
+  <div class="p-title">在捷運站沒有要搭車但想如廁不需刷卡</div>
+  <div class="p-excerpt">可以直接到詢問處領取通行票後出站回收</div>
+  <div class="p-meta">0 則補充 · 58 讚</div>
+</a><a class="pcard" href="../../../p/9f8dd4d0-25eb-4f75-895e-d91e59dc8fa1" style="animation-delay:0.06s">
+  <div class="byline"><span class="avatar" style="background:#A0C4D8">錢</span><span class="who">錢包丟了的課程</span></div>
+  <div class="p-title">漂白水要濃縮著用（注意事項）</div>
+  <div class="p-excerpt">1. 不要直接倒進除濕機，以為可以除臭，對肺很不好的！ 2.不要直接倒進水管，容易侵蝕水管造成漏水… 3.打掃時使用注意稀釋比例！還有要戴口罩😷避免肺部受傷。 4.可以用來洗洗衣機唷，一個月洗一次吧， 按照自家洗衣機的容量調配1:100至1:500的漂白水：水比例，可以直接設定洗衣，浸泡不超過3小時…</div>
+  <div class="p-meta">0 則補充 · 58 讚</div>
+</a><a class="pcard" href="../../../p/8a42bf09-4256-4f50-a013-00cc41344de1" style="animation-delay:0.09s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">菜</span><span class="who">菜逼八</span></div>
   <div class="p-title">請想想上一次清洗冷氣濾網是什麼時候？</div>
   <div class="p-excerpt">如題，如果你還沒想到的話 可以開始拆冷氣了 從簡單到困難的冷氣清洗： 第一級：清潔外殼與出風口 1. 關閉冷氣。 2. 切斷電源或關閉專用斷路器。 3. 使用微濕的柔軟抹布擦拭外殼。 4. 用小刷子或吸塵器清除出風口灰塵。 5. 再用乾布擦乾。 不要直接朝冷氣噴水，也不要使用酒精、強鹼、漂白水或具腐…</div>
   <div class="p-meta">0 則補充 · 58 讚</div>
-</a><a class="pcard" href="../../../p/49f81b0f-2b91-4689-9a6a-6627b1987ca3" style="animation-delay:0.03s">
+</a><a class="pcard" href="../../../p/49f81b0f-2b91-4689-9a6a-6627b1987ca3" style="animation-delay:0.12s">
   <div class="byline"><span class="avatar" style="background:#A0C4D8">吉</span><span class="who">吉吉</span></div>
   <div class="p-title">機車直接左轉的方法</div>
   <div class="p-excerpt">#如何直接左轉 一、在路口前 50 至 60 公尺準備靠左，打左轉方向燈，並靠向車道左側準備變換車道 二、找到適當時機匯入內側車道右側 三、行駛到路口中心停等，觀察對向車流，確認沒有直行車，同時評估視覺死角內是否有來車。尤其當對向也有車輛要左轉時更要注意(EP08曾提到這類死角)，死角會出現在該左轉…</div>
   <div class="p-meta">0 則補充 · 58 讚</div>
-</a><a class="pcard" href="../../../p/ca703e64-7032-4da8-b839-24162ad5db95" style="animation-delay:0.06s">
-  <div class="byline"><span class="avatar" style="background:#C8B8D8">宣</span><span class="who">宣妤 陳</span></div>
-  <div class="p-title">燕麥消耗大法！！！</div>
-  <div class="p-excerpt">用少許水煮滾 （這樣不用這麼多牛奶，可以省錢，不在乎就直接用牛奶煮） 加燕麥，煮到稠稠的 加牛奶（也可以用奶粉，但是煮的時候要一直攪拌，不然會燒焦） 煮滾 加蛋（攪散） 關火 加每日堅果（不一定要） 加萬用胡椒粉 完全沒有燕麥難吃的味道！！！ 聞起來也香香的，像在吃甜點！！！ 重點是，本餐超級健康！…</div>
+</a><a class="pcard" href="../../../p/646bdd68-8cb3-4a3f-aff9-304af2d94d92" style="animation-delay:0.15s">
+  <div class="byline"><span class="avatar" style="background:#F2B5A0">蛋</span><span class="who">蛋媽</span></div>
+  <div class="p-title">萌寵小知識5</div>
+  <div class="p-excerpt">貓特別容易因為亂吃東西而讓鏟屎官花大錢抬高身價，所以拜託小東西收好別隨意散落在家中，特別是日常用到的毛巾會有脫落的毛線、外食塑膠袋上的紅色束帶、巧拼板⋯等等都是常見貓咪會吞下的異物，只有發現了就盡快帶到有營業的診所，去讓醫師處理，例如進行催吐或檢查是否真的吞進去了。半夜遇到就找有24小時的，不要想著…</div>
   <div class="p-meta">0 則補充 · 57 讚</div>
-</a><a class="pcard" href="../../../p/0390477c-7cc2-490d-ac34-a5a127e5c54a" style="animation-delay:0.09s">
-  <div class="byline"><span class="avatar" style="background:#E8A0A8">熙</span><span class="who">熙然</span></div>
-  <div class="p-title">在捷運站沒有要搭車但想如廁不需刷卡</div>
-  <div class="p-excerpt">可以直接到詢問處領取通行票後出站回收</div>
-  <div class="p-meta">0 則補充 · 57 讚</div>
-</a><a class="pcard" href="../../../p/9f8dd4d0-25eb-4f75-895e-d91e59dc8fa1" style="animation-delay:0.12s">
-  <div class="byline"><span class="avatar" style="background:#A0C4D8">錢</span><span class="who">錢包丟了的課程</span></div>
-  <div class="p-title">漂白水要濃縮著用（注意事項）</div>
-  <div class="p-excerpt">1. 不要直接倒進除濕機，以為可以除臭，對肺很不好的！ 2.不要直接倒進水管，容易侵蝕水管造成漏水… 3.打掃時使用注意稀釋比例！還有要戴口罩😷避免肺部受傷。 4.可以用來洗洗衣機唷，一個月洗一次吧， 按照自家洗衣機的容量調配1:100至1:500的漂白水：水比例，可以直接設定洗衣，浸泡不超過3小時…</div>
-  <div class="p-meta">0 則補充 · 57 讚</div>
-</a><a class="pcard" href="../../../p/7851bbd5-fa46-4f54-9dcd-26a2a0ddfeb2" style="animation-delay:0.15s">
+</a><a class="pcard" href="../../../p/7851bbd5-fa46-4f54-9dcd-26a2a0ddfeb2" style="animation-delay:0.18s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">M</span><span class="who">Mz.吳</span></div>
   <div class="p-title">台灣高鐵每月送兩次88折優惠</div>
   <div class="p-excerpt">於「台灣高鐵」APP（白色的）內兌換，路徑如下： TGO會員-兌換專區-兌換車票-選擇優惠方案（注意月份）-填妥下方及後續資料。 記下訂位代號（8碼）-打開「T-EX行動購票」（橘色的）-載入訂位-輸入資料-取票-大功告成！ 提醒：非疏運期為週一到四，不包含連假，詳情要看高鐵公告。</div>
   <div class="p-meta">0 則補充 · 57 讚</div>
-</a><a class="pcard" href="../../../p/646bdd68-8cb3-4a3f-aff9-304af2d94d92" style="animation-delay:0.18s">
-  <div class="byline"><span class="avatar" style="background:#F2B5A0">蛋</span><span class="who">蛋媽</span></div>
-  <div class="p-title">萌寵小知識5</div>
-  <div class="p-excerpt">貓特別容易因為亂吃東西而讓鏟屎官花大錢抬高身價，所以拜託小東西收好別隨意散落在家中，特別是日常用到的毛巾會有脫落的毛線、外食塑膠袋上的紅色束帶、巧拼板⋯等等都是常見貓咪會吞下的異物，只有發現了就盡快帶到有營業的診所，去讓醫師處理，例如進行催吐或檢查是否真的吞進去了。半夜遇到就找有24小時的，不要想著…</div>
-  <div class="p-meta">0 則補充 · 56 讚</div>
 </a><a class="pcard" href="../../../p/7b74b8b4-757d-4a06-9573-3896fd20c3fe" style="animation-delay:0.21s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">P</span><span class="who">Potato</span></div>
   <div class="p-title">iOS系統—App store合併請款</div>
   <div class="p-excerpt">各位初級大人有沒有過在App store小額儲值 信用卡跳出的扣款金額跟你當下買到金額不符的經驗呢？ 在app store中，小額付款通常會合併其他訂單一併申請請款，導致有時候信用卡沒有跳出扣款，但下一次購買時跳出扣款金額增加。 這就是app store的「合併請款」 如何確認合併請款明細檢查購買記…</div>
-  <div class="p-meta">0 則補充 · 55 讚</div>
+  <div class="p-meta">0 則補充 · 56 讚</div>
 </a><a class="pcard" href="../../../p/3e6e7370-1727-4cf1-903d-8a51eef8508d" style="animation-delay:0.24s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">C</span><span class="who">Calvin.W</span></div>
   <div class="p-title">颱風天沒地方停車？其實可以停路邊！？</div>
@@ -1043,6 +993,11 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="p-title">買一送一羊毛！！！！</div>
   <div class="p-excerpt">全聯會在每個禮拜三跟週末放買一送一的商品！！！ 我通常會直接去門市碰碰運氣 （有些真的很划算，也可以下載app看看每次的活動都包含什麼喔～）</div>
   <div class="p-meta">0 則補充 · 49 讚</div>
+</a><a class="pcard" href="../../../p/0aa5e67c-6efe-4620-8b23-64fa6d172a54" style="animation-delay:0.36s">
+  <div class="byline"><span class="avatar" style="background:#C8B8D8">小</span><span class="who">小貞</span></div>
+  <div class="p-title">機車考照</div>
+  <div class="p-excerpt">一定要線上預約並完成「危險感知教育平台」測驗，因為考照的人太多，有時候半夜12點比較好搶，或是刷到取消的名額 考機車駕照當天要帶身分證、合格體檢表、1吋大頭照2張、報名費與駕照費，路考時還要準備安全帽和考照用車 體檢 板橋監理站是去對面配合的小診所 士林監理站我記得是裡面有 考照前去YouTube…</div>
+  <div class="p-meta">0 則補充 · 48 讚</div>
 </a><a class="pcard" href="../../../p/e0d692b3-345a-41da-9744-1cb0403d1dce" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">斑</span><span class="who">斑比</span></div>
   <div class="p-title">台灣藥局買不到EVE</div>
@@ -1073,11 +1028,6 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="p-title">韓國租車須知</div>
   <div class="p-excerpt">1. 紅燈右轉可以但要讓行人和直行車，左轉要等左轉箭頭，除非是有藍色左轉箭頭牌子的路口綠燈就可轉（那個牌子叫做 無保護左轉），路牌或地上畫迴轉箭頭的地方才可以迴轉 2. 帶國際駕照租車 不要帶日本租車用的那個翻譯本 3. 21歲以上才能租 26歲以上租更便宜 4. 保險選最貴的那個 5. 建議租樂天…</div>
   <div class="p-meta">0 則補充 · 45 讚</div>
-</a><a class="pcard" href="../../../p/f321b35e-3a86-4722-a33f-fdcceeb449ff" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#E8A0A8">小</span><span class="who">小波</span></div>
-  <div class="p-title">即食馬鈴薯微波可能炸開</div>
-  <div class="p-excerpt">前幾天在全*買了即食馬鈴薯，拆開放在碗裡。依照袋上微波建議微波 但沒有戳洞所以馬鈴薯在微波爐裡爆開⋯</div>
-  <div class="p-meta">0 則補充 · 44 讚</div>
 </a>
 </div><nav class="collection-pages" aria-label="大人秘技頁碼"><a href="/community/tips/">1</a><a href="/community/tips/page/2/">2</a><a href="/community/tips/page/3/">3</a><a href="/community/tips/page/4/">4</a><a href="/community/tips/page/5/" aria-current="page">5</a><a href="/community/tips/page/6/">6</a><a href="/community/tips/page/7/">7</a><a href="/community/tips/page/8/">8</a><a href="/community/tips/page/9/">9</a></nav>
 <div class="join-cta">

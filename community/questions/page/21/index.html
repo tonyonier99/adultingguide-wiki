@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6763735472">
 <title>我要發問（第 21 頁）｜初級大人手冊 社群</title>
-<meta name="description" content="第一次遇到的生活難題，看看大家怎麼問、怎麼回答。第 21 頁，共 713 則。">
+<meta name="description" content="第一次遇到的生活難題，看看大家怎麼問、怎麼回答。第 21 頁，共 716 則。">
 <link rel="canonical" href="https://adultingguide.tw/community/questions/page/21/">
 <link rel="icon" type="image/png" href="../../../../assets/app-icon.png">
 <link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="初級大人手冊">
 <meta property="og:title" content="我要發問（第 21 頁）｜初級大人手冊 社群">
-<meta property="og:description" content="第一次遇到的生活難題，看看大家怎麼問、怎麼回答。第 21 頁，共 713 則。">
+<meta property="og:description" content="第一次遇到的生活難題，看看大家怎麼問、怎麼回答。第 21 頁，共 716 則。">
 <meta property="og:url" content="https://adultingguide.tw/community/questions/page/21/">
 <meta property="og:image" content="https://adultingguide.tw/assets/og_default.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,7 +24,7 @@
         --measure:43.75rem; /* 700px 正文欄 */
         /* 字級級距（2026-08-07 定）。同性質的文字用同一個變數，不要再各頁各寫。
            先前沒有級距、各區塊各自寫死，同樣是「卡片內文」就出現 0.9／0.95／1rem 三種，
-           團購卡片還比島嶼地圖卡片大一整級，並排看比例就跑掉。 */
+           團購卡片會比旁邊的卡片大一整級，並排看比例就跑掉。 */
         --fs-page-title:1.9rem;    /* 各分頁的大標題（h1） */
         --fs-section-label:0.8rem; /* 小節標籤（卡片群上方那種小字標） */
         --fs-block-title:1.2rem;   /* 區塊小標（h2） */
@@ -157,31 +157,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .about h2 { font-size:var(--fs-block-title); margin:2rem 0 0.6rem; padding-left:0.7rem;
             border-left:4px solid var(--cat); line-height:1.5; }
 .about p { margin:0.7rem 0; }
-/* 在地嚴選徵集頁 */
-.picks-flag { display:inline-block; font-size:0.72rem; font-weight:800; color:#fff;
-              background:var(--sub); padding:0.22rem 0.7rem; border-radius:99px; margin-bottom:0.6rem; }
-.pick-form { margin-top:1.6rem; display:flex; flex-direction:column; gap:1rem;
-             background:#fff; border-radius:16px; padding:1.4rem 1.3rem;
-             box-shadow:0 1px 3px rgba(69,63,58,0.05); }
-.pick-form label { display:flex; flex-direction:column; gap:0.35rem;
-                   font-size:0.9rem; font-weight:700; color:var(--ink); }
-.pick-form .req { color:var(--cat); }
-.pick-form input, .pick-form select, .pick-form textarea {
-  font:inherit; font-size:1rem; font-weight:400; color:var(--ink);
-  border:1px solid var(--line); border-radius:10px; padding:0.65rem 0.8rem;
-  background:var(--paper); width:100%; }
-.pick-form textarea { resize:vertical; line-height:1.6; }
-.pick-form input:focus, .pick-form select:focus, .pick-form textarea:focus {
-  outline:none; border-color:var(--cat); }
-.pick-form .btn { display:inline-block; background:var(--orange); color:#fff; font-weight:700;
-  font-size:0.98rem; padding:0.7rem 1.4rem; border-radius:99px; border:none; cursor:pointer;
-  align-self:flex-start; }
-.pick-form .btn:hover { opacity:0.92; }
-.pick-note { font-size:var(--fs-note); color:var(--sub); font-weight:400; line-height:1.6; margin:0; }
-.pick-ok { margin-top:1.6rem; background:var(--cat-bg); border-radius:16px; padding:1.6rem 1.4rem;
-           text-align:center; }
-.pick-ok strong { display:block; font-size:1.15rem; color:var(--cat); margin-bottom:0.4rem; }
-.pick-ok p { font-size:var(--fs-card-body); color:var(--ink); line-height:1.7; margin:0; }
 /* index */
 .home-hero { padding:2.6rem 0 0.6rem; }
 .home-hero h1 { font-size:var(--fs-page-title); line-height:1.4; }
@@ -226,23 +201,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .cat-card.featured.promo-featured .cover { aspect-ratio:1200/630; }
 .home-sec { font-size:var(--fs-section-label); font-weight:700; letter-spacing:0.06em; color:var(--sub);
             margin:2.2rem 0 0.2rem; }
-/* 首頁島嶼地圖介紹區 */
-.isl-sec { margin-top:2.8rem; background:linear-gradient(135deg, var(--cat-bg), var(--paper) 160%);
-           border-radius:18px; padding:1.5rem 1.4rem; }
-.isl-head { display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; }
-.isl-head h2 { font-size:1.35rem; font-weight:800; }
-.isl-flag { font-size:0.7rem; font-weight:800; color:#fff; background:var(--sub);
-            padding:0.18rem 0.6rem; border-radius:99px; }
-.isl-lead { color:var(--ink); margin:0.5rem 0 0; line-height:1.7; }  /* 字級繼承正文，與其他頁的開頭說明一致 */
-.isl-grid { display:grid; grid-template-columns:1fr; gap:0.7rem; margin-top:1.1rem; }
-@media (min-width:640px) { .isl-grid { grid-template-columns:repeat(3, 1fr); } }
-.isl-card { display:block; background:#fff; border-radius:14px; padding:1.05rem 1.1rem; color:var(--ink);
-            box-shadow:0 1px 2px rgba(69,63,58,0.04);
-            transition:transform 0.2s cubic-bezier(.645,.045,.355,1), box-shadow 0.2s cubic-bezier(.645,.045,.355,1); }
-.isl-card:hover { text-decoration:none; transform:translateY(-2px); box-shadow:0 5px 16px rgba(69,63,58,0.07); }
-.isl-card h4 { font-size:var(--fs-card-title); font-weight:800; color:var(--cat); margin-bottom:0.35rem; }
-.isl-card p { font-size:var(--fs-card-body); color:var(--sub); line-height:1.75; margin:0; }
-.isl-more { display:inline-block; margin-top:1.1rem; font-weight:700; color:var(--cat); }
 /* 首頁主要入口 */
 .pillars { display:grid; grid-template-columns:1fr; gap:0.8rem; margin-top:1.6rem; }
 @media (min-width:640px) { .pillars { grid-template-columns:repeat(3, 1fr); } }
@@ -254,8 +212,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .pillar h3 { font-size:1.2rem; font-weight:800; }
 .pl-count { font-size:0.72rem; font-weight:700; color:var(--orange); background:#FBF1E7;
             padding:0.12rem 0.55rem; border-radius:99px; }
-.pl-flag { font-size:0.68rem; font-weight:800; color:#fff; background:var(--sub);
-           padding:0.14rem 0.55rem; border-radius:99px; }
 .pillar p { font-size:0.9rem; color:var(--sub); line-height:1.7; flex:1; margin:0; }
 .pl-go { margin-top:0.85rem; font-weight:700; color:var(--orange); font-size:0.9rem; }
 /* 團購列表：跟首頁分類卡一樣的「電商格狀」排版——圖在上、資訊在下、兩欄起跳 */
@@ -446,17 +402,16 @@ main { padding-bottom:0; }
 footer.site { margin-top:3rem; }
 .article-head h1, .home-hero h1 { font-size:clamp(1.8rem,4vw,2.4rem); line-height:1.35; }
 .cta { background:#fff; border:1px solid var(--line); border-radius:22px; }
-.cta a.btn, .promo-card .btn, .promo-title-row .btn, .pick-form .btn, .feedback-form .btn, .home-search button {
+.cta a.btn, .promo-card .btn, .promo-title-row .btn, .feedback-form .btn, .home-search button {
   display:inline-flex; align-items:center; justify-content:center; min-height:46px; border-radius:12px; font-weight:800;
   background:var(--orange); color:#fff; box-shadow:0 4px 0 rgba(150,60,35,0.16); transition:transform .2s, box-shadow .2s; }
 .cta a.btn:hover, .promo-card .btn:hover, .promo-title-row .btn:hover { transform:translateY(-2px); }
-.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .isl-card, .promo-card, .cat-card,
+.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .promo-card, .cat-card,
 .download-option, .daily-entry { border:1px solid var(--line); box-shadow:none; border-radius:18px;
   transition:transform .25s, border-color .25s, box-shadow .25s; }
 .acard:hover, .rel-card:hover, .daily-item:hover, .search-results a:hover, .src-btn:hover, .pillar:hover, .promo-card:hover,
 .cat-card:hover, .download-option:hover, .daily-entry:hover { border-color:var(--orange); box-shadow:0 12px 28px rgba(120,70,40,0.09); transform:translateY(-3px); }
-.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea,
-.pick-form input, .pick-form select, .pick-form textarea { border-radius:12px; min-height:46px; }
+.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea { border-radius:12px; min-height:46px; }
 .errata, .page-note, .ranking-chart { border-radius:18px; }
 .cat-card.featured { box-shadow:0 3px 16px rgba(201,85,58,0.12); }
 .about ul { margin:0.65rem 0 1rem 1.4rem; }
@@ -783,15 +738,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 }
 .reading.wide .promo-list { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:1.1rem; }
 .reading.wide .promo-card { max-width:none; }
-.reading .isl-grid { gap:0.9rem; }
-@media (min-width:700px) { .reading .isl-grid { grid-template-columns:repeat(3,1fr); } }
-.reading .isl-card { border:1px solid var(--line); border-radius:18px; }
 .head-narrow { max-width:760px; margin:0 auto; }
-.reading .pick-form label { display:block; }
-.reading .pick-form input, .reading .pick-form select, .reading .pick-form textarea { display:block; width:100%; margin-top:0.4rem; }
 .thread-band { background:linear-gradient(180deg,#FFF1E9 0%,var(--paper) 340px); }
 .thread-band .hero-wrap { margin-top:0; padding-top:1.6rem; }
-.reading .pick-form, .reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
+.reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
 .chips.lite a { font-size:0.85rem; padding:0.35rem 0.85rem; }
 .nf-actions { justify-content:flex-start; }
 .read-progress { position:fixed; top:0; left:0; right:0; height:3px; z-index:30; pointer-events:none; }
@@ -954,66 +904,81 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 <header class="site"><div class="wrap">
   <a class="brand" href="../../../../"><img class="logo-icon" src="../../../../assets/app-icon.png" alt="">
     <span class="brand-txt"><span class="logo">初級大人<span>手冊</span></span></span></a>
-  <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../picks" class="">島嶼地圖</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
+  <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
 </div></header>
 <main>
-<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 我要發問</nav><p class="sc-eyebrow">社群</p><h1>我要發問</h1><p class="lead">第一次遇到的生活難題，看看大家怎麼問、怎麼回答。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">713　·　第 21/30 頁</span></h2>
-<div class="pgrid"><a class="pcard" href="../../../p/42b5cc27-708e-49e1-9f6c-691dbf2cc1b1" style="animation-delay:0.00s">
+<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 我要發問</nav><p class="sc-eyebrow">社群</p><h1>我要發問</h1><p class="lead">第一次遇到的生活難題，看看大家怎麼問、怎麼回答。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">716　·　第 21/30 頁</span></h2>
+<div class="pgrid"><a class="pcard" href="../../../p/6a6bb10b-ee0a-4551-a012-54e7f6722281" style="animation-delay:0.00s">
+  <div class="byline"><span class="avatar" style="background:#B8D0A0">小</span><span class="who">小榆</span></div>
+  <div class="p-title">新北租屋狀況</div>
+  <div class="p-excerpt">現在新北租屋真的都這麼難找了嗎 普通一點、屋況至少能接受的不包水電就要 10,000 起跳 真的看到喜歡覺得「這間可以住」的不包水電直接 30,000 起跳 到底是想逼死誰…… 我甚至還看過一間基本設備都有也包水電只要 7,000 原本想說這麼幸運遇到好房東 結果點進去看——ㄍ房間裡放兩張病床🙂 我…</div>
+  <div class="p-meta">2 則回答 · 0 讚</div>
+</a><a class="pcard" href="../../../p/ec17ff46-60c6-4efc-b8e3-704aa85a59e6" style="animation-delay:0.03s">
+  <div class="byline"><span class="avatar" style="background:#F2B5A0">1</span><span class="who">11</span></div>
+  <div class="p-title">租屋東西壞掉 什麼東西你們會願意對分</div>
+  <div class="p-excerpt">租了四年房子，現在要退租了，在檢查家具的時候，發現廁所門的螺絲鬆脫了。房東一直說，為什麼別人套房就不會這樣，只有你們的會掉下來，說要請師傅來處理。這種情況，如果房東說要對分，你們會怎麼想呢？ 還有床墊，睡覺睡一覺，整個彈簧就壞掉凹下去。我真的覺得，到時候退租，他會扣押金扣很多，你們會怎麼辦呢？會跟他…</div>
+  <div class="p-meta">3 則回答 · 0 讚</div>
+</a><a class="pcard" href="../../../p/2ba7f8a1-4514-4627-a1fa-f9c7ab0c597e" style="animation-delay:0.06s">
+  <div class="byline"><span class="avatar" style="background:#A0C4D8">麻</span><span class="who">麻糬</span></div>
+  <div class="p-title">胸部問題</div>
+  <div class="p-excerpt">洗澡時擠壓乳頭的話會有白白的東西出來 本身沒有懷孕然後未滿25歲 平時胸部並不會疼痛</div>
+  <div class="p-meta">1 則回答 · 0 讚</div>
+</a><a class="pcard" href="../../../p/42b5cc27-708e-49e1-9f6c-691dbf2cc1b1" style="animation-delay:0.09s">
   <div class="byline"><span class="avatar" style="background:#F2B5A0">花</span><span class="who">花卷</span></div>
   <div class="p-title">計程車問題</div>
   <div class="p-excerpt">如果在臺北隨便叫一台計程車目的地是墾丁，計程車司機會接嗎？？突然很好奇這個問題。這個距離計程車要多少錢啊</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/ae25d124-2470-454b-985e-54a247738a6a" style="animation-delay:0.03s">
+</a><a class="pcard" href="../../../p/ae25d124-2470-454b-985e-54a247738a6a" style="animation-delay:0.12s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">努</span><span class="who">努力發掘生活冷知識の觀察家</span></div>
   <div class="p-title">義務役休假你們會回家嗎</div>
   <div class="p-excerpt">RT 原因是如果很不幸的下部隊到很遠的地方，你們依然會選擇回家休息嗎，還是會留在兵營，因為經濟收入停滯，如果的時候在軍中花費跟交通費支出跟收入打平的話，對我來說會蠻辛苦的，因為家裡還有一些費用需要負擔。 所以想知道大家都放假一定會回兵營嗎，還是會省下交通費留在營區。</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/bdbad722-12e6-4d47-9ee2-7afb3f499080" style="animation-delay:0.06s">
+</a><a class="pcard" href="../../../p/bdbad722-12e6-4d47-9ee2-7afb3f499080" style="animation-delay:0.15s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">N</span><span class="who">Nonono</span></div>
   <div class="p-title">怎麼寄東西</div>
   <div class="p-excerpt">推薦去711寄好還是郵局？ 要記得東西太多了，跟對方說了結果對方一直已讀不回，東西的價值有高有低，怎麼辦？</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/1668b7f0-ebad-4a35-ba14-69d1a1a6486b" style="animation-delay:0.09s">
+</a><a class="pcard" href="../../../p/1668b7f0-ebad-4a35-ba14-69d1a1a6486b" style="animation-delay:0.18s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">K</span><span class="who">Koios</span></div>
   <div class="p-title">信用卡不開卡是否有負面影響</div>
   <div class="p-excerpt">之前只是被推銷辦卡，但我實際上不需要這張卡片，所以寄來之後我都一直沒開卡，很好奇這樣會不會影響信用評價或是其它負面影響</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/34e8feeb-06e6-4a34-9432-159d6cfe1bf3" style="animation-delay:0.12s">
+</a><a class="pcard" href="../../../p/34e8feeb-06e6-4a34-9432-159d6cfe1bf3" style="animation-delay:0.21s">
   <div class="byline"><span class="avatar" style="background:#A0C4D8">🫪</span><span class="who">🫪</span></div>
   <div class="p-title">車禍責任</div>
   <div class="p-excerpt">前車： 打右邊方向燈要靠右停，現打現切 後車： 看到時已經來不及煞車 撞上 這樣如果肇事鑒定哪方責任會比較多啊⋯</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/4f696e17-a873-4eb7-9101-c8d1fe90446e" style="animation-delay:0.15s">
+</a><a class="pcard" href="../../../p/4f696e17-a873-4eb7-9101-c8d1fe90446e" style="animation-delay:0.24s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">大</span><span class="who">大人中的小朋友</span></div>
   <div class="p-title">工作</div>
   <div class="p-excerpt">上班覺得有點怠惰每天都是在做一樣的事情 上到後面會提不起興趣只想逃避 該怎麼解決這種怠惰的問題</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/289a2084-75c1-40eb-a1e0-e1cbd6f80b5c" style="animation-delay:0.18s">
+</a><a class="pcard" href="../../../p/289a2084-75c1-40eb-a1e0-e1cbd6f80b5c" style="animation-delay:0.27s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">銓</span><span class="who">銓</span></div>
   <div class="p-title">承攬與雇用</div>
   <div class="p-excerpt">承攬跟僱傭差別到底在哪啊 有什麼不一樣跟要注意的</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/d0732e91-6a01-44e1-984c-f4fcce5e112c" style="animation-delay:0.21s">
+</a><a class="pcard" href="../../../p/d0732e91-6a01-44e1-984c-f4fcce5e112c" style="animation-delay:0.30s">
   <div class="byline"><span class="avatar" style="background:#A8C6A1">O</span><span class="who">O.O</span></div>
   <div class="p-title">證件照規定</div>
   <div class="p-excerpt">拍證件照可不可以化妝？可以化什麼不可以化什麼？</div>
   <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/de62d780-b8c2-4438-9083-1ea2b9c25182" style="animation-delay:0.24s">
+</a><a class="pcard" href="../../../p/de62d780-b8c2-4438-9083-1ea2b9c25182" style="animation-delay:0.33s">
   <div class="byline"><span class="avatar" style="background:#F2D9A0">p</span><span class="who">princess</span></div>
   <div class="p-title">農曆七月拜土地公</div>
   <div class="p-excerpt">農曆七月的初二十六可以拜土地公嗎？天黑了也可以嗎？</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/31c888ac-a7ed-4ae7-9d15-ca0f6a1138f2" style="animation-delay:0.27s">
+</a><a class="pcard" href="../../../p/31c888ac-a7ed-4ae7-9d15-ca0f6a1138f2" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">@</span><span class="who">@@</span></div>
   <div class="p-title">為什麼大家都不下班</div>
   <div class="p-excerpt">當初選擇這個工作是因為大部分的同事都做超過5年以上，穩定性很高 結果實際入職才發現大家都有一個壞習慣 不喜歡準時下班⋯⋯ 表定6點下班，他們都會拖到至少7點過後才會想下班 雖然我早上都會遲到10分鐘左右，下班時間也會自動延後10分鐘 但是還是算整個辦公室第一個下班的人⋯ 雖然主管沒有特別說什麼，但總…</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/de98101c-a22d-41ad-9cd8-72c2c6c3beba" style="animation-delay:0.30s">
+</a><a class="pcard" href="../../../p/de98101c-a22d-41ad-9cd8-72c2c6c3beba" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#C8B8D8">呱</span><span class="who">呱呱</span></div>
   <div class="p-title">去桃園玩兩天！</div>
   <div class="p-excerpt">想請問大家都怎麼整理行李， 每次都看別人都小小一包，我的都擠滿了🥹 大概玩個兩天🥹</div>
   <div class="p-meta">1 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/0347c62f-8107-48dd-9e2c-cf41263f87b8" style="animation-delay:0.33s">
+</a><a class="pcard" href="../../../p/0347c62f-8107-48dd-9e2c-cf41263f87b8" style="animation-delay:0.36s">
   <div class="byline"><span class="avatar" style="background:#F2B5A0">貓</span><span class="who">貓貓</span></div>
   <div class="p-title">想請問已出社會一段時間的高級大人們（關於孝親費）</div>
   <div class="p-excerpt">已知年代不同，薪水雖然有日漸增長，而物價也隨之增加 大部分的大人們會給家裡孝親費嗎？ 或者有被主動要求給孝親費嗎？ 想知道實際各方的想法看法！</div>
@@ -1062,21 +1027,6 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="byline"><span class="avatar" style="background:#C8B8D8">蛋</span><span class="who">蛋蛋黑</span></div>
   <div class="p-title">要升高中自己去別的地方上學 打工怎麼找😭</div>
   <div class="p-excerpt">怎麼找 在哪裡找 直接去店家問嗎🥹</div>
-  <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/c5dd6822-75a0-436a-8ece-6461a5f82423" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#B8D0A0">延</span><span class="who">延畢中的半個大人</span></div>
-  <div class="p-title">找自己「想做」的事</div>
-  <div class="p-excerpt">想問各位大人 畢業後到底該做什麼 本人目前延畢一個禮拜上兩天課 找了份打工先慢慢習慣未來會上班的日子 但我感覺還是找不到我自己想做的事</div>
-  <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/d3ee1857-1521-45f9-acf7-ca885c4f1e23" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#A8C6A1">新</span><span class="who">新生社畜兒</span></div>
-  <div class="p-title">行政助理</div>
-  <div class="p-excerpt">認真想詢問當行政助理 38K左右會太少嗎⋯(在自己家鄉的話</div>
-  <div class="p-meta">2 則回答 · 0 讚</div>
-</a><a class="pcard" href="../../../p/58a63492-17aa-476c-9f58-b451b5450953" style="animation-delay:0.36s">
-  <div class="byline"><span class="avatar" style="background:#B8D0A0">下</span><span class="who">下輩子要漂亮也要有錢</span></div>
-  <div class="p-title">怎麼讓MC🩸快點到</div>
-  <div class="p-excerpt">哈嘍各位女性們 我想問有什麼辦法能讓MC快點來 催經的部分 謝謝大家！</div>
   <div class="p-meta">2 則回答 · 0 讚</div>
 </a>
 </div><nav class="collection-pages" aria-label="我要發問頁碼"><a href="/community/questions/">1</a><a href="/community/questions/page/2/">2</a><a href="/community/questions/page/3/">3</a><a href="/community/questions/page/4/">4</a><a href="/community/questions/page/5/">5</a><a href="/community/questions/page/6/">6</a><a href="/community/questions/page/7/">7</a><a href="/community/questions/page/8/">8</a><a href="/community/questions/page/9/">9</a><a href="/community/questions/page/10/">10</a><a href="/community/questions/page/11/">11</a><a href="/community/questions/page/12/">12</a><a href="/community/questions/page/13/">13</a><a href="/community/questions/page/14/">14</a><a href="/community/questions/page/15/">15</a><a href="/community/questions/page/16/">16</a><a href="/community/questions/page/17/">17</a><a href="/community/questions/page/18/">18</a><a href="/community/questions/page/19/">19</a><a href="/community/questions/page/20/">20</a><a href="/community/questions/page/21/" aria-current="page">21</a><a href="/community/questions/page/22/">22</a><a href="/community/questions/page/23/">23</a><a href="/community/questions/page/24/">24</a><a href="/community/questions/page/25/">25</a><a href="/community/questions/page/26/">26</a><a href="/community/questions/page/27/">27</a><a href="/community/questions/page/28/">28</a><a href="/community/questions/page/29/">29</a><a href="/community/questions/page/30/">30</a></nav>

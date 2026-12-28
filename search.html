@@ -37,7 +37,7 @@
         --measure:43.75rem; /* 700px 正文欄 */
         /* 字級級距（2026-08-07 定）。同性質的文字用同一個變數，不要再各頁各寫。
            先前沒有級距、各區塊各自寫死，同樣是「卡片內文」就出現 0.9／0.95／1rem 三種，
-           團購卡片還比島嶼地圖卡片大一整級，並排看比例就跑掉。 */
+           團購卡片會比旁邊的卡片大一整級，並排看比例就跑掉。 */
         --fs-page-title:1.9rem;    /* 各分頁的大標題（h1） */
         --fs-section-label:0.8rem; /* 小節標籤（卡片群上方那種小字標） */
         --fs-block-title:1.2rem;   /* 區塊小標（h2） */
@@ -170,31 +170,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .about h2 { font-size:var(--fs-block-title); margin:2rem 0 0.6rem; padding-left:0.7rem;
             border-left:4px solid var(--cat); line-height:1.5; }
 .about p { margin:0.7rem 0; }
-/* 在地嚴選徵集頁 */
-.picks-flag { display:inline-block; font-size:0.72rem; font-weight:800; color:#fff;
-              background:var(--sub); padding:0.22rem 0.7rem; border-radius:99px; margin-bottom:0.6rem; }
-.pick-form { margin-top:1.6rem; display:flex; flex-direction:column; gap:1rem;
-             background:#fff; border-radius:16px; padding:1.4rem 1.3rem;
-             box-shadow:0 1px 3px rgba(69,63,58,0.05); }
-.pick-form label { display:flex; flex-direction:column; gap:0.35rem;
-                   font-size:0.9rem; font-weight:700; color:var(--ink); }
-.pick-form .req { color:var(--cat); }
-.pick-form input, .pick-form select, .pick-form textarea {
-  font:inherit; font-size:1rem; font-weight:400; color:var(--ink);
-  border:1px solid var(--line); border-radius:10px; padding:0.65rem 0.8rem;
-  background:var(--paper); width:100%; }
-.pick-form textarea { resize:vertical; line-height:1.6; }
-.pick-form input:focus, .pick-form select:focus, .pick-form textarea:focus {
-  outline:none; border-color:var(--cat); }
-.pick-form .btn { display:inline-block; background:var(--orange); color:#fff; font-weight:700;
-  font-size:0.98rem; padding:0.7rem 1.4rem; border-radius:99px; border:none; cursor:pointer;
-  align-self:flex-start; }
-.pick-form .btn:hover { opacity:0.92; }
-.pick-note { font-size:var(--fs-note); color:var(--sub); font-weight:400; line-height:1.6; margin:0; }
-.pick-ok { margin-top:1.6rem; background:var(--cat-bg); border-radius:16px; padding:1.6rem 1.4rem;
-           text-align:center; }
-.pick-ok strong { display:block; font-size:1.15rem; color:var(--cat); margin-bottom:0.4rem; }
-.pick-ok p { font-size:var(--fs-card-body); color:var(--ink); line-height:1.7; margin:0; }
 /* index */
 .home-hero { padding:2.6rem 0 0.6rem; }
 .home-hero h1 { font-size:var(--fs-page-title); line-height:1.4; }
@@ -239,23 +214,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .cat-card.featured.promo-featured .cover { aspect-ratio:1200/630; }
 .home-sec { font-size:var(--fs-section-label); font-weight:700; letter-spacing:0.06em; color:var(--sub);
             margin:2.2rem 0 0.2rem; }
-/* 首頁島嶼地圖介紹區 */
-.isl-sec { margin-top:2.8rem; background:linear-gradient(135deg, var(--cat-bg), var(--paper) 160%);
-           border-radius:18px; padding:1.5rem 1.4rem; }
-.isl-head { display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; }
-.isl-head h2 { font-size:1.35rem; font-weight:800; }
-.isl-flag { font-size:0.7rem; font-weight:800; color:#fff; background:var(--sub);
-            padding:0.18rem 0.6rem; border-radius:99px; }
-.isl-lead { color:var(--ink); margin:0.5rem 0 0; line-height:1.7; }  /* 字級繼承正文，與其他頁的開頭說明一致 */
-.isl-grid { display:grid; grid-template-columns:1fr; gap:0.7rem; margin-top:1.1rem; }
-@media (min-width:640px) { .isl-grid { grid-template-columns:repeat(3, 1fr); } }
-.isl-card { display:block; background:#fff; border-radius:14px; padding:1.05rem 1.1rem; color:var(--ink);
-            box-shadow:0 1px 2px rgba(69,63,58,0.04);
-            transition:transform 0.2s cubic-bezier(.645,.045,.355,1), box-shadow 0.2s cubic-bezier(.645,.045,.355,1); }
-.isl-card:hover { text-decoration:none; transform:translateY(-2px); box-shadow:0 5px 16px rgba(69,63,58,0.07); }
-.isl-card h4 { font-size:var(--fs-card-title); font-weight:800; color:var(--cat); margin-bottom:0.35rem; }
-.isl-card p { font-size:var(--fs-card-body); color:var(--sub); line-height:1.75; margin:0; }
-.isl-more { display:inline-block; margin-top:1.1rem; font-weight:700; color:var(--cat); }
 /* 首頁主要入口 */
 .pillars { display:grid; grid-template-columns:1fr; gap:0.8rem; margin-top:1.6rem; }
 @media (min-width:640px) { .pillars { grid-template-columns:repeat(3, 1fr); } }
@@ -267,8 +225,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .pillar h3 { font-size:1.2rem; font-weight:800; }
 .pl-count { font-size:0.72rem; font-weight:700; color:var(--orange); background:#FBF1E7;
             padding:0.12rem 0.55rem; border-radius:99px; }
-.pl-flag { font-size:0.68rem; font-weight:800; color:#fff; background:var(--sub);
-           padding:0.14rem 0.55rem; border-radius:99px; }
 .pillar p { font-size:0.9rem; color:var(--sub); line-height:1.7; flex:1; margin:0; }
 .pl-go { margin-top:0.85rem; font-weight:700; color:var(--orange); font-size:0.9rem; }
 /* 團購列表：跟首頁分類卡一樣的「電商格狀」排版——圖在上、資訊在下、兩欄起跳 */
@@ -459,17 +415,16 @@ main { padding-bottom:0; }
 footer.site { margin-top:3rem; }
 .article-head h1, .home-hero h1 { font-size:clamp(1.8rem,4vw,2.4rem); line-height:1.35; }
 .cta { background:#fff; border:1px solid var(--line); border-radius:22px; }
-.cta a.btn, .promo-card .btn, .promo-title-row .btn, .pick-form .btn, .feedback-form .btn, .home-search button {
+.cta a.btn, .promo-card .btn, .promo-title-row .btn, .feedback-form .btn, .home-search button {
   display:inline-flex; align-items:center; justify-content:center; min-height:46px; border-radius:12px; font-weight:800;
   background:var(--orange); color:#fff; box-shadow:0 4px 0 rgba(150,60,35,0.16); transition:transform .2s, box-shadow .2s; }
 .cta a.btn:hover, .promo-card .btn:hover, .promo-title-row .btn:hover { transform:translateY(-2px); }
-.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .isl-card, .promo-card, .cat-card,
+.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .promo-card, .cat-card,
 .download-option, .daily-entry { border:1px solid var(--line); box-shadow:none; border-radius:18px;
   transition:transform .25s, border-color .25s, box-shadow .25s; }
 .acard:hover, .rel-card:hover, .daily-item:hover, .search-results a:hover, .src-btn:hover, .pillar:hover, .promo-card:hover,
 .cat-card:hover, .download-option:hover, .daily-entry:hover { border-color:var(--orange); box-shadow:0 12px 28px rgba(120,70,40,0.09); transform:translateY(-3px); }
-.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea,
-.pick-form input, .pick-form select, .pick-form textarea { border-radius:12px; min-height:46px; }
+.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea { border-radius:12px; min-height:46px; }
 .errata, .page-note, .ranking-chart { border-radius:18px; }
 .cat-card.featured { box-shadow:0 3px 16px rgba(201,85,58,0.12); }
 .about ul { margin:0.65rem 0 1rem 1.4rem; }
@@ -796,15 +751,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 }
 .reading.wide .promo-list { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:1.1rem; }
 .reading.wide .promo-card { max-width:none; }
-.reading .isl-grid { gap:0.9rem; }
-@media (min-width:700px) { .reading .isl-grid { grid-template-columns:repeat(3,1fr); } }
-.reading .isl-card { border:1px solid var(--line); border-radius:18px; }
 .head-narrow { max-width:760px; margin:0 auto; }
-.reading .pick-form label { display:block; }
-.reading .pick-form input, .reading .pick-form select, .reading .pick-form textarea { display:block; width:100%; margin-top:0.4rem; }
 .thread-band { background:linear-gradient(180deg,#FFF1E9 0%,var(--paper) 340px); }
 .thread-band .hero-wrap { margin-top:0; padding-top:1.6rem; }
-.reading .pick-form, .reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
+.reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
 .chips.lite a { font-size:0.85rem; padding:0.35rem 0.85rem; }
 .nf-actions { justify-content:flex-start; }
 .read-progress { position:fixed; top:0; left:0; right:0; height:3px; z-index:30; pointer-events:none; }
@@ -858,7 +808,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 <header class="site"><div class="wrap">
   <a class="brand" href="./"><img class="logo-icon" src="assets/app-icon.png" alt="">
     <span class="brand-txt"><span class="logo">初級大人<span>手冊</span></span></span></a>
-  <nav class="site-nav"><a href="features" class="">功能</a><a href="wiki" class="on">百科</a><a href="community/" class="">社群</a><a href="group-buy/" class="">合作</a><a href="picks" class="">島嶼地圖</a><a href="updates" class="">更新日誌</a><a href="feedback" class="">回報／建議</a></nav><a class="nav-cta" href="download">下載 App</a>
+  <nav class="site-nav"><a href="features" class="">功能</a><a href="wiki" class="on">百科</a><a href="community/" class="">社群</a><a href="group-buy/" class="">合作</a><a href="updates" class="">更新日誌</a><a href="feedback" class="">回報／建議</a></nav><a class="nav-cta" href="download">下載 App</a>
 </div></header>
 <main>
 <style>
@@ -961,7 +911,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   .mz-hero img { min-height:0; max-height:150px; }
   .v4-cats { padding:1rem 1rem 1.2rem; }
 }
-</style><section class="pagehead mz-head"><div class="sc-in"><p class="sc-eyebrow">搜尋</p><form class="sc-search s5-form" action="search" method="get" role="search"><input id="q" type="search" name="q" placeholder="試試：押金" aria-label="搜尋全站" autocomplete="off"><button type="submit">搜尋</button></form><div class="v5-hot"><span>常見搜尋</span><a href="search?q=%E6%8A%BC%E9%87%91" data-ga-block="hot_search" data-ga-pos="1">押金</a><a href="search?q=%E5%8A%A0%E7%8F%AD%E8%B2%BB" data-ga-block="hot_search" data-ga-pos="2">加班費</a><a href="search?q=%E7%9C%8B%E5%93%AA%E7%A7%91" data-ga-block="hot_search" data-ga-pos="3">看哪科</a><a href="search?q=%E5%A0%B1%E7%A8%85" data-ga-block="hot_search" data-ga-pos="4">報稅</a><a href="search?q=%E5%81%A5%E4%BF%9D%E5%8D%A1" data-ga-block="hot_search" data-ga-pos="5">健保卡</a><a href="search?q=%E5%8B%9E%E4%BF%9D" data-ga-block="hot_search" data-ga-pos="6_plus">勞保</a><a href="search?q=%E4%BF%A1%E7%94%A8%E5%8D%A1" data-ga-block="hot_search" data-ga-pos="6_plus">信用卡</a><a href="search?q=%E7%89%B9%E4%BC%91" data-ga-block="hot_search" data-ga-pos="6_plus">特休</a><a href="search?q=%E7%A7%9F%E5%B1%8B" data-ga-block="hot_search" data-ga-pos="6_plus">租屋</a><a href="search?q=%E9%98%B2%E8%A9%90%E9%A8%99" data-ga-block="hot_search" data-ga-pos="6_plus">防詐騙</a></div></div></section><div class="sc-in"><div id="results" aria-live="polite"></div></div><script>window.AG_SEARCH_DATA = {"version": 3, "rules": {"length_unit": "unicode_code_point", "normalize": {"steps": ["nfkc", "lowercase", "variants"], "variants": [["臺", "台"], ["税", "稅"], ["身份證", "身分證"], ["霉", "黴"], ["汙", "污"], ["裏", "裡"]]}, "separators": [" ", "\t", "\n", "\r", "　", ",", "，", "。", "．", ".", "、", "？", "?", "！", "!", "：", ":", "；", ";", "／", "/", "\\", "|", "(", ")", "（", "）", "「", "」", "『", "』", "【", "】", "[", "]", "-", "－", "–", "—", "~", "～", "#", "＃", "\"", "'", "“", "”", "‘", "’", "…", "⋯", "·", "・"], "fillers": ["請問", "是不是", "要不要", "有沒有", "怎麼辦", "怎麼樣", "怎麼", "如何", "什麼", "為什麼", "可以", "應該", "嗎", "呢", "吧", "的", "了", "要", "該"], "filler_min_part_length": 4, "slice_min_length": 3, "slice_size": 2, "atomic_run_chars": "abcdefghijklmnopqrstuvwxyz0123456789", "atomic_run_min_length": 2, "stop_grams": ["可以", "什麼", "怎麼", "要繳", "我要", "有沒", "沒有", "一下", "這個", "那個", "的話", "時候", "需要", "想要", "到底", "為什", "是不", "可不", "能不", "如何", "哪裡", "哪些", "怎樣", "該怎", "麼辦", "出社", "社會", "第一", "一次", "大人", "知道", "了解", "想問", "請問", "有關", "關於", "方面", "之類", "等等", "還有", "以及", "或是", "一些", "這些", "那些", "東西", "處理", "注意", "事項", "不能", "能放", "幹嘛", "要幹", "繳什", "麼稅"], "synonym_groups": [["蒜", "蒜頭", "大蒜"], ["蔥", "青蔥"], ["薑", "生薑", "嫩薑", "老薑"], ["爸", "爸爸", "父親"], ["媽", "媽媽", "母親"], ["爸媽", "父母", "雙親"], ["看醫生", "看診", "就醫", "掛號"], ["健保", "健康保險", "全民健保"], ["勞保", "勞工保險"], ["勞退", "退休金", "退休"], ["所得稅", "綜所稅", "報稅"], ["地震", "地震包"], ["颱風", "颱風假", "強風豪雨"], ["租屋", "租房", "房客"], ["房東", "包租公", "包租婆"], ["車禍", "交通事故", "撞車", "擦撞"], ["搬家", "搬遷"], ["健檢", "健康檢查", "體檢"], ["洗牙", "牙結石", "牙齒清潔"], ["諮商", "心理諮商", "心輔"], ["免費", "0 元", "零元", "不用錢"], ["補助", "津貼", "獎勵金"], ["購屋", "買房", "首購"], ["創業", "開公司", "開店"], ["生育", "生小孩", "生子", "生產"], ["投保", "保險"], ["薪水", "月薪", "工資", "薪資"], ["離職", "辭職"], ["失業", "失業給付"], ["疫苗", "打針", "接種"], ["寵物", "貓", "狗", "毛小孩"], ["停電", "斷電"], ["天然氣", "瓦斯"], ["電子書", "圖書館", "借書"], ["wifi", "上網", "無線網路"], ["youbike", "ubike", "公共自行車"], ["tpass", "月票", "通勤票"], ["報稅", "所得稅", "綜所稅", "繳稅", "要繳什麼稅", "繳什麼稅", "報稅期限", "繳稅期限"], ["買股票", "股票怎麼買", "股票要繳什麼稅", "證交稅", "證券交易稅", "開戶", "券商", "證券戶"], ["紅包", "紅包包多少", "包多少", "紅包行情"], ["拜拜", "拜拜順序", "拜拜時間", "拜地基主", "地基主", "祭祖", "供品", "燒金紙"], ["垃圾", "垃圾車", "垃圾分類", "回收", "大型家具回收", "資源回收"], ["食物保存", "食材保存", "保鮮", "放多久", "會壞"], ["挑菜", "挑蔬菜", "選菜", "水果怎麼挑", "水果怎麼看新鮮", "挑水果"], ["失業", "失業給付", "失業補助", "領嘸錢", "非自願離職"], ["身分證掉了", "身分證遺失", "證件遺失", "補發"], ["遷戶籍", "遷入", "遷徙", "戶口"], ["冷氣漏水", "冷氣不冷", "冷氣濾網", "洗冷氣"], ["水管", "水龍頭", "止洩帶", "通馬桶", "馬桶堵住"], ["肩頸痛", "腰痠", "腰痠背痛", "久坐"], ["叫救護車", "救護車", "119", "打119"], ["網購退貨", "退貨", "七天鑑賞", "鑑賞期", "退款"], ["敘薪", "薪資", "薪水", "月薪", "薪水單", "敘薪單"], ["房貸", "房屋貸款", "頭期款", "頭期"], ["空污", "排氣定檢", "驗車", "定檢"], ["緊急預備金", "存錢", "緊急備用金"], ["信用分數", "信用卡", "聯徵", "信用"], ["換錢", "換匯", "換外幣"], ["雙倍薪", "加倍", "國定假日", "加倍發給"], ["果蠅", "蚊蟲", "小黑蚊"], ["承攬", "接案", "外包"], ["機票", "搭飛機", "登機"], ["入戶籍", "戶籍", "遷入"], ["發票", "電子發票", "載具"], ["欠費", "沒繳", "欠繳", "補繳"], ["押金", "保證金"], ["高鐵", "台鐵", "火車"], ["補貼", "補助", "津貼"], ["電燈", "燈泡", "燈管"], ["婚宴", "婚禮", "喜宴"], ["污點", "污漬", "髒污"], ["發黴", "黴", "除黴"], ["機車", "摩托車", "強制險"]], "synonym_weight": 0.5, "field_weights": {"title": 10, "tags": 6, "summary": 4, "category": 3, "daily_title": 4, "content": 1}, "strong_fields": ["title", "tags", "summary", "category", "daily_title"], "content_fields": ["content", "eligibility", "how_to", "application_window"], "category_title_separators": ["與", "、"], "all_tokens_bonus": 20, "fallback_min_ratio": 0.5, "fallback_to_single_token": true, "tie_break": ["score_desc", "category_order", "article_order"], "hot_searches": ["押金", "加班費", "看哪科", "報稅", "健保卡", "勞保", "信用卡", "特休", "租屋", "防詐騙"], "placeholder_examples": ["押金", "看哪科", "勞保", "報稅", "加班費"], "miss_log": {"max_length": 30, "drop_if_digit_run_at_least": 3, "drop_if_contains": ["@"], "scopes": ["encyclopedia", "all"]}, "community": {"fields": ["title", "tags", "author_name", "content"], "field_weights": {"title": 8, "tags": 1, "author_name": 1, "content": 1}, "answer_bonus_max": 5, "max_query_code_points": 100, "fallback_to_single_token": false, "fallback_min_tokens": 3, "vocab_sources": ["synonyms", "hot_searches"], "app_list_order": "selected_sort", "ranked_order": ["score_desc", "newest_first"], "mixed_page_strict_when_wiki_full_match": true}, "web_promo": {"fields": ["title", "body"], "index_fields": {"title": "t", "body": "d"}, "field_weights": {"title": 8, "body": 1}, "tokens_from": "wiki_search", "fallback_to_single_token": true, "strict_when_wiki_full_match": true}}, "popular": [{"u": "/a/money-7", "t": "日常省錢眉角"}, {"u": "/a/med-6", "t": "身體小毛病自救"}, {"u": "/a/invest-1", "t": "投資入門：開戶、ETF、定期定額"}, {"u": "/a/tax-1", "t": "第一次報稅完整教學（手機版）"}, {"u": "/a/tax-2", "t": "免稅額、扣除額怎麼算（115 年度）"}], "copy": {"zeroTitle": "找不到「{query}」", "zeroTip": "試試拆短一點、換個說法，例如「押金」比「房東不還押金怎麼辦」好找。", "popularTitle": "大家都在看", "wishTitle": "沒找到？許願這題", "wishBody": "告訴我們你想知道什麼，我們會優先補上。", "wishButton": "我要許願", "strong": ["符合", "{count} 篇"], "weak": ["內文有提到", "{count} 篇"], "community": ["社群", "{count} 則"], "promo": ["合作", "{count} 則"], "postMore": "只列前 {count} 則"}, "postLimit": 20, "missLog": null};</script><script type="module" src="/search-page.js"></script>
+</style><section class="pagehead mz-head"><div class="sc-in"><p class="sc-eyebrow">搜尋</p><form class="sc-search s5-form" action="search" method="get" role="search"><input id="q" type="search" name="q" placeholder="試試：押金" aria-label="搜尋全站" autocomplete="off"><button type="submit">搜尋</button></form><div class="v5-hot"><span>常見搜尋</span><a href="search?q=%E6%8A%BC%E9%87%91" data-ga-block="hot_search" data-ga-pos="1">押金</a><a href="search?q=%E5%8A%A0%E7%8F%AD%E8%B2%BB" data-ga-block="hot_search" data-ga-pos="2">加班費</a><a href="search?q=%E7%9C%8B%E5%93%AA%E7%A7%91" data-ga-block="hot_search" data-ga-pos="3">看哪科</a><a href="search?q=%E5%A0%B1%E7%A8%85" data-ga-block="hot_search" data-ga-pos="4">報稅</a><a href="search?q=%E5%81%A5%E4%BF%9D%E5%8D%A1" data-ga-block="hot_search" data-ga-pos="5">健保卡</a><a href="search?q=%E5%8B%9E%E4%BF%9D" data-ga-block="hot_search" data-ga-pos="6_plus">勞保</a><a href="search?q=%E4%BF%A1%E7%94%A8%E5%8D%A1" data-ga-block="hot_search" data-ga-pos="6_plus">信用卡</a><a href="search?q=%E7%89%B9%E4%BC%91" data-ga-block="hot_search" data-ga-pos="6_plus">特休</a><a href="search?q=%E7%A7%9F%E5%B1%8B" data-ga-block="hot_search" data-ga-pos="6_plus">租屋</a><a href="search?q=%E9%98%B2%E8%A9%90%E9%A8%99" data-ga-block="hot_search" data-ga-pos="6_plus">防詐騙</a></div></div></section><div class="sc-in"><div id="results" aria-live="polite"></div></div><script>window.AG_SEARCH_DATA = {"version": 3, "rules": {"length_unit": "unicode_code_point", "normalize": {"steps": ["nfkc", "lowercase", "variants"], "variants": [["臺", "台"], ["税", "稅"], ["身份證", "身分證"], ["霉", "黴"], ["汙", "污"], ["裏", "裡"]]}, "separators": [" ", "\t", "\n", "\r", "　", ",", "，", "。", "．", ".", "、", "？", "?", "！", "!", "：", ":", "；", ";", "／", "/", "\\", "|", "(", ")", "（", "）", "「", "」", "『", "』", "【", "】", "[", "]", "-", "－", "–", "—", "~", "～", "#", "＃", "\"", "'", "“", "”", "‘", "’", "…", "⋯", "·", "・"], "fillers": ["請問", "是不是", "要不要", "有沒有", "怎麼辦", "怎麼樣", "怎麼", "如何", "什麼", "為什麼", "可以", "應該", "嗎", "呢", "吧", "的", "了", "要", "該"], "filler_min_part_length": 4, "slice_min_length": 3, "slice_size": 2, "atomic_run_chars": "abcdefghijklmnopqrstuvwxyz0123456789", "atomic_run_min_length": 2, "stop_grams": ["可以", "什麼", "怎麼", "要繳", "我要", "有沒", "沒有", "一下", "這個", "那個", "的話", "時候", "需要", "想要", "到底", "為什", "是不", "可不", "能不", "如何", "哪裡", "哪些", "怎樣", "該怎", "麼辦", "出社", "社會", "第一", "一次", "大人", "知道", "了解", "想問", "請問", "有關", "關於", "方面", "之類", "等等", "還有", "以及", "或是", "一些", "這些", "那些", "東西", "處理", "注意", "事項", "不能", "能放", "幹嘛", "要幹", "繳什", "麼稅"], "synonym_groups": [["蒜", "蒜頭", "大蒜"], ["蔥", "青蔥"], ["薑", "生薑", "嫩薑", "老薑"], ["爸", "爸爸", "父親"], ["媽", "媽媽", "母親"], ["爸媽", "父母", "雙親"], ["看醫生", "看診", "就醫", "掛號"], ["健保", "健康保險", "全民健保"], ["勞保", "勞工保險"], ["勞退", "退休金", "退休"], ["所得稅", "綜所稅", "報稅"], ["地震", "地震包"], ["颱風", "颱風假", "強風豪雨"], ["租屋", "租房", "房客"], ["房東", "包租公", "包租婆"], ["車禍", "交通事故", "撞車", "擦撞"], ["搬家", "搬遷"], ["健檢", "健康檢查", "體檢"], ["洗牙", "牙結石", "牙齒清潔"], ["諮商", "心理諮商", "心輔"], ["免費", "0 元", "零元", "不用錢"], ["補助", "津貼", "獎勵金"], ["購屋", "買房", "首購"], ["創業", "開公司", "開店"], ["生育", "生小孩", "生子", "生產"], ["投保", "保險"], ["薪水", "月薪", "工資", "薪資"], ["離職", "辭職"], ["失業", "失業給付"], ["疫苗", "打針", "接種"], ["寵物", "貓", "狗", "毛小孩"], ["停電", "斷電"], ["天然氣", "瓦斯"], ["電子書", "圖書館", "借書"], ["wifi", "上網", "無線網路"], ["youbike", "ubike", "公共自行車"], ["tpass", "月票", "通勤票"], ["報稅", "所得稅", "綜所稅", "繳稅", "要繳什麼稅", "繳什麼稅", "報稅期限", "繳稅期限"], ["買股票", "股票怎麼買", "股票要繳什麼稅", "證交稅", "證券交易稅", "開戶", "券商", "證券戶"], ["紅包", "紅包包多少", "包多少", "紅包行情"], ["拜拜", "拜拜順序", "拜拜時間", "拜地基主", "地基主", "祭祖", "供品", "燒金紙"], ["垃圾", "垃圾車", "垃圾分類", "回收", "大型家具回收", "資源回收"], ["食物保存", "食材保存", "保鮮", "放多久", "會壞"], ["挑菜", "挑蔬菜", "選菜", "水果怎麼挑", "水果怎麼看新鮮", "挑水果"], ["失業", "失業給付", "失業補助", "領嘸錢", "非自願離職"], ["身分證掉了", "身分證遺失", "證件遺失", "補發"], ["遷戶籍", "遷入", "遷徙", "戶口"], ["冷氣漏水", "冷氣不冷", "冷氣濾網", "洗冷氣"], ["水管", "水龍頭", "止洩帶", "通馬桶", "馬桶堵住"], ["肩頸痛", "腰痠", "腰痠背痛", "久坐"], ["叫救護車", "救護車", "119", "打119"], ["網購退貨", "退貨", "七天鑑賞", "鑑賞期", "退款"], ["敘薪", "薪資", "薪水", "月薪", "薪水單", "敘薪單"], ["房貸", "房屋貸款", "頭期款", "頭期"], ["空污", "排氣定檢", "驗車", "定檢"], ["緊急預備金", "存錢", "緊急備用金"], ["信用分數", "信用卡", "聯徵", "信用"], ["換錢", "換匯", "換外幣"], ["雙倍薪", "加倍", "國定假日", "加倍發給"], ["果蠅", "蚊蟲", "小黑蚊"], ["承攬", "接案", "外包"], ["機票", "搭飛機", "登機"], ["入戶籍", "戶籍", "遷入"], ["發票", "電子發票", "載具"], ["欠費", "沒繳", "欠繳", "補繳"], ["押金", "保證金"], ["高鐵", "台鐵", "火車"], ["補貼", "補助", "津貼"], ["電燈", "燈泡", "燈管"], ["婚宴", "婚禮", "喜宴"], ["污點", "污漬", "髒污"], ["發黴", "黴", "除黴"], ["機車", "摩托車", "強制險"]], "synonym_weight": 0.5, "field_weights": {"title": 10, "tags": 6, "summary": 4, "category": 3, "daily_title": 4, "content": 1}, "strong_fields": ["title", "tags", "summary", "category", "daily_title"], "content_fields": ["content", "eligibility", "how_to", "application_window"], "category_title_separators": ["與", "、"], "all_tokens_bonus": 20, "fallback_min_ratio": 0.5, "fallback_to_single_token": true, "tie_break": ["score_desc", "category_order", "article_order"], "hot_searches": ["押金", "加班費", "看哪科", "報稅", "健保卡", "勞保", "信用卡", "特休", "租屋", "防詐騙"], "placeholder_examples": ["押金", "看哪科", "勞保", "報稅", "加班費"], "miss_log": {"max_length": 30, "drop_if_digit_run_at_least": 3, "drop_if_contains": ["@"], "scopes": ["encyclopedia", "all"]}, "community": {"fields": ["title", "tags", "author_name", "content"], "field_weights": {"title": 8, "tags": 1, "author_name": 1, "content": 1}, "answer_bonus_max": 5, "max_query_code_points": 100, "fallback_to_single_token": false, "fallback_min_tokens": 3, "vocab_sources": ["synonyms", "hot_searches"], "app_list_order": "selected_sort", "ranked_order": ["score_desc", "newest_first"], "mixed_page_strict_when_wiki_full_match": true}, "web_promo": {"fields": ["title", "body"], "index_fields": {"title": "t", "body": "d"}, "field_weights": {"title": 8, "body": 1}, "tokens_from": "wiki_search", "fallback_to_single_token": true, "strict_when_wiki_full_match": true}}, "popular": [{"u": "/a/money-7", "t": "日常省錢眉角"}, {"u": "/a/invest-1", "t": "投資入門：開戶、ETF、定期定額"}, {"u": "/a/med-6", "t": "身體小毛病自救"}, {"u": "/a/traffic-2", "t": "車禍 SOP：黃金 10 分鐘做哪 5 件事"}, {"u": "/a/tax-2", "t": "免稅額、扣除額怎麼算（115 年度）"}], "copy": {"zeroTitle": "找不到「{query}」", "zeroTip": "試試拆短一點、換個說法，例如「押金」比「房東不還押金怎麼辦」好找。", "popularTitle": "大家都在看", "wishTitle": "沒找到？許願這題", "wishBody": "告訴我們你想知道什麼，我們會優先補上。", "wishButton": "我要許願", "strong": ["符合", "{count} 篇"], "weak": ["內文有提到", "{count} 篇"], "community": ["社群", "{count} 則"], "promo": ["合作", "{count} 則"], "postMore": "只列前 {count} 則"}, "postLimit": 20, "missLog": null};</script><script type="module" src="/search-page.js"></script>
 </main>
 <footer class="site"><div class="wrap">
   <nav class="foot-nav">

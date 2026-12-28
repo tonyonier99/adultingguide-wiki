@@ -24,7 +24,7 @@
         --measure:43.75rem; /* 700px 正文欄 */
         /* 字級級距（2026-08-07 定）。同性質的文字用同一個變數，不要再各頁各寫。
            先前沒有級距、各區塊各自寫死，同樣是「卡片內文」就出現 0.9／0.95／1rem 三種，
-           團購卡片還比島嶼地圖卡片大一整級，並排看比例就跑掉。 */
+           團購卡片會比旁邊的卡片大一整級，並排看比例就跑掉。 */
         --fs-page-title:1.9rem;    /* 各分頁的大標題（h1） */
         --fs-section-label:0.8rem; /* 小節標籤（卡片群上方那種小字標） */
         --fs-block-title:1.2rem;   /* 區塊小標（h2） */
@@ -157,31 +157,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .about h2 { font-size:var(--fs-block-title); margin:2rem 0 0.6rem; padding-left:0.7rem;
             border-left:4px solid var(--cat); line-height:1.5; }
 .about p { margin:0.7rem 0; }
-/* 在地嚴選徵集頁 */
-.picks-flag { display:inline-block; font-size:0.72rem; font-weight:800; color:#fff;
-              background:var(--sub); padding:0.22rem 0.7rem; border-radius:99px; margin-bottom:0.6rem; }
-.pick-form { margin-top:1.6rem; display:flex; flex-direction:column; gap:1rem;
-             background:#fff; border-radius:16px; padding:1.4rem 1.3rem;
-             box-shadow:0 1px 3px rgba(69,63,58,0.05); }
-.pick-form label { display:flex; flex-direction:column; gap:0.35rem;
-                   font-size:0.9rem; font-weight:700; color:var(--ink); }
-.pick-form .req { color:var(--cat); }
-.pick-form input, .pick-form select, .pick-form textarea {
-  font:inherit; font-size:1rem; font-weight:400; color:var(--ink);
-  border:1px solid var(--line); border-radius:10px; padding:0.65rem 0.8rem;
-  background:var(--paper); width:100%; }
-.pick-form textarea { resize:vertical; line-height:1.6; }
-.pick-form input:focus, .pick-form select:focus, .pick-form textarea:focus {
-  outline:none; border-color:var(--cat); }
-.pick-form .btn { display:inline-block; background:var(--orange); color:#fff; font-weight:700;
-  font-size:0.98rem; padding:0.7rem 1.4rem; border-radius:99px; border:none; cursor:pointer;
-  align-self:flex-start; }
-.pick-form .btn:hover { opacity:0.92; }
-.pick-note { font-size:var(--fs-note); color:var(--sub); font-weight:400; line-height:1.6; margin:0; }
-.pick-ok { margin-top:1.6rem; background:var(--cat-bg); border-radius:16px; padding:1.6rem 1.4rem;
-           text-align:center; }
-.pick-ok strong { display:block; font-size:1.15rem; color:var(--cat); margin-bottom:0.4rem; }
-.pick-ok p { font-size:var(--fs-card-body); color:var(--ink); line-height:1.7; margin:0; }
 /* index */
 .home-hero { padding:2.6rem 0 0.6rem; }
 .home-hero h1 { font-size:var(--fs-page-title); line-height:1.4; }
@@ -226,23 +201,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .cat-card.featured.promo-featured .cover { aspect-ratio:1200/630; }
 .home-sec { font-size:var(--fs-section-label); font-weight:700; letter-spacing:0.06em; color:var(--sub);
             margin:2.2rem 0 0.2rem; }
-/* 首頁島嶼地圖介紹區 */
-.isl-sec { margin-top:2.8rem; background:linear-gradient(135deg, var(--cat-bg), var(--paper) 160%);
-           border-radius:18px; padding:1.5rem 1.4rem; }
-.isl-head { display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap; }
-.isl-head h2 { font-size:1.35rem; font-weight:800; }
-.isl-flag { font-size:0.7rem; font-weight:800; color:#fff; background:var(--sub);
-            padding:0.18rem 0.6rem; border-radius:99px; }
-.isl-lead { color:var(--ink); margin:0.5rem 0 0; line-height:1.7; }  /* 字級繼承正文，與其他頁的開頭說明一致 */
-.isl-grid { display:grid; grid-template-columns:1fr; gap:0.7rem; margin-top:1.1rem; }
-@media (min-width:640px) { .isl-grid { grid-template-columns:repeat(3, 1fr); } }
-.isl-card { display:block; background:#fff; border-radius:14px; padding:1.05rem 1.1rem; color:var(--ink);
-            box-shadow:0 1px 2px rgba(69,63,58,0.04);
-            transition:transform 0.2s cubic-bezier(.645,.045,.355,1), box-shadow 0.2s cubic-bezier(.645,.045,.355,1); }
-.isl-card:hover { text-decoration:none; transform:translateY(-2px); box-shadow:0 5px 16px rgba(69,63,58,0.07); }
-.isl-card h4 { font-size:var(--fs-card-title); font-weight:800; color:var(--cat); margin-bottom:0.35rem; }
-.isl-card p { font-size:var(--fs-card-body); color:var(--sub); line-height:1.75; margin:0; }
-.isl-more { display:inline-block; margin-top:1.1rem; font-weight:700; color:var(--cat); }
 /* 首頁主要入口 */
 .pillars { display:grid; grid-template-columns:1fr; gap:0.8rem; margin-top:1.6rem; }
 @media (min-width:640px) { .pillars { grid-template-columns:repeat(3, 1fr); } }
@@ -254,8 +212,6 @@ footer.site { border-top:1px solid var(--line); padding:1.6rem 0 2.8rem;
 .pillar h3 { font-size:1.2rem; font-weight:800; }
 .pl-count { font-size:0.72rem; font-weight:700; color:var(--orange); background:#FBF1E7;
             padding:0.12rem 0.55rem; border-radius:99px; }
-.pl-flag { font-size:0.68rem; font-weight:800; color:#fff; background:var(--sub);
-           padding:0.14rem 0.55rem; border-radius:99px; }
 .pillar p { font-size:0.9rem; color:var(--sub); line-height:1.7; flex:1; margin:0; }
 .pl-go { margin-top:0.85rem; font-weight:700; color:var(--orange); font-size:0.9rem; }
 /* 團購列表：跟首頁分類卡一樣的「電商格狀」排版——圖在上、資訊在下、兩欄起跳 */
@@ -446,17 +402,16 @@ main { padding-bottom:0; }
 footer.site { margin-top:3rem; }
 .article-head h1, .home-hero h1 { font-size:clamp(1.8rem,4vw,2.4rem); line-height:1.35; }
 .cta { background:#fff; border:1px solid var(--line); border-radius:22px; }
-.cta a.btn, .promo-card .btn, .promo-title-row .btn, .pick-form .btn, .feedback-form .btn, .home-search button {
+.cta a.btn, .promo-card .btn, .promo-title-row .btn, .feedback-form .btn, .home-search button {
   display:inline-flex; align-items:center; justify-content:center; min-height:46px; border-radius:12px; font-weight:800;
   background:var(--orange); color:#fff; box-shadow:0 4px 0 rgba(150,60,35,0.16); transition:transform .2s, box-shadow .2s; }
 .cta a.btn:hover, .promo-card .btn:hover, .promo-title-row .btn:hover { transform:translateY(-2px); }
-.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .isl-card, .promo-card, .cat-card,
+.acard, .rel-card, .daily-item, .update-item, .wish-group, .search-results a, .src-btn, .pillar, .promo-card, .cat-card,
 .download-option, .daily-entry { border:1px solid var(--line); box-shadow:none; border-radius:18px;
   transition:transform .25s, border-color .25s, box-shadow .25s; }
 .acard:hover, .rel-card:hover, .daily-item:hover, .search-results a:hover, .src-btn:hover, .pillar:hover, .promo-card:hover,
 .cat-card:hover, .download-option:hover, .daily-entry:hover { border-color:var(--orange); box-shadow:0 12px 28px rgba(120,70,40,0.09); transform:translateY(-3px); }
-.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea,
-.pick-form input, .pick-form select, .pick-form textarea { border-radius:12px; min-height:46px; }
+.home-search input, .search-box, .feedback-form input, .feedback-form select, .feedback-form textarea { border-radius:12px; min-height:46px; }
 .errata, .page-note, .ranking-chart { border-radius:18px; }
 .cat-card.featured { box-shadow:0 3px 16px rgba(201,85,58,0.12); }
 .about ul { margin:0.65rem 0 1rem 1.4rem; }
@@ -783,15 +738,10 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 }
 .reading.wide .promo-list { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:1.1rem; }
 .reading.wide .promo-card { max-width:none; }
-.reading .isl-grid { gap:0.9rem; }
-@media (min-width:700px) { .reading .isl-grid { grid-template-columns:repeat(3,1fr); } }
-.reading .isl-card { border:1px solid var(--line); border-radius:18px; }
 .head-narrow { max-width:760px; margin:0 auto; }
-.reading .pick-form label { display:block; }
-.reading .pick-form input, .reading .pick-form select, .reading .pick-form textarea { display:block; width:100%; margin-top:0.4rem; }
 .thread-band { background:linear-gradient(180deg,#FFF1E9 0%,var(--paper) 340px); }
 .thread-band .hero-wrap { margin-top:0; padding-top:1.6rem; }
-.reading .pick-form, .reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
+.reading .feedback-form { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.4rem 1.3rem; }
 .chips.lite a { font-size:0.85rem; padding:0.35rem 0.85rem; }
 .nf-actions { justify-content:flex-start; }
 .read-progress { position:fixed; top:0; left:0; right:0; height:3px; z-index:30; pointer-events:none; }
@@ -954,15 +904,15 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 <header class="site"><div class="wrap">
   <a class="brand" href="../../../../"><img class="logo-icon" src="../../../../assets/app-icon.png" alt="">
     <span class="brand-txt"><span class="logo">初級大人<span>手冊</span></span></span></a>
-  <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../picks" class="">島嶼地圖</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
+  <nav class="site-nav"><a href="../../../../features" class="">功能</a><a href="../../../../wiki" class="">百科</a><a href="../../../../community/" class="on">社群</a><a href="../../../../group-buy/" class="">合作</a><a href="../../../../updates" class="">更新日誌</a><a href="../../../../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../../../../download">下載 App</a>
 </div></header>
 <main>
 <section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../../../">社群討論</a> › 大人秘技</nav><p class="sc-eyebrow">社群</p><h1>大人秘技</h1><p class="lead">大家分享的生活撇步與實用經驗。</p><p class="comm-note">這裡是大家的發問與生活經驗；官方規定請以 <a href="../../../../wiki">百科</a> 和主管機關公告為準。</p></div></div></section><div class="sc-in comm-main"><h2 class="sec-label">全部　<span style="color:var(--sub);font-weight:400">202　·　第 8/9 頁</span></h2>
-<div class="pgrid"><a class="pcard" href="../../../p/bb625e37-aab5-4b72-a009-8a9b6fce3529" style="animation-delay:0.00s">
-  <div class="byline"><span class="avatar" style="background:#E8A0A8">小</span><span class="who">小璃</span></div>
-  <div class="p-title">電鍋安全知識</div>
-  <div class="p-excerpt">電鍋剛蒸好，蓋子打開必需朝外（熱氣才不會往臉上飛）接著才能全開</div>
-  <div class="p-meta">0 則補充 · 19 讚</div>
+<div class="pgrid"><a class="pcard" href="../../../p/0d4450be-925f-4c8d-916a-4825cafc4e7b" style="animation-delay:0.00s">
+  <div class="byline"><span class="avatar" style="background:#F2B5A0">登</span><span class="who">登</span></div>
+  <div class="p-title">生熟食砧板怎麼分？為什麼需要兩塊砧板</div>
+  <div class="p-excerpt">處理食材、食物時，食品安全衛生的考量一定要將熟食砧板跟生食砧板分開以免交叉污染造成食物中毒！2026年4月爆發的沙門氏菌食物中毒事件便是交叉污染造成(可能是手部清潔不佳或是未分類砧板造成)，沙門氏菌不耐熱，攝氏60度加熱20分鐘以上即被殺滅。 熟食：不會再經過高溫加熱的食物。如：煎好的菜圃蛋、煮熟的…</div>
+  <div class="p-meta">0 則補充 · 20 讚</div>
 </a><a class="pcard" href="../../../p/ff7aae43-6f7b-43ac-8964-9997d54844db" style="animation-delay:0.03s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">熙</span><span class="who">熙然</span></div>
   <div class="p-title">悠遊卡搭大眾運輸被鎖卡怎麼辦？</div>
@@ -978,30 +928,30 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <div class="p-title">一點點修繕技巧</div>
   <div class="p-excerpt">更換水龍頭起泡器時，如果鉗子轉不開，可以嘗試下列技巧 1.刮除交界處水垢、髒污 2.隔著洗臉巾、抹布再夾 3.往交界處上一點油 螺絲崩牙的時候可以放一節橡皮筋或貼電火布在牙處再轉，如果是電器、3C產品較小螺絲，可以使用橡皮擦屑 組裝櫃子或其他需要槌子但沒有的時候可以用老虎鉗平面處敲擊 使用任何膠帶時…</div>
   <div class="p-meta">0 則補充 · 18 讚</div>
-</a><a class="pcard" href="../../../p/43a26e44-ae23-415e-90d1-c7067be30365" style="animation-delay:0.12s">
+</a><a class="pcard" href="../../../p/9603bbf1-4468-43e4-bbf6-37547c3786ec" style="animation-delay:0.12s">
+  <div class="byline"><span class="avatar" style="background:#B8D0A0">木</span><span class="who">木頭🪵</span></div>
+  <div class="p-title">鋰離子電池起火用水滅</div>
+  <div class="p-excerpt">澆水降溫 等火熄滅後泡水 鋰「離子 」電池澆水泡水 鋰「金屬 」電池鐵桶隔絕</div>
+  <div class="p-meta">0 則補充 · 17 讚</div>
+</a><a class="pcard" href="../../../p/43a26e44-ae23-415e-90d1-c7067be30365" style="animation-delay:0.15s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">小</span><span class="who">小顏</span></div>
   <div class="p-title">注意瓦斯筒期限（每年記得更換）</div>
   <div class="p-excerpt">平時家裡煮飯次數不多， 所以一年以上沒有更換瓦斯筒了， 因為瓦斯過期了，老闆說需要多收取檢驗費用！ 所以提醒大家瓦斯要注意不要超過期限了， 可以先請瓦斯行的人幫你換新的瓦斯桶， 至於沒有用完的瓦斯可以扣錢！！！</div>
   <div class="p-meta">0 則補充 · 17 讚</div>
-</a><a class="pcard" href="../../../p/31cb00a9-89bd-4dc0-8444-5c16052f11d4" style="animation-delay:0.15s">
+</a><a class="pcard" href="../../../p/31cb00a9-89bd-4dc0-8444-5c16052f11d4" style="animation-delay:0.18s">
   <div class="byline"><span class="avatar" style="background:#F2B5A0">瑄</span><span class="who">瑄瑄</span></div>
   <div class="p-title">家中70歲以上長者換照</div>
   <div class="p-excerpt">70-74歲以上換照要做 （1）體格檢查 （2）2小時安全教育課程 換照後有效期限至75歲 75歲以上換照要做 （1）體格檢查 （2）2小時安全教育課程 （3）認知功能測驗 每3年重新換照 安全教育課程需至監理站預約上課 體格檢查可去附近診所或衛生所做詢問 從115年起有2年緩衝期 大家可以帶家中長…</div>
   <div class="p-meta">0 則補充 · 17 讚</div>
-</a><a class="pcard" href="../../../p/e3c8a4dc-fd0b-4a5a-9907-e219268b880c" style="animation-delay:0.18s">
+</a><a class="pcard" href="../../../p/e3c8a4dc-fd0b-4a5a-9907-e219268b880c" style="animation-delay:0.21s">
   <div class="byline"><span class="avatar" style="background:#B8D0A0">C</span><span class="who">Charles</span></div>
   <div class="p-title">急重症動物（Critically ill animals）的臨床症狀</div>
   <div class="p-excerpt">1. 心血管系統（Cardiovascular system）異常： Tachycardia（心搏過速）或 Bradycardia（心搏過緩，貓常見）。 Pale mucous membranes（蒼白黏膜）或 Hyperemic mucous membranes（充血性黏膜）。 Prolonged…</div>
   <div class="p-meta">0 則補充 · 17 讚</div>
-</a><a class="pcard" href="../../../p/69dccd79-dfad-40ef-a8d4-5db0600c53ca" style="animation-delay:0.21s">
+</a><a class="pcard" href="../../../p/69dccd79-dfad-40ef-a8d4-5db0600c53ca" style="animation-delay:0.24s">
   <div class="byline"><span class="avatar" style="background:#A0C4D8">努</span><span class="who">努力成為大人</span></div>
   <div class="p-title">香腸怎麼用？</div>
   <div class="p-excerpt">一開始要用沸騰的水先燙香腸，過一段時間後把香腸夾起來，再拿來煎就完成了！</div>
-  <div class="p-meta">0 則補充 · 16 讚</div>
-</a><a class="pcard" href="../../../p/9603bbf1-4468-43e4-bbf6-37547c3786ec" style="animation-delay:0.24s">
-  <div class="byline"><span class="avatar" style="background:#B8D0A0">木</span><span class="who">木頭🪵</span></div>
-  <div class="p-title">鋰離子電池起火用水滅</div>
-  <div class="p-excerpt">澆水降溫 等火熄滅後泡水 鋰「離子 」電池澆水泡水 鋰「金屬 」電池鐵桶隔絕</div>
   <div class="p-meta">0 則補充 · 16 讚</div>
 </a><a class="pcard" href="../../../p/d7c542d4-1bd3-412f-8f7d-38a35a50ae02" style="animation-delay:0.27s">
   <div class="byline"><span class="avatar" style="background:#E8A0A8">第</span><span class="who">第一次當母親</span></div>
