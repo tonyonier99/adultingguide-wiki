@@ -428,14 +428,6 @@ footer.site { margin-top:3rem; }
 .js [data-stagger].in > *:nth-child(4) { transition-delay:.18s; } .js [data-stagger].in > *:nth-child(5) { transition-delay:.24s; }
 .js [data-stagger].in > *:nth-child(6) { transition-delay:.3s; } .js [data-stagger].in > *:nth-child(7) { transition-delay:.36s; }
 .js [data-stagger].in > *:nth-child(8) { transition-delay:.42s; } .js [data-stagger].in > *:nth-child(n+9) { transition-delay:.48s; }
-.marquee { overflow:hidden; padding:1.1rem 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:#fff; }
-.marquee-row { display:flex; gap:0.7rem; width:max-content; animation:marquee 48s linear infinite; }
-.marquee-row.rev { animation-direction:reverse; margin-top:0.7rem; animation-duration:56s; }
-.marquee:hover .marquee-row { animation-play-state:paused; }
-.marquee a { flex:none; padding:0.45rem 1rem; border-radius:999px; background:var(--paper); border:1px solid var(--line); color:var(--ink);
-             font-weight:700; font-size:0.95rem; white-space:nowrap; }
-.marquee a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
-@keyframes marquee { to { transform:translateX(-50%); } }
 .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; }
 @media (min-width:760px) { .stats { grid-template-columns:repeat(4,1fr); } }
 .stat { background:#fff; border:1px solid var(--line); border-radius:20px; padding:1.3rem 1.2rem; }
@@ -491,7 +483,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 @media (min-width:900px) { .pagehead-img { grid-template-columns:1.1fr 0.9fr; } }
 .pagehead-img img { width:100%; border-radius:24px; box-shadow:0 18px 40px rgba(120,70,40,0.12); aspect-ratio:780/320; object-fit:cover; }
 @media (prefers-reduced-motion: reduce) {
-  .marquee-row { animation:none; flex-wrap:wrap; width:auto; } .pagehead::before { animation:none; }
+  .pagehead::before { animation:none; }
   .js [data-reveal], .js [data-stagger] > * { opacity:1; transform:none; transition:none; }
 }
 
@@ -673,7 +665,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .card small { display:flex; justify-content:space-between; align-items:center; margin-top:0.8rem; color:#A39A94; font-size:0.78rem; }
 .card small::after { content:"閱讀 →"; color:var(--orange); font-weight:800; font-size:0.85rem; }
 .card.tool small::after { content:"看功能 →"; }
-.sec-title { display:flex; align-items:baseline; gap:0.6rem; margin-top:2.6rem; }
+.sec-title { display:flex; flex-wrap:wrap; align-items:baseline; gap:0.6rem; margin-top:2.6rem; }
 .sec-title h2 { font-size:1.4rem; font-weight:800; color:var(--ink); }
 .sec-title span { color:var(--sub); font-size:0.95rem; }
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
@@ -773,7 +765,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .toc-mobile { background:#fff; border:1px solid var(--line); border-radius:18px; padding:0.9rem 1.1rem; margin-bottom:1.4rem; }
 .toc-mobile summary { cursor:pointer; font-weight:800; color:var(--ink); }
 @media (min-width:1000px) { .toc-mobile { display:none; } }
-@media (max-width:999px) { .art-aside .toc-card, .art-aside .aside-dl { display:none; } }
+@media (max-width:999px) { .art-aside .toc-card { display:none; } }
 .daily-grid { display:grid; grid-template-columns:1fr; gap:0.85rem; margin-top:1.1rem; }
 @media (min-width:700px) { .daily-grid { grid-template-columns:repeat(2,1fr); } }
 @media (min-width:1000px) { .daily-grid { grid-template-columns:repeat(3,1fr); } }
@@ -852,7 +844,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .q-block .byline { display:flex; align-items:center; gap:0.6rem; margin-bottom:0.8rem; }
 .q-block h1 { font-size:1.4rem; line-height:1.45; margin-bottom:0.6rem; }
 .q-block .body, .answer .body { font-size:1rem; line-height:1.9; }
-.q-block .body p, .answer .body p { margin:0.5rem 0; }
+.q-block .body p, .answer .body p { margin:0.5rem 0; overflow-wrap:anywhere; }
 .ans-label { font-size:0.82rem; font-weight:700; color:var(--sub); letter-spacing:0.05em;
              margin:2rem 0 0; }
 .answer { background:#fff; border-radius:14px; padding:1.1rem 1.2rem; margin-top:0.8rem;
@@ -925,8 +917,8 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 <p>實用的提醒：遇到狀況直接找「觀光警察」，專線1155，中英泰三語24小時服務，比一般警察更熟悉處理觀光客案件；護照、機票影本、住宿地址建議手機存一份+紙本備份；曼谷常見的觀光客詐騙是計程車不跳表、路人搭訕說景點「今天休館」帶你去別家珠寶店，遇到堅持不跳表或臨時改路線的狀況直接下車換一台就好。真的出狀況聯絡不到同事，可打駐泰國代表處緊急電話(+66)81-6664006。</p>
 <p>曼谷觀光機能很成熟，獨自女生行動的旅客也不少，跟一群同事一起去反而更安全，不用因為不好意思就不問——落地後行程、住宿地點這些基本資訊還是跟同事同步一下比較保險。</p>
 <p>查證日 2026-08</p>
-<p>[外交部領事事務局 旅遊警示分級表](<a href="https://www.boca.gov.tw/sp-trwa-content-2936-ae708-1.html" rel="noopener">https://www.boca.gov.tw/sp-trwa-content-2936-ae708-1.html</a>)</p>
-<p>[中華民國駐泰國代表處](<a href="https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&amp;n=5&amp;sms=33&amp;s=186&amp;tabs=08617EE9DB3C61E3" rel="noopener">https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&amp;n=5&amp;sms=33&amp;s=186&amp;tabs=08617EE9DB3C61E3</a>)</p></div>
+<p><a href="https://www.boca.gov.tw/sp-trwa-content-2936-ae708-1.html" rel="noopener">外交部領事事務局 旅遊警示分級表</a></p>
+<p><a href="https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&amp;n=5&amp;sms=33&amp;s=186&amp;tabs=08617EE9DB3C61E3" rel="noopener">中華民國駐泰國代表處</a></p></div>
 </div>
 <div class="join-cta">
   <strong>想回答這一題，或有自己的問題想問？</strong>

@@ -428,14 +428,6 @@ footer.site { margin-top:3rem; }
 .js [data-stagger].in > *:nth-child(4) { transition-delay:.18s; } .js [data-stagger].in > *:nth-child(5) { transition-delay:.24s; }
 .js [data-stagger].in > *:nth-child(6) { transition-delay:.3s; } .js [data-stagger].in > *:nth-child(7) { transition-delay:.36s; }
 .js [data-stagger].in > *:nth-child(8) { transition-delay:.42s; } .js [data-stagger].in > *:nth-child(n+9) { transition-delay:.48s; }
-.marquee { overflow:hidden; padding:1.1rem 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:#fff; }
-.marquee-row { display:flex; gap:0.7rem; width:max-content; animation:marquee 48s linear infinite; }
-.marquee-row.rev { animation-direction:reverse; margin-top:0.7rem; animation-duration:56s; }
-.marquee:hover .marquee-row { animation-play-state:paused; }
-.marquee a { flex:none; padding:0.45rem 1rem; border-radius:999px; background:var(--paper); border:1px solid var(--line); color:var(--ink);
-             font-weight:700; font-size:0.95rem; white-space:nowrap; }
-.marquee a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
-@keyframes marquee { to { transform:translateX(-50%); } }
 .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; }
 @media (min-width:760px) { .stats { grid-template-columns:repeat(4,1fr); } }
 .stat { background:#fff; border:1px solid var(--line); border-radius:20px; padding:1.3rem 1.2rem; }
@@ -491,7 +483,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 @media (min-width:900px) { .pagehead-img { grid-template-columns:1.1fr 0.9fr; } }
 .pagehead-img img { width:100%; border-radius:24px; box-shadow:0 18px 40px rgba(120,70,40,0.12); aspect-ratio:780/320; object-fit:cover; }
 @media (prefers-reduced-motion: reduce) {
-  .marquee-row { animation:none; flex-wrap:wrap; width:auto; } .pagehead::before { animation:none; }
+  .pagehead::before { animation:none; }
   .js [data-reveal], .js [data-stagger] > * { opacity:1; transform:none; transition:none; }
 }
 
@@ -673,7 +665,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .card small { display:flex; justify-content:space-between; align-items:center; margin-top:0.8rem; color:#A39A94; font-size:0.78rem; }
 .card small::after { content:"閱讀 →"; color:var(--orange); font-weight:800; font-size:0.85rem; }
 .card.tool small::after { content:"看功能 →"; }
-.sec-title { display:flex; align-items:baseline; gap:0.6rem; margin-top:2.6rem; }
+.sec-title { display:flex; flex-wrap:wrap; align-items:baseline; gap:0.6rem; margin-top:2.6rem; }
 .sec-title h2 { font-size:1.4rem; font-weight:800; color:var(--ink); }
 .sec-title span { color:var(--sub); font-size:0.95rem; }
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
@@ -773,7 +765,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .toc-mobile { background:#fff; border:1px solid var(--line); border-radius:18px; padding:0.9rem 1.1rem; margin-bottom:1.4rem; }
 .toc-mobile summary { cursor:pointer; font-weight:800; color:var(--ink); }
 @media (min-width:1000px) { .toc-mobile { display:none; } }
-@media (max-width:999px) { .art-aside .toc-card, .art-aside .aside-dl { display:none; } }
+@media (max-width:999px) { .art-aside .toc-card { display:none; } }
 .daily-grid { display:grid; grid-template-columns:1fr; gap:0.85rem; margin-top:1.1rem; }
 @media (min-width:700px) { .daily-grid { grid-template-columns:repeat(2,1fr); } }
 @media (min-width:1000px) { .daily-grid { grid-template-columns:repeat(3,1fr); } }
@@ -798,7 +790,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <nav class="site-nav"><a href="../features" class="">功能</a><a href="../wiki" class="">百科</a><a href="../community/" class="">社群</a><a href="../group-buy/" class="">合作</a><a href="../updates" class="">更新日誌</a><a href="../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../download">下載 App</a>
 </div></header>
 <main>
-<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../">首頁</a> › 遇到這些事的時候</nav><p class="sc-eyebrow">遇到這些事的時候</p><h1>防災急救</h1><p class="lead">颱風、地震、急救、詐騙</p><span class="count-chip">9 篇</span></div></div></section><div class="sc-in"><div class="cards" data-stagger><a class="card" href="../a/money-alert-1"><strong>被通報成警示帳戶怎麼辦</strong><span>帳戶突然不能轉帳、匯進來的錢被退回？可能被列成警示帳戶了。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/emergency-1"><strong>緊急電話、CPR、AED</strong><span>110、119、113、165、1925 各打哪支；CPR 和 AED 基本步驟。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/med-aed-1"><strong>AED 到底在做什麼</strong><span>AED 是把停掉的心臟電回來嗎？它其實是讓亂跳的心臟恢復正常節律。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/med-119-1"><strong>叫 119 之後會發生什麼</strong><span>打 119 會是誰接、誰來、要不要錢？緊急送醫不收費，先知道流程比較不慌。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/life-9"><strong>颱風來之前準備什麼，停電淹水怎麼辦</strong><span>颱風要來了，水和食物備幾天、去哪查停班停課，先看這篇。</span><small>最後查證 2026-12-30</small></a><a class="card" href="../a/gas-1"><strong>瓦斯安全：熱水器裝哪裡、聞到瓦斯味怎麼辦</strong><span>洗澡洗到頭暈，或家裡有瓦斯味，先別開燈，照這幾步做。</span><small>最後查證 2026-12-30</small></a><a class="card" href="../a/traffic-2"><strong>車禍 SOP：黃金 10 分鐘做哪 5 件事</strong><span>車禍當下別慌，10 分鐘做完這 5 件事，理賠和肇責才有保障。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/car-afterwreck-1"><strong>車禍之後：調解、鑑定、提告期限</strong><span>車禍當下處理完了，接下來要調解還是提告？幾個期限千萬別錯過。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/scam-1"><strong>錢匯給詐騙了怎麼辦：先打 165，再去派出所</strong><span>錢剛匯出去才發現被騙？先打 165 攔錢，再帶證件去報案。</span><small>最後查證 2026-12-30</small></a></div><div class="sec-title"><h2>用 App 做這件事</h2><span>在「生活」分頁 → 大人工具箱</span></div><div class="tool-cards" data-stagger><a class="card tool" href="../features#tools"><strong>災害 SOP</strong><span>災害發生怎麼辦</span><small></small></a><a class="card tool" href="../features#tools"><strong>緊急電話</strong><span>報案 / 求助一鍵撥</span><small></small></a></div></div><section class="sc-final" data-reveal><div class="sc-sec-head"><h2>提醒、清單和紀錄，App 裡都能用</h2></div><div class="sc-actions"><a class="sc-btn" data-store="ios" href="https://apps.apple.com/app/apple-store/id6763735472?pt=128418142&ct=Website&mt=8" rel="noopener">iPhone 下載</a><a class="sc-btn outline" data-store="android" href="https://play.google.com/store/apps/details?id=com.paperclip.adultingguide" rel="noopener">Android 下載</a></div></section>
+<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../">首頁</a> › 遇到這些事的時候</nav><p class="sc-eyebrow">遇到這些事的時候</p><h1>防災急救</h1><p class="lead">颱風、地震、急救、詐騙</p><span class="count-chip">9 篇</span></div></div></section><div class="sc-in"><div class="sec-title"><h2>用 App 做這件事</h2><span>在「生活」分頁 → 大人工具箱</span></div><div class="tool-cards" data-stagger><a class="card tool" href="../features#tools"><strong>災害 SOP</strong><span>災害發生怎麼辦</span><small></small></a><a class="card tool" href="../features#tools"><strong>緊急電話</strong><span>報案 / 求助一鍵撥</span><small></small></a></div><div class="sec-title"><h2>相關文章</h2></div><div class="cards" data-stagger><a class="card" href="../a/money-alert-1"><strong>被通報成警示帳戶怎麼辦</strong><span>帳戶突然不能轉帳、匯進來的錢被退回？可能被列成警示帳戶了。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/emergency-1"><strong>緊急電話、CPR、AED</strong><span>110、119、113、165、1925 各打哪支；CPR 和 AED 基本步驟。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/med-aed-1"><strong>AED 到底在做什麼</strong><span>AED 是把停掉的心臟電回來嗎？它其實是讓亂跳的心臟恢復正常節律。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/med-119-1"><strong>叫 119 之後會發生什麼</strong><span>打 119 會是誰接、誰來、要不要錢？緊急送醫不收費，先知道流程比較不慌。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/life-9"><strong>颱風來之前準備什麼，停電淹水怎麼辦</strong><span>颱風要來了，水和食物備幾天、去哪查停班停課，先看這篇。</span><small>最後查證 2026-12-30</small></a><a class="card" href="../a/gas-1"><strong>瓦斯安全：熱水器裝哪裡、聞到瓦斯味怎麼辦</strong><span>洗澡洗到頭暈，或家裡有瓦斯味，先別開燈，照這幾步做。</span><small>最後查證 2026-12-30</small></a><a class="card" href="../a/traffic-2"><strong>車禍 SOP：黃金 10 分鐘做哪 5 件事</strong><span>車禍當下別慌，10 分鐘做完這 5 件事，理賠和肇責才有保障。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/car-afterwreck-1"><strong>車禍之後：調解、鑑定、提告期限</strong><span>車禍當下處理完了，接下來要調解還是提告？幾個期限千萬別錯過。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/scam-1"><strong>錢匯給詐騙了怎麼辦：先打 165，再去派出所</strong><span>錢剛匯出去才發現被騙？先打 165 攔錢，再帶證件去報案。</span><small>最後查證 2026-12-30</small></a></div></div><section class="sc-final" data-reveal><div class="sc-sec-head"><h2>提醒、清單和紀錄，App 裡都能用</h2></div><div class="sc-actions"><a class="sc-btn" data-store="ios" href="https://apps.apple.com/app/apple-store/id6763735472?pt=128418142&ct=Website&mt=8" rel="noopener">iPhone 下載</a><a class="sc-btn outline" data-store="android" href="https://play.google.com/store/apps/details?id=com.paperclip.adultingguide" rel="noopener">Android 下載</a></div></section>
 </main>
 <footer class="site"><div class="wrap">
   <nav class="foot-nav">

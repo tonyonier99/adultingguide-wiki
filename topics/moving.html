@@ -428,14 +428,6 @@ footer.site { margin-top:3rem; }
 .js [data-stagger].in > *:nth-child(4) { transition-delay:.18s; } .js [data-stagger].in > *:nth-child(5) { transition-delay:.24s; }
 .js [data-stagger].in > *:nth-child(6) { transition-delay:.3s; } .js [data-stagger].in > *:nth-child(7) { transition-delay:.36s; }
 .js [data-stagger].in > *:nth-child(8) { transition-delay:.42s; } .js [data-stagger].in > *:nth-child(n+9) { transition-delay:.48s; }
-.marquee { overflow:hidden; padding:1.1rem 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:#fff; }
-.marquee-row { display:flex; gap:0.7rem; width:max-content; animation:marquee 48s linear infinite; }
-.marquee-row.rev { animation-direction:reverse; margin-top:0.7rem; animation-duration:56s; }
-.marquee:hover .marquee-row { animation-play-state:paused; }
-.marquee a { flex:none; padding:0.45rem 1rem; border-radius:999px; background:var(--paper); border:1px solid var(--line); color:var(--ink);
-             font-weight:700; font-size:0.95rem; white-space:nowrap; }
-.marquee a:hover { text-decoration:none; border-color:var(--orange); color:var(--orange); }
-@keyframes marquee { to { transform:translateX(-50%); } }
 .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; }
 @media (min-width:760px) { .stats { grid-template-columns:repeat(4,1fr); } }
 .stat { background:#fff; border:1px solid var(--line); border-radius:20px; padding:1.3rem 1.2rem; }
@@ -491,7 +483,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 @media (min-width:900px) { .pagehead-img { grid-template-columns:1.1fr 0.9fr; } }
 .pagehead-img img { width:100%; border-radius:24px; box-shadow:0 18px 40px rgba(120,70,40,0.12); aspect-ratio:780/320; object-fit:cover; }
 @media (prefers-reduced-motion: reduce) {
-  .marquee-row { animation:none; flex-wrap:wrap; width:auto; } .pagehead::before { animation:none; }
+  .pagehead::before { animation:none; }
   .js [data-reveal], .js [data-stagger] > * { opacity:1; transform:none; transition:none; }
 }
 
@@ -673,7 +665,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .card small { display:flex; justify-content:space-between; align-items:center; margin-top:0.8rem; color:#A39A94; font-size:0.78rem; }
 .card small::after { content:"閱讀 →"; color:var(--orange); font-weight:800; font-size:0.85rem; }
 .card.tool small::after { content:"看功能 →"; }
-.sec-title { display:flex; align-items:baseline; gap:0.6rem; margin-top:2.6rem; }
+.sec-title { display:flex; flex-wrap:wrap; align-items:baseline; gap:0.6rem; margin-top:2.6rem; }
 .sec-title h2 { font-size:1.4rem; font-weight:800; color:var(--ink); }
 .sec-title span { color:var(--sub); font-size:0.95rem; }
 .chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem; }
@@ -773,7 +765,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
 .toc-mobile { background:#fff; border:1px solid var(--line); border-radius:18px; padding:0.9rem 1.1rem; margin-bottom:1.4rem; }
 .toc-mobile summary { cursor:pointer; font-weight:800; color:var(--ink); }
 @media (min-width:1000px) { .toc-mobile { display:none; } }
-@media (max-width:999px) { .art-aside .toc-card, .art-aside .aside-dl { display:none; } }
+@media (max-width:999px) { .art-aside .toc-card { display:none; } }
 .daily-grid { display:grid; grid-template-columns:1fr; gap:0.85rem; margin-top:1.1rem; }
 @media (min-width:700px) { .daily-grid { grid-template-columns:repeat(2,1fr); } }
 @media (min-width:1000px) { .daily-grid { grid-template-columns:repeat(3,1fr); } }
@@ -798,7 +790,7 @@ a.ranking-label { color:var(--ink); } a.ranking-label:hover { color:var(--orange
   <nav class="site-nav"><a href="../features" class="">功能</a><a href="../wiki" class="">百科</a><a href="../community/" class="">社群</a><a href="../group-buy/" class="">合作</a><a href="../updates" class="">更新日誌</a><a href="../feedback" class="">回報／建議</a></nav><a class="nav-cta" href="../download">下載 App</a>
 </div></header>
 <main>
-<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../">首頁</a> › 遇到這些事的時候</nav><p class="sc-eyebrow">遇到這些事的時候</p><h1>租屋搬家</h1><p class="lead">看房、押金、租約、租金補貼</p><span class="count-chip">9 篇</span></div></div></section><div class="sc-in"><div class="cards" data-stagger><a class="card" href="../a/house-1"><strong>第一次租屋：準備多少錢、看房和簽約注意什麼</strong><span>第一次自己租房子？先算好搬進去要多少錢，再去看房、簽約。</span><small>最後查證 2026-12-30</small></a><a class="card" href="../a/house-3"><strong>押金規定：最多只能收 2 個月，房東不退怎麼辦</strong><span>押金不是房東說了算，被多扣、不退都有辦法處理。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/house-7"><strong>租約陷阱、房東不修怎麼辦</strong><span>簽約前看哪些條款、東西壞了房東不修、想提前搬走，怎麼自保。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/house-6"><strong>租屋怎麼省電費</strong><span>住套房或租屋，幾個小習慣改一改，電費就降下來了。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/home-alone-1"><strong>一個人住要注意的居家安全</strong><span>第一次自己住，門要怎麼鎖、有人敲門怎麼應對？警察局的建議整理在這。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/home-rentcheck-1"><strong>租屋看房到點交：為什麼要拍照</strong><span>退租時押金被扣、說不清是誰弄壞的？入住那天就要拍好照片。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/home-leak-1"><strong>退租時發現漏水，押金會被扣嗎</strong><span>退租時房東說牆壁漏水要從押金扣？先搞清楚漏水是誰造成的。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/household-1"><strong>戶籍遷徙怎麼辦</strong><span>搬家、租屋、獨立成戶，戶籍要不要遷、去哪辦、帶什麼，一次看懂。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/dispute-2"><strong>小額糾紛怎麼處理：消費申訴、調解、小額訴訟</strong><span>錢要不回來又不想打官司？先看對方是店家、房東還是朋友。</span><small>最後查證 2026-12-30</small></a></div><div class="sec-title"><h2>用 App 做這件事</h2><span>在「生活」分頁 → 大人工具箱</span></div><div class="tool-cards" data-stagger><a class="card tool" href="../features#tools"><strong>挑地方</strong><span>比一比再決定</span><small></small></a><a class="card tool" href="../features#tools"><strong>準備清單</strong><span>出發前一項一項勾</span><small></small></a><a class="card tool" href="../features#tools"><strong>紙本在哪</strong><span>拍起來就不會忘</span><small></small></a><a class="card tool" href="../features#tools"><strong>垃圾分類</strong><span>這個要丟哪</span><small></small></a></div></div><section class="sc-final" data-reveal><div class="sc-sec-head"><h2>提醒、清單和紀錄，App 裡都能用</h2></div><div class="sc-actions"><a class="sc-btn" data-store="ios" href="https://apps.apple.com/app/apple-store/id6763735472?pt=128418142&ct=Website&mt=8" rel="noopener">iPhone 下載</a><a class="sc-btn outline" data-store="android" href="https://play.google.com/store/apps/details?id=com.paperclip.adultingguide" rel="noopener">Android 下載</a></div></section>
+<section class="pagehead"><div class="sc-in"><div data-reveal><nav class="crumb"><a href="../">首頁</a> › 遇到這些事的時候</nav><p class="sc-eyebrow">遇到這些事的時候</p><h1>租屋搬家</h1><p class="lead">看房、押金、租約、租金補貼</p><span class="count-chip">9 篇</span></div></div></section><div class="sc-in"><div class="sec-title"><h2>用 App 做這件事</h2><span>在「生活」分頁 → 大人工具箱</span></div><div class="tool-cards" data-stagger><a class="card tool" href="../features#tools"><strong>挑地方</strong><span>比一比再決定</span><small></small></a><a class="card tool" href="../features#tools"><strong>準備清單</strong><span>出發前一項一項勾</span><small></small></a><a class="card tool" href="../features#tools"><strong>紙本在哪</strong><span>拍起來就不會忘</span><small></small></a><a class="card tool" href="../features#tools"><strong>垃圾分類</strong><span>這個要丟哪</span><small></small></a></div><div class="sec-title"><h2>相關文章</h2></div><div class="cards" data-stagger><a class="card" href="../a/house-1"><strong>第一次租屋：準備多少錢、看房和簽約注意什麼</strong><span>第一次自己租房子？先算好搬進去要多少錢，再去看房、簽約。</span><small>最後查證 2026-12-30</small></a><a class="card" href="../a/house-3"><strong>押金規定：最多只能收 2 個月，房東不退怎麼辦</strong><span>押金不是房東說了算，被多扣、不退都有辦法處理。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/house-7"><strong>租約陷阱、房東不修怎麼辦</strong><span>簽約前看哪些條款、東西壞了房東不修、想提前搬走，怎麼自保。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/house-6"><strong>租屋怎麼省電費</strong><span>住套房或租屋，幾個小習慣改一改，電費就降下來了。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/home-alone-1"><strong>一個人住要注意的居家安全</strong><span>第一次自己住，門要怎麼鎖、有人敲門怎麼應對？警察局的建議整理在這。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/home-rentcheck-1"><strong>租屋看房到點交：為什麼要拍照</strong><span>退租時押金被扣、說不清是誰弄壞的？入住那天就要拍好照片。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/home-leak-1"><strong>退租時發現漏水，押金會被扣嗎</strong><span>退租時房東說牆壁漏水要從押金扣？先搞清楚漏水是誰造成的。</span><small>最後查證 2026-11-13</small></a><a class="card" href="../a/household-1"><strong>戶籍遷徙怎麼辦</strong><span>搬家、租屋、獨立成戶，戶籍要不要遷、去哪辦、帶什麼，一次看懂。</span><small>最後查證 2026-10-25</small></a><a class="card" href="../a/dispute-2"><strong>小額糾紛怎麼處理：消費申訴、調解、小額訴訟</strong><span>錢要不回來又不想打官司？先看對方是店家、房東還是朋友。</span><small>最後查證 2026-12-30</small></a></div></div><section class="sc-final" data-reveal><div class="sc-sec-head"><h2>提醒、清單和紀錄，App 裡都能用</h2></div><div class="sc-actions"><a class="sc-btn" data-store="ios" href="https://apps.apple.com/app/apple-store/id6763735472?pt=128418142&ct=Website&mt=8" rel="noopener">iPhone 下載</a><a class="sc-btn outline" data-store="android" href="https://play.google.com/store/apps/details?id=com.paperclip.adultingguide" rel="noopener">Android 下載</a></div></section>
 </main>
 <footer class="site"><div class="wrap">
   <nav class="foot-nav">
