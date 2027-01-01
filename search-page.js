@@ -63,7 +63,7 @@ function send(outcome, rank) {
 
 function card(x, kind, words, rank) {
   const label = kind === 'post' ? `社群・${esc(x.s || '討論')}` : kind === 'promo' ? '合作' : `百科・${esc(x.c)}`
-  const expired = x.x ? '<i class="x-tag">已截止</i> ' : ''
+  const expired = x.x ? `<i class="x-tag">${esc(x.x === 1 ? '已截止' : x.x)}</i> ` : ''
   return `<a class="s5-card" href="${esc(x.u)}" data-rank="${rank}"><small>${expired}${label}</small><b>${mark(x.t, words)}</b><p>${mark(x.d, words)}</p></a>`
 }
 
